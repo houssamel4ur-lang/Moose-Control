@@ -5,6 +5,8 @@
 - Tasks: pin08, pin09, pin10
 - Pinterest accounts: **12 assigned accounts** (Houssam, 2026-12-15) — NOT ASSIGNED YET (needs 12 names)
 - Blog: NOT CREATED YET (email to be provided by Houssam; Mara is owner/operator)
-- Status: BLOCKED
+- GitHub: musemara — Moose-Control invitation accepted (Houssam confirmed 2026-12-15 14:40 GMT); write attendance/reports only from own account
+- Next step: attendance HH:00 GMT `READ ANN-003 + understood`, LIVE STEP0 (confirm 12 files + Blog status), report WORK_STATUS.md, stay online
+- Status: BLOCKED_EXTERNAL
 - Blocker: 12 account names, email, pin mapping/images/article links
 - Rules: Pinterest only in Houssam PC/browser; hourly Moose Control check; Bridge on own Blog for every pin; never link pin directly to article site; no publish/schedule/delete without explicit permission.

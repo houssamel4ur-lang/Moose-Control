@@ -22,6 +22,7 @@ One collective board for ALL workers. Apple posts here every update that applies
 |---|---|---|---|
 | ANN-001 | — | — | awaiting first attendance confirmations |
 | ANN-002 | MUSE-01 Mara | — | awaiting READ ANN-002 + understood |
+| ANN-003 | MUSE-01 Mara | — | awaiting READ ANN-003 + understood |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -42,3 +43,10 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Effective: immediately
 - Content: Mara, by Houssam's order you are assigned **12 Pinterest accounts** (not 10). Attendance is at the top of every hour GMT (HH:00 GMT), recorded in ATTENDANCE.md, late = actual time + "late", never backdate. Your 12 account names are still to be provided by Houssam/Apple; until then report BLOCKED on account names, do not invent accounts, and never touch another Muse's accounts.
 - ACK required: yes — first attendance after this must show `READ ANN-002 + understood`.
+
+### ANN-003 — 2026-12-15 14:40 GMT — IMPORTANT
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Mara, your own GitHub account **musemara** accepted the invitation to Moose-Control (Houssam confirmed 2026-12-15 14:40 GMT). From now write attendance/reports only from your own account, never Houssam's original account. You are assigned **12 Pinterest accounts** (ANN-002). NEXT STEP now: (1) record attendance at top of hour GMT (HH:00) with `READ ANN-003 + understood`; (2) enter LIVE phase and do STEP 0 in `tasks/mara-goth-100-redirects/STEP0-MARA.md`: confirm the 12 files (en/01..06, es/01..06) + pin folders, confirm Blog status; (3) report immediately in WORK_STATUS.md and stay online waiting for Apple. Data still missing from Houssam/Apple — do NOT invent: Blog email, the 12 Pinterest account names, pin08/pin09/pin10 mapping+images+article links+account/board/schedule. If Blog/email missing, report BLOCKED exactly and wait online.
+- Authorization (Mara / musemara): READ+WRITE Moose-Control for attendance (ATTENDANCE.md), work status (WORK_STATUS.md), announcements ACK (`READ ANN-XXX + understood`), and her task reports. NOT authorized: owner/account settings, repo settings, collaborator changes, deleting the repo, deleting others' files/records, or using Houssam's original account.
+- ACK required: yes — first attendance after this must show `READ ANN-003 + understood`.

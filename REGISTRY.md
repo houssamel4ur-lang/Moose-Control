@@ -18,8 +18,8 @@ Leader/coordinator: Apple
 
 | Muse | Role / niche | Pinterest accounts | Blog | Email for Blog | Current tasks | Status | Blocker / next |
 |---|---|---|---|---|---|---|---|
-| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Waiting Houssam inputs for Mara |
-| MUSE-01 Mara — Gothic Pins | Gothic crochet, pin08/pin09/pin10 | NOT ASSIGNED YET (0/12 named) | NOT CREATED YET | NOT PROVIDED YET | pin08, pin09, pin10 (mapping pending) | BLOCKED | Needs: 12 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
+| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Mara GitHub musemara accepted; awaiting her ANN-003 ACK + STEP0 report; Houssam inputs pending |
+| MUSE-01 Mara — Gothic Pins (GitHub: musemara, invite accepted 2026-12-15 14:40 GMT) | Gothic crochet, pin08/pin09/pin10, goth-100-redirects | NOT ASSIGNED YET (0/12 named) | NOT CREATED YET | NOT PROVIDED YET | STEP0 (100 redirects), pin08, pin09, pin10 (mapping pending) | BLOCKED_EXTERNAL | Next Mara: attendance HH:00 GMT `READ ANN-003 + understood`, LIVE STEP0 confirm 12 files + Blog status, report in WORK_STATUS.md, stay online. Needs from Houssam: Blog email, 12 account names, pin08/09/10 mapping + images + article links + account/board/schedule. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
 
 ## Task board
 
@@ -28,6 +28,7 @@ Leader/coordinator: Apple
 | pin08 | Mara — Gothic Pins | No | BLOCKED | — | Houssam/Apple provide mapping, image, article link, account/board/schedule |
 | pin09 | Mara — Gothic Pins | No | BLOCKED | — | Same |
 | pin10 | Mara — Gothic Pins | No | BLOCKED | — | Same |
+| goth-100-redirects STEP0 | Mara — Gothic Pins | Structure ready (6 EN + 6 ES files) | BLOCKED_EXTERNAL | Mara attendance 2026-12-15 14:28 GMT (late), GitHub musemara accepted | Mara ACK ANN-003 + STEP0 report; Houssam Blog email for trial Bridge |
 
 ## Pin vault
 - Rules/structure: `PIN_VAULT.md`. Each Muse numbered identity MUSE-XX, own section `vault/MUSE-XX-<name>/` (inbox/working/published-log), access own section only (Apple/Houssam all).
@@ -82,3 +83,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 - Attendance proves receipt: ATTENDANCE.md rows include the latest announcement ID read (ANN-XXX). Attendance showing an older ID after a new announcement = not received = Apple alerts/follows up until updated.
 - ACK REQUIRED announcements also need explicit confirmation of understanding; apply from effective time. Absent Muse reads all announcements since his last attendance before working.
 - Read confirmation is BY ANNOUNCEMENT NUMBER: attendance column exact format `READ ANN-XXX` (+ `understood` if ACK REQUIRED). No newest number = not received.
+
+## Mara GitHub authorization (2026-12-15)
+- musemara: read/write Moose-Control — ATTENDANCE.md, WORK_STATUS.md, announcements ACK, own task reports.
+- No owner settings, no repo deletion, no collaborator/settings changes, no Houssam original account.

@@ -86,7 +86,8 @@
       "recorded": "2026-12-15",
       "read_confirmation": "By announcement number in ATTENDANCE.md, exact format READ ANN-XXX (+ understood if ACK REQUIRED); no newest number = not received"
     },
-    "accounts_exception": "MUSE-01 Mara assigned 12 Pinterest accounts (Houssam, 2026-12-15, ANN-002)"
+    "accounts_exception": "MUSE-01 Mara assigned 12 Pinterest accounts (Houssam, 2026-12-15, ANN-002)",
+    "github_access": "Each Muse own GitHub account, invited only to Moose-Control; never Houssam original account. Mara: musemara accepted 2026-12-15"
   },
   "agents": [
     {
@@ -116,16 +117,19 @@
       "blog": null,
       "email_for_blog": null,
       "tasks": [
+        "STEP0 goth-100-redirects",
         "pin08",
         "pin09",
         "pin10"
       ],
-      "status": "BLOCKED",
-      "blocker": "Needs 12 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task",
+      "status": "BLOCKED_EXTERNAL",
+      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-003 + understood, LIVE STEP0 confirm 12 files + Blog status, report WORK_STATUS.md, stay online. Needs Houssam: Blog email, 12 account names, pin08/09/10 mapping+images+article links+account/board/schedule",
       "id": "MUSE-01",
       "vault_section": "vault/MUSE-01-mara-gothic-pins/",
       "vault_inbox_count": 0,
-      "training": "NOT STARTED"
+      "training": "NOT STARTED",
+      "github_username": "musemara",
+      "github_invite": "accepted 2026-12-15 14:40 GMT (Houssam confirmed)"
     }
   ],
   "tasks": [
@@ -202,7 +206,7 @@
     "articles": 6,
     "structure": "tasks/mara-goth-100-redirects/{README.md,en/01-06,es/01-06}",
     "status": "BLOCKED_EXTERNAL",
-    "blocker": "ZIP (100 pins) download from ChatGPT chat + inventory/isolation; Mara Blog email/creation; trial Bridge",
+    "blocker": "Mara Blog email/creation + trial Bridge (ZIP/inventory/isolation DONE)",
     "division": "Apple step-by-step LIVE phase: Step0 inventory/trial, Steps1-6 EN files, Steps7-12 ES files, final report; report after each step and wait online for new instructions"
   }
 }
