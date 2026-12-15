@@ -173,3 +173,10 @@ One collective board for ALL workers. Apple posts here every update that applies
 - **Report the exact title + URL for all 6 blogs (x6)**, then **stop LIVE**.
 - **Bridges only after Apple confirms.** Do not build bridges before that confirmation.
 - **Pinterest untouched.**
+
+
+### Mara receipts 2026-12-15 20:01 GMT (late)
+| Announcement | Muse | Confirmed (GMT) | Source |
+|---|---|---|---|
+| ANN-016 | MUSE-01 Mara | 2026-12-15 20:01 GMT (late) | ATTENDANCE.md READ ANN-017 + understood (covers ANN-016); vault 100/100, redirects 0/100 |
+| ANN-017 | MUSE-01 Mara | 2026-12-15 20:01 GMT (late) | ATTENDANCE.md READ ANN-017 + understood; account-instruction conflict recorded BLOCKED in status/WORK_STATUS, Blogger not used, nothing created |
