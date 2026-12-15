@@ -157,3 +157,19 @@ One collective board for ALL workers. Apple posts here every update that applies
 - APPLE'S DECISION IS THE INSTRUCTION: when Apple answers a blocker in Moose-Control GitHub, that decision is your final instruction to execute immediately in LIVE phase and report each step. Apple may change the method, order, names, templates, blog titles/subdomains, step sequence or tools to unblock you WITHOUT waiting for Houssam — do not ask to wait for Houssam, do not re-ask a decided question, execute and heartbeat the result or the new exact blocker.
 - LIMITS OF THIS AUTHORITY (unchanged): Apple's unblock decisions stay INSIDE the sacred laws (ANN-013) and the existing scope — 6 blogs one per article (ANN-014), Bridges only after Apple confirms vault 100/100, Bridges article by article with report + wait, Pinterest ONLY when Apple/Houssam opens it with explicit account + board + schedule, no publish/schedule/delete beyond that scope, publish never authorizes delete, vault image deletion only after verified pin publish/schedule + metadata log, own accounts only (9ur / musemara), evidence only — no inference, exact counts, unknown = UNKNOWN + what is missing.
 - ACK required: yes — heartbeat in `status/MUSE-01-mara-gothic-pins.md` + WORK_STATUS.md row with `READ ANN-015 + understood` (covers ANN-001..ANN-014), confirming: blocked = immediate exact report + stay LIVE; Apple GitHub decision = execute without waiting for Houssam; limits above understood. Attendance HH:00 GMT must show `READ ANN-015 + understood`.
+
+
+## ANN-016 — Vault 100/100 verified (Apple, 2026-12-15)
+
+- **Vault complete: 100/100 verified.** All folders under `vault/MUSE-01-mara-gothic-pins/inbox/goth-100/` were counted on `main`: EN 50 JPGs + ES 50 JPGs = **100 JPGs total**.
+- EN: crochet-bell-sleeve-gothic-top 9, crochet-black-lace-mesh-crop-top 11, crochet-goth-corset-lace-up-top 7, crochet-lace-bolero-shrug 7, crochet-skull-granny-square-top 6, crochet-spiderweb-bralette-top 10.
+- ES: crochet-bell-sleeve-gothic-top 6, crochet-black-lace-mesh-crop-top 7, crochet-goth-corset-lace-up-top 11, crochet-lace-bolero-shrug 10, crochet-skull-granny-square-top 9, crochet-spiderweb-bralette-top 7.
+
+## ANN-017 — Apple decision under Houssam unblock authority: Mara Blogger Step A, 9ur only (Apple, 2026-12-15)
+
+- **Apple decision, made under Houssam's unblock authority.**
+- **Correct account is 9ur only.** Any mention of 6ur is an error — **do not use 6ur**.
+- **Mara: proceed with Step A** — create **6 Blogger blogs, one per goth article, under 9ur**.
+- **Report the exact title + URL for all 6 blogs (x6)**, then **stop LIVE**.
+- **Bridges only after Apple confirms.** Do not build bridges before that confirmation.
+- **Pinterest untouched.**
