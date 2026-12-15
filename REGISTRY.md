@@ -112,3 +112,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 ## Mara start 100 Bridges (ANN-010, 2026-12-15)
 - Houssam told Apple 18:16 GMT Mara confirmed the Blog; Apple fresh check 18:17 GMT found no Blog URL/title/access confirmation and no READ ANN-009 in GitHub yet (latest Mara row 18:02 GMT BLOCKED). Chat confirmation does not count (ANN-004).
 - ANN-010 orders Mara to start now in LIVE phase: record Blog URL/title/9ur access + `READ ANN-010 + understood` in WORK_STATUS.md, then ONE trial Bridge (EN 001-EN, mesh article), verify button, report Bridge URL + 1/100 trial, stop and stay online for Apple's Step 1 release. Remaining 99 only step by step on Apple instructions. No Pinterest publish/schedule in this step.
+
+## Per-Moose status pages (ANN-012, 2026-12-15)
+- Each Muse has his own status page in `status/` (plan, execution stage, heartbeat at every step); Apple follows progress from there. Template: `status/_template-MUSE-XX.md`.
+- MUSE-01 Mara: `status/MUSE-01-mara-gothic-pins.md` — created 2026-12-15 18:22 GMT, stage BLOCKED before trial Bridge, redirects 0/100, awaiting her immediate heartbeat update + READ ANN-012.
