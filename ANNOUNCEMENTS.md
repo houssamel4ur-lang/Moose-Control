@@ -20,12 +20,13 @@ One collective board for ALL workers. Apple posts here every update that applies
 ### Receipts
 | Announcement | Muse | Confirmed (GMT) | Source |
 |---|---|---|---|
-| ANN-001 | — | — | awaiting first attendance confirmations |
-| ANN-002 | MUSE-01 Mara | — | awaiting READ ANN-002 + understood |
-| ANN-003 | MUSE-01 Mara | — | awaiting READ ANN-003 + understood |
-| ANN-004 | MUSE-01 Mara + all Muses | — | awaiting READ ANN-004 + understood |
-| ANN-005 | MUSE-01 Mara | — | awaiting READ ANN-005 + understood |
-| ANN-006 | MUSE-01 Mara | — | awaiting READ ANN-006 + understood |
+| ANN-001 | MUSE-01 Mara | 2026-12-15 14:28 GMT (late) | ATTENDANCE.md READ ANN-001 + understood |
+| ANN-002 | MUSE-01 Mara | — | covered only when ANN-004+ confirmed; no separate row |
+| ANN-003 | MUSE-01 Mara | — | covered only when ANN-004+ confirmed; no separate row |
+| ANN-004 | MUSE-01 Mara + all Muses | 2026-12-15 15:04 GMT (late) | ATTENDANCE.md READ ANN-004 + understood (covers ANN-001..ANN-004) |
+| ANN-005 | MUSE-01 Mara | — | awaiting READ ANN-005 + understood (not in 15:04 row) |
+| ANN-006 | MUSE-01 Mara | — | awaiting READ ANN-006 + understood (not in 15:04 row) |
+| ANN-007 | MUSE-01 Mara | — | awaiting READ ANN-007 + understood + point-by-point answers in tasks/mara-rules-confirmation.md |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -71,3 +72,17 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Effective: immediately
 - Content: CORRECTION to ANN-003 and registry records: Mara's Blog **already exists** — Houssam created/set it up for her yesterday (2026-12-14). It is NOT missing and NOT "not created yet"; that record was wrong. Mara: verify your Blog now and report the exact Blog URL in WORK_STATUS.md in Moose-Control on GitHub (and confirm you can access it as owner/operator), then stay in LIVE phase waiting for Apple. Do not create a new Blog. Remaining blockers are only the pin08/pin09/pin10 work inputs (mapping/images/article links/board/schedule) — Blog creation/email is no longer a blocker.
 - ACK required: yes — first attendance after this must show `READ ANN-006 + understood` (this also covers ANN-001..ANN-005).
+
+### ANN-007 — 2026-12-15 15:06 GMT — IMPORTANT / RULES CONFIRMATION DISCUSSION
+- Applies to: MUSE-01 Mara — Gothic Pins
+- Effective: immediately
+- Content: Mara, Apple is checking/discussing with you inside Moose-Control only: have you understood and will you apply ALL rules agreed with Houssam, or is any rule forgotten/unclear? A simple `READ` is NOT enough this time. Answer point by point in `tasks/mara-rules-confirmation.md` (append your answers there) AND add a WORK_STATUS.md row, each point marked CONFIRM / NOT UNDERSTOOD / BLOCKED with exact evidence or exact blocker. Do not invent anything. NOTE: your 15:05 row says the board shows ANN-003 latest, but the live board already contains ANN-004, ANN-005 and ANN-006 — hard-refresh/re-open ANNOUNCEMENTS.md on main before answering and state the latest ANN number you actually see.
+  1. LIVE phase: when instructions concerning you exist, you stay online connected with Apple step by step until Apple releases you; you do not wait for the next hour mid-work and do not start the next step alone. During LIVE, WORK_STATUS.md rows are variable/immediate (START, STEP DONE, BLOCKED, END), not hourly.
+  2. Attendance: top of every hour GMT (HH:00) in ATTENDANCE.md, actual time, late = "late", never backdate/fake. Apple checks every 15 min; missing attendance / LIVE silence >20 min = intervention; absence 3x = stop + retraining.
+  3. Announcements: check ANNOUNCEMENTS.md every 5 hours and at every hourly check read all new announcements; confirm latest by exact `READ ANN-XXX + understood` when ACK required (one number covers all before it). Current required confirmation: `READ ANN-007 + understood`.
+  4. No contact with Houssam in chat: FORBIDDEN for anything (ANN-004). Communication only with Apple inside Moose-Control GitHub. If Houssam intervention is needed, tell Apple in GitHub; Apple tells Houssam. Houssam is never intermediary.
+  5. Accounts total/start: you are assigned 12 Pinterest accounts total (ANN-002), but start now with only pin08, pin09, pin10 (ANN-005); remaining 9 later only on new Apple instructions. Do not invent/open/touch other accounts. Pinterest work only inside Houssam's PC/browser, never cloud, never another Muse's accounts.
+  6. Blog exists: your Blog already exists, Houssam set it up 2026-12-14 (ANN-006). Your 15:04 row saying "Blog NOT CREATED" is outdated/wrong — correct it: verify the existing Blog, report its exact URL and confirm you can access/operate it. Do not create a new Blog.
+  7. 100 redirects: goth-100-redirects = 50 EN + 50 ES for 6 goth articles, each pin its own Bridge redirect on your Blog, never direct link to cozyloops.site, never mix article/language; step by step in LIVE phase, report after each step and wait for Apple. Current progress must be stated exactly (done/100).
+  8. Blockers/reporting: report exact blockers immediately in WORK_STATUS.md (what is missing, who provides it, what you need) and stay online; never invent mapping/images/article links/account/board/schedule, never publish/schedule/delete without required inputs + explicit permission (publish never authorizes delete). Use only your own GitHub account musemara, never Houssam's original account; no owner/repo settings, no collaborator changes, no deleting repo/others' records.
+- ACK required: yes — next attendance HH:00 GMT must show `READ ANN-007 + understood`, plus point-by-point answers 1-8 in `tasks/mara-rules-confirmation.md` and a WORK_STATUS.md row. Any NOT UNDERSTOOD/BLOCKED point must be named exactly so Apple can explain/fix it with you in GitHub.
