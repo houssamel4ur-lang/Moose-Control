@@ -4,9 +4,10 @@
 - Role: Gothic crochet specialist
 - Tasks: pin08, pin09, pin10
 - Pinterest accounts: **12 total assigned** (Houssam, 2026-12-15); **start now with only 3: pin08, pin09, pin10** (ANN-005); remaining 9 later when Apple gives new instructions
+- Google/Blogger email: **Houssam.el.9ur@gmail.com (9ur) — Mara's own account; remember permanently, always choose 9ur in the Google account chooser, never Houssam's original account (ANN-009)**
 - Blog: EXISTS — created/set up by Houssam 2026-12-14 (ANN-006 correction); Mara is owner/operator; exact URL to be verified/reported by Mara in WORK_STATUS.md; do not create a new Blog
 - GitHub: musemara — Moose-Control invitation accepted (Houssam confirmed 2026-12-15 14:40 GMT); write attendance/reports only from own account
-- Next step: attendance HH:00 GMT `READ ANN-006 + understood`; verify existing Blog and report exact Blog URL in WORK_STATUS.md; start/check only pin08/pin09/pin10, stay online LIVE waiting for Apple
+- Next step: attendance HH:00 GMT `READ ANN-009 + understood`; sign in to Blogger choosing 9ur account, verify existing Blog and report exact Blog URL/title/access in WORK_STATUS.md; start/check only pin08/pin09/pin10, stay online LIVE waiting for Apple
 - Status: BLOCKED_EXTERNAL
 - Blocker: remaining 9 accounts not yet given; pin08/pin09/pin10 mapping/images/article links/board/schedule still missing in registry (Blog already exists — not a blocker; URL verification pending)
 - Rules: Pinterest only in Houssam PC/browser; hourly Moose Control check; Bridge on own Blog for every pin; never link pin directly to article site; no publish/schedule/delete without explicit permission.
