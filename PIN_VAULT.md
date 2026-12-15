@@ -29,7 +29,7 @@ vault/
 2. Muse takes pins ONLY from his own `inbox/`, moves active ones to `working/`.
 3. Muse creates the Bridge post on his own Blog, then publishes/schedules the pin on the correct one of his Pinterest accounts (Houssam PC/browser only), linking to the Bridge.
 4. Muse verifies live/scheduled separately and reports evidence (Pinterest URL / scheduled date+time, Bridge URL).
-5. DELETE AFTER PUBLISH: once publish/schedule is verified with evidence, Muse deletes the pin image file from the vault (`working/`/`inbox/`) to keep space free. This standing rule from Houssam covers vault pin files only.
+5. DELETE AFTER PUBLISH (per pin, immediate): after finishing/publishing/scheduling EACH pin and verifying with evidence, Muse FIRST logs metadata in `published-log/`, THEN deletes that pin's image file from the vault (`working/`/`inbox/`) to save space — do not wait for the batch. This standing rule from Houssam covers vault pin files only.
    - Never delete before verified publish/schedule. If blocked/failed, keep the file and report BLOCKED.
    - Before deleting, write one line in `published-log/` (metadata only, no image): date, pin ID, account, board, Bridge URL, Pinterest URL or scheduled time, file name deleted. This log is the proof and prevents re-assigning/re-publishing the same pin.
    - This does NOT authorize deleting published pins, Bridges, posts or anything outside the vault. Deletion elsewhere still needs its own explicit "delete / حيد".
