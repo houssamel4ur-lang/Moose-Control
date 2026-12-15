@@ -123,7 +123,7 @@
         "pin10"
       ],
       "status": "BLOCKED_EXTERNAL",
-      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-003 + understood, LIVE STEP0 confirm 12 files + Blog status, report WORK_STATUS.md, stay online. Needs Houssam: Blog email, 12 account names, pin08/09/10 mapping+images+article links+account/board/schedule",
+      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-004 + understood, LIVE STEP0 confirm 12 files + Blog status, report WORK_STATUS.md, stay online. Needs Houssam: Blog email, 12 account names, pin08/09/10 mapping+images+article links+account/board/schedule",
       "id": "MUSE-01",
       "vault_section": "vault/MUSE-01-mara-gothic-pins/",
       "vault_inbox_count": 0,
@@ -208,5 +208,6 @@
     "status": "BLOCKED_EXTERNAL",
     "blocker": "Mara Blog email/creation + trial Bridge (ZIP/inventory/isolation DONE)",
     "division": "Apple step-by-step LIVE phase: Step0 inventory/trial, Steps1-6 EN files, Steps7-12 ES files, final report; report after each step and wait online for new instructions"
-  }
+  },
+  "no_direct_contact_houssam": "ANN-004: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything."
 }

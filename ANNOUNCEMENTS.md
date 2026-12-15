@@ -23,6 +23,7 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-001 | — | — | awaiting first attendance confirmations |
 | ANN-002 | MUSE-01 Mara | — | awaiting READ ANN-002 + understood |
 | ANN-003 | MUSE-01 Mara | — | awaiting READ ANN-003 + understood |
+| ANN-004 | MUSE-01 Mara + all Muses | — | awaiting READ ANN-004 + understood |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -50,3 +51,9 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Content: Mara, your own GitHub account **musemara** accepted the invitation to Moose-Control (Houssam confirmed 2026-12-15 14:40 GMT). From now write attendance/reports only from your own account, never Houssam's original account. You are assigned **12 Pinterest accounts** (ANN-002). NEXT STEP now: (1) record attendance at top of hour GMT (HH:00) with `READ ANN-003 + understood`; (2) enter LIVE phase and do STEP 0 in `tasks/mara-goth-100-redirects/STEP0-MARA.md`: confirm the 12 files (en/01..06, es/01..06) + pin folders, confirm Blog status; (3) report immediately in WORK_STATUS.md and stay online waiting for Apple. Data still missing from Houssam/Apple — do NOT invent: Blog email, the 12 Pinterest account names, pin08/pin09/pin10 mapping+images+article links+account/board/schedule. If Blog/email missing, report BLOCKED exactly and wait online.
 - Authorization (Mara / musemara): READ+WRITE Moose-Control for attendance (ATTENDANCE.md), work status (WORK_STATUS.md), announcements ACK (`READ ANN-XXX + understood`), and her task reports. NOT authorized: owner/account settings, repo settings, collaborator changes, deleting the repo, deleting others' files/records, or using Houssam's original account.
 - ACK required: yes — first attendance after this must show `READ ANN-003 + understood`.
+
+### ANN-004 — 2026-12-15 14:58 GMT — IMPORTANT / METHOD UPDATE
+- Applies to: MUSE-01 Mara and ALL Muses (every current and future Muse)
+- Effective: immediately
+- Content: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything.
+- ACK required: yes — first attendance after this must show `READ ANN-004 + understood` (this also covers ANN-001..ANN-003).
