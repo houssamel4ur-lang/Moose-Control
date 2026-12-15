@@ -5,9 +5,9 @@
 - Tasks: pin08, pin09, pin10
 - Pinterest accounts: **12 total assigned** (Houssam, 2026-12-15); **start now with only 3: pin08, pin09, pin10** (ANN-005); remaining 9 later when Apple gives new instructions
 - Google/Blogger email: **Houssam.el.9ur@gmail.com (9ur) — Mara's own account; remember permanently, always choose 9ur in the Google account chooser, never Houssam's original account (ANN-009)**
-- Blog: EXISTS — created/set up by Houssam 2026-12-14 (ANN-006 correction); Mara is owner/operator; exact URL to be verified/reported by Mara in WORK_STATUS.md; do not create a new Blog
+- Blogs: none existed under 9ur (Houssam correction 2026-12-15 18:40 GMT, ANN-014 supersedes ANN-006/009/010 blog parts); Mara creates SIX Blogger blogs under 9ur, one per goth article (mesh, corset, spiderweb, bolero, bell sleeve, skull); exact title/URL/access x6 reported in status page + WORK_STATUS.md
 - GitHub: musemara — Moose-Control invitation accepted (Houssam confirmed 2026-12-15 14:40 GMT); write attendance/reports only from own account
-- Next step: attendance HH:00 GMT `READ ANN-009 + understood`; sign in to Blogger choosing 9ur account, verify existing Blog and report exact Blog URL/title/access in WORK_STATUS.md; start/check only pin08/pin09/pin10, stay online LIVE waiting for Apple
+- Next step (ANN-014 sequence): Step A create 6 blogs under 9ur, report exact title/URL/access x6, STOP stay LIVE waiting Apple; Step B Bridges article by article only after Apple confirms vault 100/100; Step C Pinterest untouched until Apple/Houssam explicit account/board/schedule instruction
 - Status: BLOCKED_EXTERNAL
-- Blocker: remaining 9 accounts not yet given; pin08/pin09/pin10 mapping/images/article links/board/schedule still missing in registry (Blog already exists — not a blocker; URL verification pending)
+- Blocker: remaining 9 accounts not yet given; pin08/pin09/pin10 mapping/images/article links/board/schedule still missing in registry (6 blogs to create under 9ur per ANN-014; vault 57/100 at 18:37 GMT, Bridges wait for Apple 100/100)
 - Rules: Pinterest only in Houssam PC/browser; hourly Moose Control check; Bridge on own Blog for every pin; never link pin directly to article site; no publish/schedule/delete without explicit permission.

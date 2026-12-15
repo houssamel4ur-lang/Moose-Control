@@ -5,19 +5,16 @@
 - Muse: MUSE-01 Mara — Gothic Pins
 - GitHub: musemara (own account only, never Houssam's original)
 - Google/Blogger: Houssam.el.9ur@gmail.com (9ur = hers, ANN-009)
-- Blog: EXISTS (set up by Houssam 2026-12-14) — URL/title/access: **to be confirmed by Mara below**
+- Blogs: NONE existed under 9ur (Houssam correction 2026-12-15 18:40 GMT, ANN-014). Mara creates SIX blogs under 9ur, one per goth article; exact title/URL/access per blog to be reported below
 - Pinterest: 12 total; phase 1 = pin08, pin09, pin10 only; remaining 9 later (ANN-002/ANN-005)
 - Vault: `vault/MUSE-01-mara-gothic-pins/inbox/goth-100/` (ANN-011)
 
-## Plan — الخطة
-1. Confirm Blog (9ur sign-in, exact URL/title/access) — ANN-009/ANN-010
-2. Trial Bridge: EN 001-EN mesh, verify button, report 1/100 trial, stop for Apple — ANN-010
-3. Confirm vault 100 pins found (50 EN + 50 ES) — ANN-011
-4. Steps 1–6 EN Bridges (article by article), report after each step, wait Apple
-5. Steps 7–12 ES Bridges, report after each step, wait Apple
-6. Final report 100/100 Bridges verified
-7. pin08/pin09/pin10: report exact blockers; publish/schedule only with inputs + explicit instruction
-8. Pinterest publishing: separate step, explicit permission/account/board/schedule required
+## Plan — الخطة (ANN-014, 2026-12-15 18:40 GMT)
+1. STEP A NOW: create SIX Blogger blogs under 9ur, one per article (mesh, corset, spiderweb, bolero, bell sleeve, skull); report exact title+URL+access for all 6 here + WORK_STATUS.md; STOP, stay LIVE waiting Apple — no Bridges yet
+2. STEP B only when Apple confirms vault 100/100 (57/100 evidenced 18:37 GMT, uploads continuing): Bridges article by article on each article's own blog, EN+ES, report each step, wait Apple
+3. STEP C Pinterest: do not open/touch/publish/schedule until Apple/Houssam opens Pinterest + explicit account/board/schedule instruction; then publish pins using Bridge URLs
+4. Vault image deletion only after pin published/scheduled + metadata logged (Bridge alone is not enough)
+5. pin08/pin09/pin10: report exact blockers; publish/schedule only with inputs + explicit instruction
 
 ## Current stage — مرحلة التنفيذ (Apple, evidence-based, 2026-12-15 18:22 GMT)
 - Stage: **BLOCKED — before trial Bridge**
@@ -41,3 +38,4 @@
 |2026-12-15 18:36 GMT|START/BLOCKED — before trial Bridge; READ ANN-013 + understood|redirects 0/100; vault 35 pins found|ANNOUNCEMENTS.md ACK commit 6f825be; vault tree checked 18:32 GMT|Blog access check in progress: signed in with assigned 9ur account but Blogger shows onboarding empty Title / no existing blog title/URL yet; do not create new Blog per ANN-009; vault verified 35 (EN mesh 11, corset 7, spiderweb 10, bolero 7; EN bell-sleeve/skull + all ES not yet in vault tree); next confirm Blog URL/title/access then EN001 trial only and stop for Apple|
 |2026-12-15 18:38 GMT|BLOCKED — vault uploads still arriving; before trial Bridge|redirects 0/100; vault 57 pins found at 18:37 GMT recheck|WORK_STATUS.md commit c3f3e63; vault tree rechecked 18:37 GMT|Vault update superseding 18:32 count: EN 50 complete per INDEX counts (mesh 11, corset 7, spiderweb 10, bolero 7, bell-sleeve 9, skull 6) + ES mesh 7 = 57 found; remaining ES articles not yet in vault tree, uploads still arriving, not assumed 100; Blog URL/title/access still to confirm, no new Blog created; next confirm Blog then EN001 trial only and stop for Apple|
 |2026-12-15 18:39 GMT|BLOCKED — before trial Bridge; latest ANN-013, no ANN newer than ANN-013 at 18:38 GMT recheck; ACK ANN-009 to ANN-013 confirmed 18:33 GMT|redirects 0/100; vault 57 pins found at 18:38 GMT recheck|ANNOUNCEMENTS.md ACK commit 6f825be; vault tree rechecked 18:38 GMT|Exact Blog blocker confirmed: assigned 6ur account Blogger home redirects to onboarding, empty Title, no blog title/URL/list, so no access to existing Blog under that account; note Moose Control identity/ANN-009 records assigned 9ur account — please confirm which assigned account must be granted access; no new Blog created per ANN-009; need existing Blog shared/access granted to assigned account or exact Blog URL/title recorded in Moose Control to verify access; vault 57 (EN 50: mesh 11, corset 7, spiderweb 10, bolero 7, bell-sleeve 9, skull 6; ES mesh 7 only, remaining ES not yet in tree), uploads still arriving, not assumed 100; next after access confirmed EN001 trial only, report 1/100, stop for Apple|
+| 2026-12-15 18:40 GMT | ANN-014 by Apple: 6 blogs order + explicit sequence | redirects 0/100; vault 57/100 | Houssam correction 18:40 GMT | Mara: Step A create 6 blogs under 9ur, report exact title/URL/access x6, STOP stay LIVE; Bridges only after Apple 100/100; Pinterest untouched until explicit instruction |
