@@ -104,7 +104,7 @@
         "registry"
       ],
       "status": "ACTIVE",
-      "blocker": "Waiting Houssam inputs for Mara",
+      "blocker": "Waiting Mara ANN-006 ACK + Blog URL verification; pin08/09/10 inputs pending",
       "id": "MUSE-00",
       "vault_section": "all (coordinator)"
     },
@@ -118,8 +118,8 @@
         "pin10"
       ],
       "pinterest_accounts_expected": 12,
-      "blog": null,
-      "email_for_blog": null,
+      "blog": "EXISTS — created/set up by Houssam 2026-12-14; URL to be verified by Mara (ANN-006)",
+      "email_for_blog": "Blog already set up by Houssam; no email blocker",
       "tasks": [
         "STEP0 goth-100-redirects",
         "pin08",
@@ -127,7 +127,7 @@
         "pin10"
       ],
       "status": "BLOCKED_EXTERNAL",
-      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-005 + understood; start/check only pin08/pin09/pin10, report exact status/blockers in WORK_STATUS.md, stay online LIVE. Remaining 9 accounts later on new instructions. Needs Houssam/Apple: Blog email, pin08/09/10 mapping+images+article links+board/schedule",
+      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-006 + understood; verify existing Blog and report exact Blog URL in WORK_STATUS.md; start/check only pin08/pin09/pin10, stay online LIVE. Remaining 9 accounts later. Needs Houssam/Apple: pin08/09/10 mapping+images+article links+board/schedule. Blog already exists (Houssam, 2026-12-14) — not a blocker.",
       "id": "MUSE-01",
       "vault_section": "vault/MUSE-01-mara-gothic-pins/",
       "vault_inbox_count": 0,
@@ -212,7 +212,7 @@
     "articles": 6,
     "structure": "tasks/mara-goth-100-redirects/{README.md,en/01-06,es/01-06}",
     "status": "BLOCKED_EXTERNAL",
-    "blocker": "Mara Blog email/creation + trial Bridge (ZIP/inventory/isolation DONE)",
+    "blocker": "Mara verify existing Blog URL (Blog created by Houssam 2026-12-14, ANN-006) + trial Bridge (ZIP/inventory/isolation DONE)",
     "division": "Apple step-by-step LIVE phase: Step0 inventory/trial, Steps1-6 EN files, Steps7-12 ES files, final report; report after each step and wait online for new instructions"
   },
   "no_direct_contact_houssam": "ANN-004: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything.",
@@ -226,5 +226,6 @@
     ],
     "remaining_later": 9,
     "rule": "Work only on pin08/pin09/pin10 until new instructions arrive; remaining 9 given later to reach total 12; do not invent/open/touch other accounts"
-  }
+  },
+  "mara_blog_correction": "ANN-006: Mara Blog already exists, created/set up by Houssam 2026-12-14; previous NOT CREATED records superseded; Mara verifies/reports exact Blog URL in WORK_STATUS.md; do not create new Blog"
 }

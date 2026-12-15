@@ -25,6 +25,7 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-003 | MUSE-01 Mara | — | awaiting READ ANN-003 + understood |
 | ANN-004 | MUSE-01 Mara + all Muses | — | awaiting READ ANN-004 + understood |
 | ANN-005 | MUSE-01 Mara | — | awaiting READ ANN-005 + understood |
+| ANN-006 | MUSE-01 Mara | — | awaiting READ ANN-006 + understood |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -64,3 +65,9 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Effective: immediately
 - Content: Mara, your total assignment remains **12 Pinterest accounts**, but **start now with only the 3 Pinterest accounts/assignments already given to you: pin08, pin09 and pin10**. Work only on these 3 until new instructions arrive from Apple. The remaining **9 accounts** will be given later, bringing your total to 12; do not invent, open, or touch any other accounts before those instructions. Report your start/status and any exact blocker for pin08/pin09/pin10 in WORK_STATUS.md and stay in LIVE phase waiting for Apple. No publish/schedule without the required inputs and explicit instruction.
 - ACK required: yes — first attendance after this must show `READ ANN-005 + understood` (this also covers ANN-001..ANN-004).
+
+### ANN-006 — 2026-12-15 15:03 GMT — CORRECTION / IMPORTANT
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: CORRECTION to ANN-003 and registry records: Mara's Blog **already exists** — Houssam created/set it up for her yesterday (2026-12-14). It is NOT missing and NOT "not created yet"; that record was wrong. Mara: verify your Blog now and report the exact Blog URL in WORK_STATUS.md in Moose-Control on GitHub (and confirm you can access it as owner/operator), then stay in LIVE phase waiting for Apple. Do not create a new Blog. Remaining blockers are only the pin08/pin09/pin10 work inputs (mapping/images/article links/board/schedule) — Blog creation/email is no longer a blocker.
+- ACK required: yes — first attendance after this must show `READ ANN-006 + understood` (this also covers ANN-001..ANN-005).

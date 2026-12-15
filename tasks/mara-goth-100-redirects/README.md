@@ -19,7 +19,7 @@ Mara works ONE step at a time. After each step she immediately reports where wor
 
 ## Blockers before Step 1 (named)
 1. ZIP download from ChatGPT chat + inventory/isolation into the 12 files (Apple/browser).
-2. Mara Blog created (email from Houssam) — not yet provided/created.
+2. Mara Blog EXISTS — created/set up by Houssam 2026-12-14 (ANN-006); Mara verifies and reports exact Blog URL in WORK_STATUS.md.
 3. Mara training/trial Bridge pass.
 4. Pinterest accounts/board/schedule + publish permission — only needed for the Pinterest step, not for Bridges.
 

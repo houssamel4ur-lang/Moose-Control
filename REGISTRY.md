@@ -18,8 +18,8 @@ Leader/coordinator: Apple
 
 | Muse | Role / niche | Pinterest accounts | Blog | Email for Blog | Current tasks | Status | Blocker / next |
 |---|---|---|---|---|---|---|---|
-| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Mara GitHub musemara accepted; awaiting her ANN-005 ACK + pin08/pin09/pin10 start/status report; remaining 9 accounts and missing inputs pending |
-| MUSE-01 Mara — Gothic Pins (GitHub: musemara, invite accepted 2026-12-15 14:40 GMT) | Gothic crochet, pin08/pin09/pin10, goth-100-redirects | **3 active now: pin08, pin09, pin10; 9 remaining later (total 12)** | NOT CREATED YET | NOT PROVIDED YET | STEP0 (100 redirects), pin08, pin09, pin10 (mapping pending) | BLOCKED_EXTERNAL | Next Mara: attendance HH:00 GMT `READ ANN-005 + understood`, start/check only pin08/pin09/pin10, report exact status/blockers in WORK_STATUS.md, stay online LIVE. Remaining 9 accounts later on new instructions. Needs from Houssam/Apple: Blog email, pin08/09/10 mapping + images + article links + board/schedule. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
+| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Mara GitHub musemara accepted; awaiting her ANN-006 ACK + Blog URL verification + pin08/pin09/pin10 start/status report; remaining 9 accounts and missing inputs pending |
+| MUSE-01 Mara — Gothic Pins (GitHub: musemara, invite accepted 2026-12-15 14:40 GMT) | Gothic crochet, pin08/pin09/pin10, goth-100-redirects | **3 active now: pin08, pin09, pin10; 9 remaining later (total 12)** | EXISTS — created/set up by Houssam 2026-12-14; URL to be verified by Mara (ANN-006) | Blog already set up by Houssam; no email blocker | STEP0 (100 redirects), pin08, pin09, pin10 (mapping pending) | BLOCKED_EXTERNAL | Next Mara: attendance HH:00 GMT `READ ANN-006 + understood`, verify existing Blog and report exact Blog URL in WORK_STATUS.md, start/check only pin08/pin09/pin10, stay online LIVE. Remaining 9 accounts later on new instructions. Needs from Houssam/Apple: pin08/09/10 mapping + images + article links + board/schedule (Blog already exists, created by Houssam 2026-12-14). Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
 
 ## Task board
 
@@ -28,7 +28,7 @@ Leader/coordinator: Apple
 | pin08 | Mara — Gothic Pins | Account/assignment given; work inputs missing | ACTIVE NOW / BLOCKED_EXTERNAL | ANN-005 | Mara starts/checks pin08 and reports; Houssam/Apple provide mapping, image, article link, board/schedule before publish/schedule |
 | pin09 | Mara — Gothic Pins | Account/assignment given; work inputs missing | ACTIVE NOW / BLOCKED_EXTERNAL | ANN-005 | Same as pin08 |
 | pin10 | Mara — Gothic Pins | Account/assignment given; work inputs missing | ACTIVE NOW / BLOCKED_EXTERNAL | ANN-005 | Same as pin08 |
-| goth-100-redirects STEP0 | Mara — Gothic Pins | Structure ready (6 EN + 6 ES files) | BLOCKED_EXTERNAL | Mara attendance 2026-12-15 14:28 GMT (late), GitHub musemara accepted | Mara ACK ANN-005 + pin08/pin09/pin10 status; Houssam Blog email for trial Bridge |
+| goth-100-redirects STEP0 | Mara — Gothic Pins | Structure ready (6 EN + 6 ES files) | BLOCKED_EXTERNAL | Mara attendance 2026-12-15 14:28 GMT (late), GitHub musemara accepted | Mara ACK ANN-006, verify existing Blog URL in WORK_STATUS.md, then trial Bridge; pin08/pin09/pin10 status |
 
 ## Pin vault
 - Rules/structure: `PIN_VAULT.md`. Each Muse numbered identity MUSE-XX, own section `vault/MUSE-XX-<name>/` (inbox/working/published-log), access own section only (Apple/Houssam all).
@@ -95,3 +95,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 - Total assignment remains 12 Pinterest accounts.
 - Start now with only the 3 already given: pin08, pin09, pin10.
 - Remaining 9 accounts are given later when new instructions arrive; Mara must not invent/open/touch other accounts before then.
+
+## Mara Blog correction (ANN-006, 2026-12-15)
+- Mara's Blog already exists: Houssam created/set it up for her on 2026-12-14. Previous "NOT CREATED YET / Blog email missing" records were wrong and are superseded.
+- Mara must verify the Blog and report its exact URL in WORK_STATUS.md on GitHub; do not create a new Blog.
