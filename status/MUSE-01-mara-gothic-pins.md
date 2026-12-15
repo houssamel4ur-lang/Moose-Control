@@ -31,6 +31,8 @@
 - Evidence only: never write a state without proof; if unknown, write UNKNOWN + what is missing. No guessing.
 - No contact with Houssam in chat (ANN-004): blockers needing Houssam go here / WORK_STATUS.md to Apple; Apple tells Houssam.
 
+- Unblock authority (ANN-015, Houssam 2026-12-15 18:48 GMT): if blocked, Mara reports exact blocker immediately here + WORK_STATUS.md and stays LIVE; Apple decision in GitHub is final instruction within sacred laws/existing scope, execute without waiting for Houssam; Apple may change method/order/names/templates to unblock so work never stops. ACK `READ ANN-015 + understood` required.
+
 ## Heartbeat log — سجل التحديثات (Mara appends newest at bottom)
 | Date/Time GMT | Stage | Done/Total | Evidence | Blocker / Next |
 |---|---|---|---|---|
