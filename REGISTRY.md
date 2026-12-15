@@ -11,15 +11,15 @@ Leader/coordinator: Apple
 - No article links stored here. Pin images + article links arrive inside each task.
 - No passwords/secrets/tokens here ever. Email for Blog is provided by Houssam; password only via Secure Vault/saved login.
 - Pinterest only inside Houssam's PC/browser. Never cloud browser.
-- Each Muse: exactly 10 assigned Pinterest accounts + own Blog (owner/operator) for Bridge posts.
+- Each Muse: exactly 10 assigned Pinterest accounts + own Blog (owner/operator) for Bridge posts. **Exception (Houssam, 2026-12-15): MUSE-01 Mara is assigned 12 Pinterest accounts.**
 - We provide pins + article links; Muse creates Bridge on own Blog, publishes/schedules pin linking to Bridge, verifies, reports.
 
 ## Agents
 
-| Muse | Role / niche | Pinterest accounts (10) | Blog | Email for Blog | Current tasks | Status | Blocker / next |
+| Muse | Role / niche | Pinterest accounts | Blog | Email for Blog | Current tasks | Status | Blocker / next |
 |---|---|---|---|---|---|---|---|
 | MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Waiting Houssam inputs for Mara |
-| MUSE-01 Mara — Gothic Pins | Gothic crochet, pin08/pin09/pin10 | NOT ASSIGNED YET (0/10 named) | NOT CREATED YET | NOT PROVIDED YET | pin08, pin09, pin10 (mapping pending) | BLOCKED | Needs: 10 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
+| MUSE-01 Mara — Gothic Pins | Gothic crochet, pin08/pin09/pin10 | NOT ASSIGNED YET (0/12 named) | NOT CREATED YET | NOT PROVIDED YET | pin08, pin09, pin10 (mapping pending) | BLOCKED | Needs: 12 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
 
 ## Task board
 

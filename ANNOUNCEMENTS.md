@@ -21,6 +21,7 @@ One collective board for ALL workers. Apple posts here every update that applies
 | Announcement | Muse | Confirmed (GMT) | Source |
 |---|---|---|---|
 | ANN-001 | — | — | awaiting first attendance confirmations |
+| ANN-002 | MUSE-01 Mara | — | awaiting READ ANN-002 + understood |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -35,3 +36,9 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Effective: immediately
 - Content: This announcements board is created by Houssam's order. Every Muse checks it every 5 hours (its own check, separate from the hourly orders check) and records in ATTENDANCE.md the latest announcement ID read, so attendance proves receipt of updates. Work-method renewals, important announcements and meetings will be posted here.
 - ACK required: yes — first attendance after this must show ANN-001.
+
+### ANN-002 — 2026-12-15 14:31 GMT — IMPORTANT
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Mara, by Houssam's order you are assigned **12 Pinterest accounts** (not 10). Attendance is at the top of every hour GMT (HH:00 GMT), recorded in ATTENDANCE.md, late = actual time + "late", never backdate. Your 12 account names are still to be provided by Houssam/Apple; until then report BLOCKED on account names, do not invent accounts, and never touch another Muse's accounts.
+- ACK required: yes — first attendance after this must show `READ ANN-002 + understood`.

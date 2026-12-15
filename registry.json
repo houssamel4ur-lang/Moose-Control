@@ -85,7 +85,8 @@
       "numbering": "ANN-001, ANN-002... dated GMT, corrections as new announcement",
       "recorded": "2026-12-15",
       "read_confirmation": "By announcement number in ATTENDANCE.md, exact format READ ANN-XXX (+ understood if ACK REQUIRED); no newest number = not received"
-    }
+    },
+    "accounts_exception": "MUSE-01 Mara assigned 12 Pinterest accounts (Houssam, 2026-12-15, ANN-002)"
   },
   "agents": [
     {
@@ -111,7 +112,7 @@
       "role": "Specialist",
       "niche": "Gothic crochet",
       "pinterest_accounts": [],
-      "pinterest_accounts_expected": 10,
+      "pinterest_accounts_expected": 12,
       "blog": null,
       "email_for_blog": null,
       "tasks": [
@@ -120,7 +121,7 @@
         "pin10"
       ],
       "status": "BLOCKED",
-      "blocker": "Needs 10 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task",
+      "blocker": "Needs 12 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task",
       "id": "MUSE-01",
       "vault_section": "vault/MUSE-01-mara-gothic-pins/",
       "vault_inbox_count": 0,
