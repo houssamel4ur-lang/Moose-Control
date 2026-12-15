@@ -34,6 +34,9 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-012 | MUSE-01 Mara + all Muses | 2026-12-15 18:33 GMT | status/MUSE-01-mara-gothic-pins.md heartbeat update filed; READ ANN-012 + understood |
 | ANN-013 | MUSE-01 Mara | 2026-12-15 18:33 GMT | WORK_STATUS.md + status/MUSE-01-mara-gothic-pins.md READ ANN-013 + understood; sacred laws noted, Bridges verified before Pinterest, no publish without explicit permission |
 
+| ANN-014 | MUSE-01 Mara | 2026-12-15 19:01 GMT (late) | ATTENDANCE.md READ ANN-015 + understood (covers ANN-014); execution BLOCKED pending account confirmation: user-identified assigned account is 6ur and no blog creation without confirmation, ANN-014 names 9ur, Blogger session is neither; see status/WORK_STATUS |
+| ANN-015 | MUSE-01 Mara | 2026-12-15 19:01 GMT (late) | ATTENDANCE.md READ ANN-015 + understood; vault verified 100 (50 EN + 50 ES), six-blog creation BLOCKED same account conflict, no blog created, Pinterest not opened | 
+
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
 - Applies to: all Muses / named Muses
