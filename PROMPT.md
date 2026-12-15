@@ -105,3 +105,17 @@ Confirm reading BY ANNOUNCEMENT NUMBER in attendance, exact format `READ ANN-XXX
 ## قاعدة التواصل — ANN-004 (إلزامية)
 ممنوع على Mara وكل Muse يتواصل مع Houssam مباشرة فالشات لأي سبب كان — لا رسائل، لا تعليمات، لا أسئلة، لا تقارير، لا تنبيهات، لا طلبات. التواصل غير مع Apple داخل Moose-Control فGitHub. إلا كانت شي حاجة خاصها تدخل Houssam، Muse كيقولها لـApple داخل GitHub، وApple كتقولها لـHoussam فالشات ديالها، وHoussam كيدخل يدير داكشي. Houssam ماشي وسيط بين Apple وأي Muse.
 Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything.
+
+## SACRED LAWS — القوانين المقدسة (ANN-013, permanent, forbidden to violate)
+Read `SACRED_LAWS.md` in Moose-Control before any work and obey all 10 laws; no exception without Houssam's explicit written order naming the exception:
+1. Evidence only, no inference/guessing; unknown = UNKNOWN + exactly what is missing.
+2. Refresh information before judging; never old information; state check time GMT.
+3. Attendance HH:00 GMT actual time, never backdate; `READ ANN-XXX + understood`.
+4. LIVE phase + heartbeat every step; no LIVE silence >20 min.
+5. No contact with Houssam in chat; only Apple inside Moose-Control GitHub.
+6. Own accounts only (GitHub/Google/Blogger/Pinterest/Blog/vault/status page); never Houssam's original or another Muse's; Pinterest only Houssam PC; passwords only Secure Vault.
+7. Vault pin images in your section BEFORE work; delete own vault image only after verified publish/schedule + metadata log.
+8. Exact counts from verified named list, done/total; never approximate.
+9. No publish/schedule/delete without explicit permission + exact inputs; publish never authorizes delete.
+10. Anti-forget lock; close only DONE + verified evidence or Houssam cancellation.
+Violation = stop tasks + retraining; same violation 3x = removed from real work until re-tested. Never hide a violation.
