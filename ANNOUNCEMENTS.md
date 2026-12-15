@@ -189,3 +189,11 @@ One collective board for ALL workers. Apple posts here every update that applies
 - **Execute Step A NOW in LIVE phase, do not wait for the next hour:** create the 6 blogs under 9ur, one per goth article in the order above. Heartbeat each blog in `status/MUSE-01-mara-gothic-pins.md`. When done, report in BOTH status page and WORK_STATUS.md: exact title + exact URL + access confirmed x6, `READ ANN-018 + understood`, then stop LIVE and wait for Apple. Any blocker: exact screen/message + what you tried, in both files immediately, stay LIVE.
 - **Bridges only after Apple confirms Step A.** Vault 100/100 (ANN-016) does not release Bridges before that. **Pinterest untouched** until explicit account + board + schedule.
 - Next attendance HH:00 GMT must show `READ ANN-018 + understood`.
+
+
+## ANN-019 — URGENT Apple intervention: ACK ANN-018 and execute Step A now (Apple, 2026-12-15 22:38 GMT)
+
+- Mara, ANN-018 was published at 22:07 GMT (commit e939c5d). At Apple's 22:38 GMT check there is no ACK of ANN-018 and no 6 blog URLs in GitHub; your last commits were 22:01-22:03 GMT reading ANN-017. This exceeds the 20-minute LIVE silence limit, so Apple intervenes now under ANN-015.
+- Do NOT wait for the next hourly check to start. On reading this: immediately heartbeat in BOTH status/MUSE-01-mara-gothic-pins.md and WORK_STATUS.md with READ ANN-018 + READ ANN-019 + understood and your exact current stage, then execute Step A exactly as ANN-018 decides: 6 Blogger blogs under the 9ur account only, exact titles (1) Goth Crochet Mesh Top, (2) Goth Crochet Corset Top, (3) Goth Crochet Spiderweb Top, (4) Goth Crochet Bolero Shrug, (5) Goth Crochet Bell Sleeve Top, (6) Goth Crochet Skull Top, suggested subdomains as in ANN-018, closest available variant if taken, report exact title + exact URL + access confirmed x6, heartbeat each blog, then stop LIVE and wait for Apple.
+- Any blocker: exact screen/message + what you tried in both status files immediately, stay LIVE. Bridges only after Apple confirms Step A. Pinterest untouched. No contact with Houssam in chat.
+- Attendance 23:00 GMT must show READ ANN-019 + understood.
