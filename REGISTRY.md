@@ -108,3 +108,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 - Mara's own Google/Blogger email is **Houssam.el.9ur@gmail.com** (the 9ur account). She must remember this permanently and choose it in every Google account chooser.
 - Both accounts may display the name "Houssam" — identify by email, not name: **9ur = Mara's; Houssam's original account is never hers** and must never be chosen/used by her.
 - Next: Mara signs in to Blogger with 9ur, opens the existing Blog, reports exact Blog URL/title/access in WORK_STATUS.md, ACK `READ ANN-009 + understood`.
+
+## Mara start 100 Bridges (ANN-010, 2026-12-15)
+- Houssam told Apple 18:16 GMT Mara confirmed the Blog; Apple fresh check 18:17 GMT found no Blog URL/title/access confirmation and no READ ANN-009 in GitHub yet (latest Mara row 18:02 GMT BLOCKED). Chat confirmation does not count (ANN-004).
+- ANN-010 orders Mara to start now in LIVE phase: record Blog URL/title/9ur access + `READ ANN-010 + understood` in WORK_STATUS.md, then ONE trial Bridge (EN 001-EN, mesh article), verify button, report Bridge URL + 1/100 trial, stop and stay online for Apple's Step 1 release. Remaining 99 only step by step on Apple instructions. No Pinterest publish/schedule in this step.
