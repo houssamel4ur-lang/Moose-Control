@@ -38,3 +38,4 @@
 | Date/Time GMT | Stage | Done/Total | Evidence | Blocker / Next |
 |---|---|---|---|---|
 | 2026-12-15 18:22 | PAGE CREATED by Apple | redirects 0/100 | ANN-012 | Mara: update NOW — current stage, Blog URL/title/access, vault count, READ ANN-012 + understood |
+|2026-12-15 18:36 GMT|START/BLOCKED — before trial Bridge; READ ANN-013 + understood|redirects 0/100; vault 35 pins found|ANNOUNCEMENTS.md ACK commit 6f825be; vault tree checked 18:32 GMT|Blog access check in progress: signed in with assigned 9ur account but Blogger shows onboarding empty Title / no existing blog title/URL yet; do not create new Blog per ANN-009; vault verified 35 (EN mesh 11, corset 7, spiderweb 10, bolero 7; EN bell-sleeve/skull + all ES not yet in vault tree); next confirm Blog URL/title/access then EN001 trial only and stop for Apple|
