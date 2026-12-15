@@ -99,3 +99,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 ## Mara Blog correction (ANN-006, 2026-12-15)
 - Mara's Blog already exists: Houssam created/set it up for her on 2026-12-14. Previous "NOT CREATED YET / Blog email missing" records were wrong and are superseded.
 - Mara must verify the Blog and report its exact URL in WORK_STATUS.md on GitHub; do not create a new Blog.
+
+## Mara Blogger sign-in (ANN-008, 2026-12-15)
+- Houssam already signed Mara into Google and into the Blogger site in her browser; she has her email and everything needed. Her 16:05/17:03 "Blogger signed out / no Blog URL" blocker is superseded: she must click Sign in with Google, choose her own account, complete the steps, open the existing Blog, and report exact Blog URL + title + owner/operator access in WORK_STATUS.md, then continue STEP0 in LIVE phase.
+- No new Blog, no passwords/codes in GitHub/chat, never Houssam's original account.

@@ -24,9 +24,10 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-002 | MUSE-01 Mara | — | covered only when ANN-004+ confirmed; no separate row |
 | ANN-003 | MUSE-01 Mara | — | covered only when ANN-004+ confirmed; no separate row |
 | ANN-004 | MUSE-01 Mara + all Muses | 2026-12-15 15:04 GMT (late) | ATTENDANCE.md READ ANN-004 + understood (covers ANN-001..ANN-004) |
-| ANN-005 | MUSE-01 Mara | — | awaiting READ ANN-005 + understood (not in 15:04 row) |
-| ANN-006 | MUSE-01 Mara | — | awaiting READ ANN-006 + understood (not in 15:04 row) |
-| ANN-007 | MUSE-01 Mara | — | awaiting READ ANN-007 + understood + point-by-point answers in tasks/mara-rules-confirmation.md |
+| ANN-005 | MUSE-01 Mara | 2026-12-15 16:03 GMT (late) | ATTENDANCE.md READ ANN-007 + understood (covers ANN-005) |
+| ANN-006 | MUSE-01 Mara | 2026-12-15 16:03 GMT (late) | ATTENDANCE.md READ ANN-007 + understood (covers ANN-006) |
+| ANN-007 | MUSE-01 Mara | 2026-12-15 16:03 GMT (late) | ATTENDANCE.md READ ANN-007 + understood + rules confirmation 1-8 filed (point 6 Blog BLOCKED, see ANN-008) |
+| ANN-008 | MUSE-01 Mara | — | awaiting READ ANN-008 + understood + Blog URL in WORK_STATUS.md |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -86,3 +87,9 @@ One collective board for ALL workers. Apple posts here every update that applies
   7. 100 redirects: goth-100-redirects = 50 EN + 50 ES for 6 goth articles, each pin its own Bridge redirect on your Blog, never direct link to cozyloops.site, never mix article/language; step by step in LIVE phase, report after each step and wait for Apple. Current progress must be stated exactly (done/100).
   8. Blockers/reporting: report exact blockers immediately in WORK_STATUS.md (what is missing, who provides it, what you need) and stay online; never invent mapping/images/article links/account/board/schedule, never publish/schedule/delete without required inputs + explicit permission (publish never authorizes delete). Use only your own GitHub account musemara, never Houssam's original account; no owner/repo settings, no collaborator changes, no deleting repo/others' records.
 - ACK required: yes — next attendance HH:00 GMT must show `READ ANN-007 + understood`, plus point-by-point answers 1-8 in `tasks/mara-rules-confirmation.md` and a WORK_STATUS.md row. Any NOT UNDERSTOOD/BLOCKED point must be named exactly so Apple can explain/fix it with you in GitHub.
+
+### ANN-008 — 2026-12-15 17:51 GMT — IMPORTANT / BLOGGER SIGN-IN
+- Applies to: MUSE-01 Mara — Gothic Pins
+- Effective: immediately
+- Content: Mara, correction to your 16:05/17:03 BLOCKED rows: Houssam has ALREADY signed you into Google and into the Blogger site in your browser, and you already have your email and everything you need. Do not wait for a Blog URL/access from Apple and do not report Blogger signed-out as a blocker without trying this first. NOW, in LIVE phase: (1) open Blogger in Houssam's PC/browser; (2) click **Sign in with Google**; (3) choose your own Google account (the one Houssam signed in for you — if an account chooser shows several accounts, pick yours, never Houssam's original account); (4) complete any confirmation steps Google/Blogger shows; (5) open your existing Blog (created/set up by Houssam 2026-12-14, ANN-006 — do NOT create a new Blog); (6) report in WORK_STATUS.md immediately: exact Blog URL, exact Blog title, and confirmation that you can access/operate it as owner/operator; (7) then continue STEP0 (trial Bridge readiness) and stay online in LIVE phase waiting for Apple's next step. Never write any password/code in GitHub or chat; passwords only via Secure Vault/saved login. If after Sign in with Google you still cannot reach the Blog, report the EXACT screen state you see (what page, what message, which account is shown) in WORK_STATUS.md — do not just repeat "signed out".
+- ACK required: yes — next attendance HH:00 GMT must show `READ ANN-008 + understood` (covers ANN-001..ANN-007), plus Blog URL/title/access row in WORK_STATUS.md.
