@@ -86,7 +86,7 @@
       "recorded": "2026-12-15",
       "read_confirmation": "By announcement number in ATTENDANCE.md, exact format READ ANN-XXX (+ understood if ACK REQUIRED); no newest number = not received"
     },
-    "accounts_exception": "MUSE-01 Mara assigned 12 Pinterest accounts (Houssam, 2026-12-15, ANN-002)",
+    "accounts_exception": "MUSE-01 Mara assigned 12 Pinterest accounts total (Houssam, 2026-12-15, ANN-002); phase 1 starts now with only pin08, pin09, pin10, remaining 9 later on new instructions (ANN-005)",
     "github_access": "Each Muse own GitHub account, invited only to Moose-Control; never Houssam original account. Mara: musemara accepted 2026-12-15"
   },
   "agents": [
@@ -112,7 +112,11 @@
       "name": "Mara — Gothic Pins",
       "role": "Specialist",
       "niche": "Gothic crochet",
-      "pinterest_accounts": [],
+      "pinterest_accounts": [
+        "pin08",
+        "pin09",
+        "pin10"
+      ],
       "pinterest_accounts_expected": 12,
       "blog": null,
       "email_for_blog": null,
@@ -123,39 +127,41 @@
         "pin10"
       ],
       "status": "BLOCKED_EXTERNAL",
-      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-004 + understood, LIVE STEP0 confirm 12 files + Blog status, report WORK_STATUS.md, stay online. Needs Houssam: Blog email, 12 account names, pin08/09/10 mapping+images+article links+account/board/schedule",
+      "blocker": "Next Mara: attendance HH:00 GMT READ ANN-005 + understood; start/check only pin08/pin09/pin10, report exact status/blockers in WORK_STATUS.md, stay online LIVE. Remaining 9 accounts later on new instructions. Needs Houssam/Apple: Blog email, pin08/09/10 mapping+images+article links+board/schedule",
       "id": "MUSE-01",
       "vault_section": "vault/MUSE-01-mara-gothic-pins/",
       "vault_inbox_count": 0,
       "training": "NOT STARTED",
       "github_username": "musemara",
-      "github_invite": "accepted 2026-12-15 14:40 GMT (Houssam confirmed)"
+      "github_invite": "accepted 2026-12-15 14:40 GMT (Houssam confirmed)",
+      "pinterest_accounts_active_now": 3,
+      "pinterest_accounts_remaining_later": 9
     }
   ],
   "tasks": [
     {
       "id": "pin08",
       "assigned_to": "Mara — Gothic Pins",
-      "status": "BLOCKED",
+      "status": "ACTIVE NOW / BLOCKED_EXTERNAL",
       "inputs_provided": false,
       "evidence": null,
-      "next": "Provide mapping, image, article link, account/board/schedule"
+      "next": "Mara starts/checks this account/assignment now (ANN-005) and reports exact status/blocker; Apple/Houssam provide mapping, image, article link, board/schedule before publish/schedule"
     },
     {
       "id": "pin09",
       "assigned_to": "Mara — Gothic Pins",
-      "status": "BLOCKED",
+      "status": "ACTIVE NOW / BLOCKED_EXTERNAL",
       "inputs_provided": false,
       "evidence": null,
-      "next": "Provide mapping, image, article link, account/board/schedule"
+      "next": "Mara starts/checks this account/assignment now (ANN-005) and reports exact status/blocker; Apple/Houssam provide mapping, image, article link, board/schedule before publish/schedule"
     },
     {
       "id": "pin10",
       "assigned_to": "Mara — Gothic Pins",
-      "status": "BLOCKED",
+      "status": "ACTIVE NOW / BLOCKED_EXTERNAL",
       "inputs_provided": false,
       "evidence": null,
-      "next": "Provide mapping, image, article link, account/board/schedule"
+      "next": "Mara starts/checks this account/assignment now (ANN-005) and reports exact status/blocker; Apple/Houssam provide mapping, image, article link, board/schedule before publish/schedule"
     }
   ],
   "scorecard": {
@@ -209,5 +215,16 @@
     "blocker": "Mara Blog email/creation + trial Bridge (ZIP/inventory/isolation DONE)",
     "division": "Apple step-by-step LIVE phase: Step0 inventory/trial, Steps1-6 EN files, Steps7-12 ES files, final report; report after each step and wait online for new instructions"
   },
-  "no_direct_contact_houssam": "ANN-004: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything."
+  "no_direct_contact_houssam": "ANN-004: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything.",
+  "mara_account_phase": {
+    "announcement": "ANN-005",
+    "total_accounts": 12,
+    "active_now": [
+      "pin08",
+      "pin09",
+      "pin10"
+    ],
+    "remaining_later": 9,
+    "rule": "Work only on pin08/pin09/pin10 until new instructions arrive; remaining 9 given later to reach total 12; do not invent/open/touch other accounts"
+  }
 }

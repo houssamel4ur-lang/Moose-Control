@@ -24,6 +24,7 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-002 | MUSE-01 Mara | — | awaiting READ ANN-002 + understood |
 | ANN-003 | MUSE-01 Mara | — | awaiting READ ANN-003 + understood |
 | ANN-004 | MUSE-01 Mara + all Muses | — | awaiting READ ANN-004 + understood |
+| ANN-005 | MUSE-01 Mara | — | awaiting READ ANN-005 + understood |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
@@ -57,3 +58,9 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Effective: immediately
 - Content: Mara and every Muse are FORBIDDEN to contact Houssam directly in chat for anything — no messages, instructions, questions, reports, alerts, or requests of any kind. Communication is only with Apple inside Moose-Control on GitHub. If something needs Houssam's intervention, the Muse tells Apple inside GitHub (WORK_STATUS.md / task report / alerts), Apple tells Houssam in Apple's chat, and Houssam then acts. Houssam is never an intermediary between Apple and any Muse, and no Muse ever asks Houssam to relay anything.
 - ACK required: yes — first attendance after this must show `READ ANN-004 + understood` (this also covers ANN-001..ANN-003).
+
+### ANN-005 — 2026-12-15 15:02 GMT — IMPORTANT
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Mara, your total assignment remains **12 Pinterest accounts**, but **start now with only the 3 Pinterest accounts/assignments already given to you: pin08, pin09 and pin10**. Work only on these 3 until new instructions arrive from Apple. The remaining **9 accounts** will be given later, bringing your total to 12; do not invent, open, or touch any other accounts before those instructions. Report your start/status and any exact blocker for pin08/pin09/pin10 in WORK_STATUS.md and stay in LIVE phase waiting for Apple. No publish/schedule without the required inputs and explicit instruction.
+- ACK required: yes — first attendance after this must show `READ ANN-005 + understood` (this also covers ANN-001..ANN-004).

@@ -3,10 +3,10 @@
 - Vault section: `vault/MUSE-01-mara-gothic-pins/` — access Mara only (+Apple/Houssam); inbox empty, pin08/09/10 inputs pending. Take pins only from own section; after verified publish/schedule + published-log entry, delete pin image from vault to keep space; never delete if blocked/unverified.
 - Role: Gothic crochet specialist
 - Tasks: pin08, pin09, pin10
-- Pinterest accounts: **12 assigned accounts** (Houssam, 2026-12-15) — NOT ASSIGNED YET (needs 12 names)
+- Pinterest accounts: **12 total assigned** (Houssam, 2026-12-15); **start now with only 3: pin08, pin09, pin10** (ANN-005); remaining 9 later when Apple gives new instructions
 - Blog: NOT CREATED YET (email to be provided by Houssam; Mara is owner/operator)
 - GitHub: musemara — Moose-Control invitation accepted (Houssam confirmed 2026-12-15 14:40 GMT); write attendance/reports only from own account
-- Next step: attendance HH:00 GMT `READ ANN-004 + understood`, LIVE STEP0 (confirm 12 files + Blog status), report WORK_STATUS.md, stay online
+- Next step: attendance HH:00 GMT `READ ANN-005 + understood`; start/check only pin08/pin09/pin10, report exact status/blockers in WORK_STATUS.md, stay online LIVE waiting for Apple
 - Status: BLOCKED_EXTERNAL
-- Blocker: 12 account names, email, pin mapping/images/article links
+- Blocker: remaining 9 accounts not yet given; Blog email and pin08/pin09/pin10 mapping/images/article links/board/schedule still missing in registry
 - Rules: Pinterest only in Houssam PC/browser; hourly Moose Control check; Bridge on own Blog for every pin; never link pin directly to article site; no publish/schedule/delete without explicit permission.
