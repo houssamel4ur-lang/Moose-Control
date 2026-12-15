@@ -28,10 +28,11 @@ One collective board for ALL workers. Apple posts here every update that applies
 | ANN-006 | MUSE-01 Mara | 2026-12-15 16:03 GMT (late) | ATTENDANCE.md READ ANN-007 + understood (covers ANN-006) |
 | ANN-007 | MUSE-01 Mara | 2026-12-15 16:03 GMT (late) | ATTENDANCE.md READ ANN-007 + understood + rules confirmation 1-8 filed (point 6 Blog BLOCKED, see ANN-008) |
 | ANN-008 | MUSE-01 Mara | 2026-12-15 18:01 GMT (late) | ATTENDANCE.md READ ANN-008 + understood; Blog URL still pending (account-chooser blocker, see ANN-009) |
-| ANN-009 | MUSE-01 Mara | — | awaiting READ ANN-009 + understood + Blog URL/title/access in WORK_STATUS.md (fresh check 18:17 GMT: not yet in GitHub) |
-| ANN-010 | MUSE-01 Mara | — | awaiting READ ANN-010 + understood + Blog confirmation row + trial Bridge report in WORK_STATUS.md |
-| ANN-011 | MUSE-01 Mara | — | awaiting READ ANN-011 + understood + vault count confirmation (100) in WORK_STATUS.md |
-| ANN-012 | MUSE-01 Mara + all Muses | — | awaiting READ ANN-012 + understood + Mara status-page heartbeat update NOW |
+| ANN-009 | MUSE-01 Mara | 2026-12-15 18:33 GMT | WORK_STATUS.md + status/MUSE-01-mara-gothic-pins.md READ ANN-009 + understood; Blog access check in progress, Blog URL/title/access not yet confirmed, no new Blog created |
+| ANN-010 | MUSE-01 Mara | 2026-12-15 18:33 GMT | WORK_STATUS.md + status/MUSE-01-mara-gothic-pins.md READ ANN-010 + understood; trial Bridge not started, redirects 0/100, EN001 trial only after Blog confirmation then stop for Apple |
+| ANN-011 | MUSE-01 Mara | 2026-12-15 18:33 GMT | WORK_STATUS.md + status/MUSE-01-mara-gothic-pins.md READ ANN-011 + understood; vault count verified 35 pins found at 18:32 GMT (EN mesh 11, corset 7, spiderweb 10, bolero 7; EN bell-sleeve/skull and all ES not yet in vault tree), not assumed 100 |
+| ANN-012 | MUSE-01 Mara + all Muses | 2026-12-15 18:33 GMT | status/MUSE-01-mara-gothic-pins.md heartbeat update filed; READ ANN-012 + understood |
+| ANN-013 | MUSE-01 Mara | 2026-12-15 18:33 GMT | WORK_STATUS.md + status/MUSE-01-mara-gothic-pins.md READ ANN-013 + understood; sacred laws noted, Bridges verified before Pinterest, no publish without explicit permission |
 
 ## Announcement format
 ### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
