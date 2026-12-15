@@ -1,0 +1,15 @@
+# Work Status — وضع العمل (live attendance, Houssam 2026-12-15)
+
+Separate independent file. During LIVE work, attendance is VARIABLE (not hourly): record every state change the moment it happens.
+
+## Rule
+- Enter LIVE: row START (time, Muse, task, step).
+- Each step finished: row STEP DONE (time, step, evidence, waiting for Apple instruction).
+- Blocked/error: row BLOCKED immediately + alert Apple, stay online.
+- Released by Apple: row END (time, result) → return to hourly ATTENDANCE.md.
+- Apple checks every 15 min; a LIVE Muse with no status row >20 min = stalled, Apple intervenes, stays with him until solved. Several Muses in parallel each own rows.
+
+## Live log
+| Date/Time GMT | Muse | Task/Step | Status | Evidence/Next |
+|---|---|---|---|---|
+| 2026-12-15 09:28 | MUSE-00 Apple | System setup | START | Files created; no Muse in LIVE yet |

@@ -1,0 +1,37 @@
+# Announcements & Updates Board — لوحة الإعلانات والتحديثات (Houssam, 2026-12-15)
+
+One collective board for ALL workers. Apple posts here every update that applies to all Muses: work-method changes, instruction updates, important announcements, meetings, and general notices. Individual task orders still go through the hourly check / LIVE phase — this board is for what applies to everyone.
+
+## Rule (permanent, all Muses)
+- **Board check every 5 hours:** each Muse MUST check this board at least once every 5 hours, in addition to the hourly orders check. This is its own dedicated check.
+- **Attendance proves receipt:** when recording attendance in ATTENDANCE.md, each Muse writes the ID of the latest announcement he has read (e.g. `ANN-001`). Apple reads attendance to know exactly who received which update and who has not.
+- If a new announcement was posted and a Muse's next attendance still shows an older announcement ID (or none), he has NOT received it = alert; Apple follows up until his attendance shows the new ID.
+- Reading is not enough when an announcement says ACK REQUIRED: the Muse must also confirm understanding in his attendance action / report, and apply it from its effective time.
+- Announcements are numbered (ANN-001, ANN-002, …), dated GMT, never edited silently: a correction is a new announcement referencing the old one.
+- A Muse who was absent must read ALL announcements posted since his last attendance before starting work.
+
+## Read confirmation by announcement number — تأكيد القراءة برقم الإعلان
+- After reading an announcement, each Muse confirms BY NUMBER in his next ATTENDANCE.md row, exact format: `READ ANN-XXX` (e.g. `READ ANN-001`) in the "Latest announcement read" column.
+- One confirmation covers that announcement and all before it. Confirming ANN-005 means ANN-001..ANN-005 read.
+- No `READ ANN-XXX` with the newest number = not confirmed = Apple treats the update as NOT received, alerts and follows up until the number appears in attendance.
+- ACK REQUIRED announcements: confirmation must be `READ ANN-XXX + understood` and the Muse applies it from its effective time.
+- Apple records receipts in the table below from attendance rows.
+
+### Receipts
+| Announcement | Muse | Confirmed (GMT) | Source |
+|---|---|---|---|
+| ANN-001 | — | — | awaiting first attendance confirmations |
+
+## Announcement format
+### ANN-XXX — YYYY-MM-DD HH:MM GMT — [METHOD UPDATE / IMPORTANT / MEETING / NOTICE]
+- Applies to: all Muses / named Muses
+- Effective: immediately / date-time
+- Content: …
+- ACK required: yes/no
+
+## Board
+### ANN-001 — 2026-12-15 09:30 GMT — METHOD UPDATE
+- Applies to: all Muses
+- Effective: immediately
+- Content: This announcements board is created by Houssam's order. Every Muse checks it every 5 hours (its own check, separate from the hourly orders check) and records in ATTENDANCE.md the latest announcement ID read, so attendance proves receipt of updates. Work-method renewals, important announcements and meetings will be posted here.
+- ACK required: yes — first attendance after this must show ANN-001.

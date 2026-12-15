@@ -1,0 +1,14 @@
+# Attendance Register — سجل الحضور (all workers, Houssam 2026-12-15)
+
+One collective file for ALL workers. **Attendance at top of every hour GMT (HH:00 GMT).** Every hourly check, each Muse MUST record attendance here — proof he visited. No attendance = not checked = absence.
+
+## Rule
+- At every hourly check, append one row: date/time (GMT), Muse ID+name, instructions found? (yes/no), read confirmation by announcement number: exact format `READ ANN-XXX` for the latest announcement read from ANNOUNCEMENTS.md (checked every 5h; add `+ understood` if ACK REQUIRED), action taken. The announcement ID in attendance is proof of receipt: an old ID after a new announcement = not received = alert.
+- If instructions concerning him exist: record, then immediately enter LIVE phase (see COMMUNICATION.md) and record attendance in WORK_STATUS.md instead during work.
+- Apple checks this register every 15 minutes. Missing hourly attendance = alert (P2; P1 if task open). Repeated absence 3x = stop tasks + retraining.
+- Never backdate or fake a row. Late = record actual time + "late".
+
+## Register
+| Date/Time GMT | Muse | Instructions? | Latest announcement read | Action |
+|---|---|---|---|---|
+| 2026-12-15 09:28 | MUSE-00 Apple | — | — | Register created by Houssam order; Mara attendance before this: NO RECORD (never proved hourly visits) |

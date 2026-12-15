@@ -1,0 +1,84 @@
+# Moose Control — Registry / سجل كل Muse
+
+Last updated: 2026-12-15
+Owner: Houssam El Ouardy
+Leader/coordinator: Apple
+
+## How Apple uses this registry
+- One row per Muse. Apple reads this before assigning any task.
+- Each Muse checks Moose Control hourly for tasks assigned by name.
+- Update status whenever: task assigned, started, blocked, done, accounts/blog change.
+- No article links stored here. Pin images + article links arrive inside each task.
+- No passwords/secrets/tokens here ever. Email for Blog is provided by Houssam; password only via Secure Vault/saved login.
+- Pinterest only inside Houssam's PC/browser. Never cloud browser.
+- Each Muse: exactly 10 assigned Pinterest accounts + own Blog (owner/operator) for Bridge posts.
+- We provide pins + article links; Muse creates Bridge on own Blog, publishes/schedules pin linking to Bridge, verifies, reports.
+
+## Agents
+
+| Muse | Role / niche | Pinterest accounts (10) | Blog | Email for Blog | Current tasks | Status | Blocker / next |
+|---|---|---|---|---|---|---|---|
+| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Waiting Houssam inputs for Mara |
+| MUSE-01 Mara — Gothic Pins | Gothic crochet, pin08/pin09/pin10 | NOT ASSIGNED YET (0/10 named) | NOT CREATED YET | NOT PROVIDED YET | pin08, pin09, pin10 (mapping pending) | BLOCKED | Needs: 10 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
+
+## Task board
+
+| Task | Assigned to | Inputs provided | Status | Evidence | Next |
+|---|---|---|---|---|---|
+| pin08 | Mara — Gothic Pins | No | BLOCKED | — | Houssam/Apple provide mapping, image, article link, account/board/schedule |
+| pin09 | Mara — Gothic Pins | No | BLOCKED | — | Same |
+| pin10 | Mara — Gothic Pins | No | BLOCKED | — | Same |
+
+## Pin vault
+- Rules/structure: `PIN_VAULT.md`. Each Muse numbered identity MUSE-XX, own section `vault/MUSE-XX-<name>/` (inbox/working/published-log), access own section only (Apple/Houssam all).
+- We produce pins and drop them in his inbox; he takes from own section only, Bridge + publish/schedule + verify, logs metadata in published-log, then deletes pin image from vault to keep space. Never delete before verified publish/schedule or if blocked.
+
+## Adding a new Muse (template)
+Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name, role/niche, 10 Pinterest account names, Blog URL, email provided by Houssam (address only, never password), tasks, status, blocker/next. Create `agents/<name>.md`, `tasks/<name>.md`, and vault section from `vault/_template-MUSE-XX/`.
+
+## Daily scorecard
+- Template/rules: `SCORECARD.md` — per Muse, per Pinterest account, per Blog/Bridge, filled daily by Apple from each Muse's report.
+- Daily files: `scorecards/YYYY-MM-DD.md` (latest: `scorecards/2026-12-15.md`).
+- Triggers: 0 clicks/saves 7 days → change/pause account; repeated errors → correction then pause; broken Bridge → fix same day; no report → NO REPORT + follow-up. Scale only with stable quality/results; start few accounts first.
+
+## Error alerts / backup / training
+- Alerts: `ERROR_ALERTS.md` — P1 فوري / P2 نفس النهار / P3 عادي، صيغة إلزامية، سجل `alerts/log.md`. تكرار الخطأ 3 مرات = إيقاف + إعادة تدريب.
+- Backup: `BACKUP.md` + `backups/backup.sh` — نسخة يومية مؤرخة فـ`backups/YYYY-MM-DD/` (بلا أسرار، بلا صور pins)، آخر 14 يوم + نهاية الشهر.
+- Training: `TRAINING.md` — منهج موحد 8 وحدات + اختبار تجريبي قبل أي خدمة حقيقية؛ سجل كل Muse فـ`training/`. Mara: NOT STARTED.
+
+## Communication rule (Houssam, 2026-12-15)
+- The hourly check has ONE purpose: each Muse comes to take orders/instructions from Apple.
+- Separately, any Muse contacts Apple AT ANY TIME, immediately, for any error, question, inquiry or problem — never wait for the hourly check.
+- When a problem needs a solution, that Muse stays online/on the line with Apple until it is solved.
+- Apple checks every 15 minutes; if a Muse is on the line, Apple stays with him until the problem is resolved, then normal operation resumes.
+- Apple must be able to communicate with several Muses at the same time (parallel), without dropping any of them.
+
+## ANTI-FORGET LOCK — anti-forget lock (Houssam, 2026-12-15 — all Muses)
+- Full text: `COMMUNICATION.md` § قفل ضد السهو. Training module 10 (`TRAINING.md`); included in the final prompt for every Muse.
+- Every task: open record + exact next action + owner + permission/decision status. A stated next step is executed immediately, not awaited.
+- "Waiting for a decision" only with a named decision + decider + re-check time; otherwise execute. A question is not a stop order.
+- Checks execute: hourly (specialist) / 15-min (Apple) reviews run any executable next action, not just report it pending.
+- Close only with DONE + verified evidence or Houssam's explicit cancellation. BLOCKED needs named obstacle + unblocker + re-check time.
+- 3 repeat stalls = tasks paused + retraining.
+
+## LIVE phase rule — المرحلة الحية (Houssam, 2026-12-15 — permanent, all Muses)
+- The hourly check is how a Muse discovers instructions concerning him. If instructions for him exist, he immediately enters the LIVE phase with Apple.
+- In LIVE phase he stays online with Apple by whatever channel is in use: receives instructions instantly, step by step; executes only the assigned step; the moment he finishes, he immediately reports where the work reached and waits online for new instructions.
+- Communication in LIVE phase is instant both ways — instructions, questions, errors, progress. He never waits for the next hourly check while a task is open, and never starts the next step without Apple's instruction.
+- When the work is finished and Apple releases him, he returns to the normal hourly check.
+- Apple checks every 15 minutes, stays with any Muse on the line until resolved/finished, and handles several Muses in parallel.
+- Flow: HOURLY CHECK -> instructions found -> LIVE (online, instant step-by-step) -> finished + released by Apple -> HOURLY CHECK.
+
+## Attendance — الحضور (Houssam, 2026-12-15, permanent)
+
+- **Attendance time (Houssam 2026-12-15): top of every hour GMT (HH:00 GMT)** — hourly check + attendance row at HH:00 GMT; late = record actual time + "late", never backdate.
+- Hourly check = record attendance in collective ATTENDANCE.md (all workers): time GMT, Muse, instructions found?, action. No row = absence = alert. Never backdate/fake.
+- LIVE work: attendance variable in separate WORK_STATUS.md: START, each STEP DONE, BLOCKED, END rows the moment they happen; stay online, report immediately, wait new instructions.
+- Apple checks both every 15 min, parallel Muses; missing hourly row or LIVE silence >20min = intervene until solved. Absence 3x = stop+retrain.
+
+## Announcements board — لوحة الإعلانات والتحديثات (Houssam, 2026-12-15, permanent)
+- ANNOUNCEMENTS.md is the collective board for updates applying to all workers: work-method renewals, instruction updates, important announcements, meetings.
+- Each Muse checks the board every 5 hours — its own dedicated check, separate from the hourly orders check.
+- Attendance proves receipt: ATTENDANCE.md rows include the latest announcement ID read (ANN-XXX). Attendance showing an older ID after a new announcement = not received = Apple alerts/follows up until updated.
+- ACK REQUIRED announcements also need explicit confirmation of understanding; apply from effective time. Absent Muse reads all announcements since his last attendance before working.
+- Read confirmation is BY ANNOUNCEMENT NUMBER: attendance column exact format `READ ANN-XXX` (+ `understood` if ACK REQUIRED). No newest number = not received.

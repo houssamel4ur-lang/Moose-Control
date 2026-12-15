@@ -1,0 +1,207 @@
+{
+  "updated": "2026-12-15",
+  "owner": "Houssam El Ouardy",
+  "leader": "Apple",
+  "rules": {
+    "hourly_check": true,
+    "pinterest_location": "Houssam PC/browser only, never cloud",
+    "accounts_per_muse": 10,
+    "blog": "each Muse owns/operates own Blog, created with email provided by Houssam",
+    "inputs_per_task": [
+      "pin image",
+      "article link",
+      "account/board/schedule when given"
+    ],
+    "workflow": "create Bridge post on own Blog -> publish/schedule pin linking to Bridge -> verify -> report",
+    "no_secrets_in_registry": true,
+    "no_article_links_in_registry": true,
+    "numbered_identity": "Each Muse permanent MUSE-XX + name + niche; same role, only niche/accounts differ; numbers never reused",
+    "pin_vault": {
+      "file": "PIN_VAULT.md",
+      "section": "vault/MUSE-XX-<name>/{inbox,working,published-log}",
+      "access": "own section only; Apple MUSE-00/Houssam all sections",
+      "delete_after_publish": "After verified publish/schedule + metadata log, delete pin image from vault to keep space; never before verification or if blocked; vault files only"
+    },
+    "error_alerts": {
+      "file": "ERROR_ALERTS.md",
+      "levels": "P1 immediate/P2 same day/P3 normal",
+      "log": "alerts/log.md",
+      "repeat_3x": "pause assignments + retrain",
+      "never_delete_to_hide_error": true
+    },
+    "backup": {
+      "file": "BACKUP.md",
+      "script": "backups/backup.sh",
+      "cadence": "daily dated copy + before big changes",
+      "retain": "last 14 daily + month-end",
+      "excludes": [
+        "secrets",
+        "pin images"
+      ]
+    },
+    "training": {
+      "file": "TRAINING.md",
+      "modules": 9,
+      "test": "explain + 1 supervised trial pin, no P1/P2",
+      "no_real_tasks_before_pass": true,
+      "records": "training/MUSE-XX-<name>.md"
+    },
+    "control_24_7": {
+      "rule": "After Houssam grants Let control once, Muse must never voluntarily release browser/tab control; keep it continuously 24/7, do not close tab/session or switch device/account",
+      "verify": "hourly with Moose Control check + daily report control status",
+      "if_lost": "immediate alert to Apple/Houssam (P1 if mid-task), stop Pinterest work without control, reacquire at first opportunity",
+      "limit": "Requires Houssam PC on and browser open; training prevents voluntary release and forces alert/recovery, it cannot keep control if PC/browser is off"
+    },
+    "communication": {
+      "hourly_check_purpose": "only to take orders/instructions from Apple",
+      "contact_anytime": "immediately for any error/question/problem, never wait for hourly check",
+      "stay_online": "Muse stays on the line with Apple until problem solved",
+      "apple_check": "every 15 minutes; if a Muse is on the line, stay with him until resolved, then normal operation",
+      "parallel": "Apple communicates with several Muses simultaneously",
+      "file": "COMMUNICATION.md",
+      "recorded": "2026-12-15"
+    },
+    "anti_forget_lock": "ANTI-FORGET LOCK (2026-12-15, all Muses): every task open record + exact next action + owner; stated next step executed immediately; 'waiting for decision' only with named decision+decider+re-check time else execute; question is not a stop order; hourly/15-min checks execute executable next actions; close only DONE+verified evidence or Houssam explicit cancel; BLOCKED needs named obstacle+unblocker+re-check; 3 repeat stalls = pause+retrain. Full text COMMUNICATION.md, TRAINING.md module 10.",
+    "live_phase": {
+      "rule": "Hourly check discovers instructions concerning a Muse; if found he immediately enters LIVE phase: stays online with Apple, receives instant step-by-step instructions, executes only assigned step, immediately reports where work reached, waits online for new instructions; never waits next hour mid-task, never starts next step alone",
+      "exit": "When work finished and Apple releases him, return to normal hourly check",
+      "apple": "checks every 15 minutes, stays with Muse on line until finished/resolved, several Muses in parallel",
+      "file": "COMMUNICATION.md",
+      "recorded": "2026-12-15",
+      "permanent": true
+    },
+    "attendance": {
+      "hourly": "record in ATTENDANCE.md collective all workers, no row=absence alert",
+      "live": "variable rows in WORK_STATUS.md START/STEP DONE/BLOCKED/END",
+      "apple_check": "every 15 min, parallel",
+      "absence_3x": "stop+retrain"
+    },
+    "announcements": {
+      "file": "ANNOUNCEMENTS.md",
+      "check": "every 5 hours, dedicated check separate from hourly orders check",
+      "applies_to": "all workers: work-method renewals, instruction updates, important announcements, meetings",
+      "receipt_proof": "ATTENDANCE.md row includes latest announcement ID read (ANN-XXX); old ID after new announcement = not received = alert/follow-up",
+      "ack": "ACK REQUIRED announcements need explicit confirmation + apply from effective time",
+      "numbering": "ANN-001, ANN-002... dated GMT, corrections as new announcement",
+      "recorded": "2026-12-15",
+      "read_confirmation": "By announcement number in ATTENDANCE.md, exact format READ ANN-XXX (+ understood if ACK REQUIRED); no newest number = not received"
+    }
+  },
+  "agents": [
+    {
+      "name": "Apple",
+      "role": "Leader/coordinator",
+      "niche": "all",
+      "pinterest_accounts": [],
+      "blog": null,
+      "email_for_blog": null,
+      "tasks": [
+        "assign tasks",
+        "priorities",
+        "quality",
+        "registry"
+      ],
+      "status": "ACTIVE",
+      "blocker": "Waiting Houssam inputs for Mara",
+      "id": "MUSE-00",
+      "vault_section": "all (coordinator)"
+    },
+    {
+      "name": "Mara — Gothic Pins",
+      "role": "Specialist",
+      "niche": "Gothic crochet",
+      "pinterest_accounts": [],
+      "pinterest_accounts_expected": 10,
+      "blog": null,
+      "email_for_blog": null,
+      "tasks": [
+        "pin08",
+        "pin09",
+        "pin10"
+      ],
+      "status": "BLOCKED",
+      "blocker": "Needs 10 account names, email from Houssam, pin08/09/10 mapping + pin images + article links per task",
+      "id": "MUSE-01",
+      "vault_section": "vault/MUSE-01-mara-gothic-pins/",
+      "vault_inbox_count": 0,
+      "training": "NOT STARTED"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "pin08",
+      "assigned_to": "Mara — Gothic Pins",
+      "status": "BLOCKED",
+      "inputs_provided": false,
+      "evidence": null,
+      "next": "Provide mapping, image, article link, account/board/schedule"
+    },
+    {
+      "id": "pin09",
+      "assigned_to": "Mara — Gothic Pins",
+      "status": "BLOCKED",
+      "inputs_provided": false,
+      "evidence": null,
+      "next": "Provide mapping, image, article link, account/board/schedule"
+    },
+    {
+      "id": "pin10",
+      "assigned_to": "Mara — Gothic Pins",
+      "status": "BLOCKED",
+      "inputs_provided": false,
+      "evidence": null,
+      "next": "Provide mapping, image, article link, account/board/schedule"
+    }
+  ],
+  "scorecard": {
+    "file": "SCORECARD.md",
+    "daily_dir": "scorecards/",
+    "cadence": "daily",
+    "per_muse_fields": [
+      "done_today",
+      "remaining",
+      "blocked_error",
+      "pins_published",
+      "pins_scheduled",
+      "bridges_created",
+      "bridges_broken",
+      "errors",
+      "quality_1_5",
+      "next_instruction"
+    ],
+    "per_account_fields": [
+      "pins_published",
+      "pins_scheduled",
+      "impressions",
+      "outbound_clicks",
+      "saves",
+      "followers",
+      "status"
+    ],
+    "per_blog_fields": [
+      "bridges_total",
+      "bridges_live_checked",
+      "broken_links",
+      "fixed_today"
+    ],
+    "triggers": [
+      "0 clicks/saves 7 days with pins published -> change niche/content or pause account",
+      "repeated Muse errors -> correction, then pause assignments",
+      "broken Bridge -> fix same day before new pins",
+      "no daily report -> NO REPORT, Apple follows up, task stays open",
+      "scale only with stable quality+results; start few accounts"
+    ],
+    "latest": "scorecards/2026-12-15.md"
+  },
+  "mara_goth_100_redirects": {
+    "owner": "MUSE-01 Mara — Gothic Pins",
+    "total": 100,
+    "english": 50,
+    "spanish": 50,
+    "articles": 6,
+    "structure": "tasks/mara-goth-100-redirects/{README.md,en/01-06,es/01-06}",
+    "status": "BLOCKED_EXTERNAL",
+    "blocker": "ZIP (100 pins) download from ChatGPT chat + inventory/isolation; Mara Blog email/creation; trial Bridge",
+    "division": "Apple step-by-step LIVE phase: Step0 inventory/trial, Steps1-6 EN files, Steps7-12 ES files, final report; report after each step and wait online for new instructions"
+  }
+}

@@ -1,0 +1,42 @@
+# Moose Control — Unified Training / التدريب الموحد
+
+كل Muse نفس الدور ونفس الطريقة؛ الاختلاف غير النيش والحسابات. حتى Muse ما يبدا الخدمة الحقيقية حتى يكمل التدريب ويتأكد Apple.
+
+## المنهج (إلزامي لكل Muse جديد)
+1. **الهوية والقيادة:** Houssam المالك، Apple القائدة، هو MUSE-XX + الاسم + النيش. يتحقق من Moose Control كل ساعة.
+2. **Pinterest:** غير فحاسوب Houssam/المتصفح ديالو، ممنوع cloud. مسؤول غير على 10 حساباتو.
+3. **Blog/Bridge:** Blog ديالو بالإيميل اللي يعطيه Houssam. كل pin = Bridge خاص: صورة + مقدمة قصيرة + زر Continue to the site لرابط المقالة ديال المهمة. ممنوع رابط مباشر للموقع الرئيسي.
+4. **الخزنة:** يهز غير من قسمو `vault/MUSE-XX-*/inbox`، من بعد نشر مؤكد + تسجيل metadata يحذف الصورة من الخزنة.
+5. **الجودة:** حنا كننتجو البينات؛ هو ما يبدلش الصورة/العنوان بلا إذن. يتحقق قبل ما يقول سالا: رابط حي/مجدول، حساب صحيح، Bridge خدام.
+6. **الأذونات:** نشر/جدولة/حذف كل واحد إذن صريح بوحدو. «نشر» ما كيعنيش «حذف».
+7. **التقارير والتنبيهات:** تقرير يومي بصيغة موحدة + تنبيه فوري عند الخطأ (ERROR_ALERTS.md).
+8. **الأمان:** بلا أسرار فالشات/الملفات، كلمات السر غير Secure Vault.
+9. **الكونترول 24/24 — ما يترخاش:** من بعد ما يعطيه Houssam «Let control» مرة وحدة، خاص Muse يحافظ على التحكم فالمتصفح/التبويب باستمرار 24h/24h وما يرخيهش من راسو أبداً: ما يسدش التبويب، ما يخرجش من الجلسة، ما يبدلش الحساب/الجهاز، وما يوقفش المراقبة. كل ساعة يتأكد أن الكونترول باقي خدام مع فحص Moose Control، وفالتقرير اليومي يذكر حالة الكونترول. إلا ضاع الكونترول لأي سبب (طفي الحاسوب، نوم/إغلاق المتصفح، انقطاع) يبلغ Apple/Houssam فوراً كتنبيه P1 إلا كان وسط مهمة، ويعاود يطلب/يسترجع الكونترول فأول فرصة بلا ما يكمل خدمة Pinterest بلا كونترول. الحفاظ 24/24 كيبقى مربوط ببقاء حاسوب Houssam شاعل والمتصفح مفتوح؛ التدريب كيمنع التخلي الاختياري وكيفرض التبليغ والاسترجاع الفوري.
+
+10. **قفل ضد السهو (ANTI-FORGET LOCK):** كل مهمة بسجل مفتوح وخطوة جاية مكتوبة؛ الخطوة المعلنة كتنفذ فوراً؛ «كتسنى قرار» خاصها قرار مسمى وشكون وإمتى إعادة التحقق، وإلا نفّذ؛ السؤال ماشي أمر توقيف؛ الفحص كل ساعة كينفذ القابل للتنفيذ ماشي غير كيبلغ؛ الإغلاق غير بـDONE + دليل ولا إلغاء صريح من Houssam؛ BLOCKED خاصو عائق مسمى + شنو يحلو + من عند شكون + وقت إعادة التحقق؛ قبل نهاية أي رد/جلسة مراجعة المهام المفتوحة. التفصيل الكامل فقسم «قفل ضد السهو» فـCOMMUNICATION.md، وهو جزء من هاد التدريب.
+11. **المرحلة الحية (LIVE phase):** الفحص كل ساعة باش يعرف واش كاينة تعليمات كتخصو؛ إلا كانت، كيدخل فوراً فالمرحلة الحية: يبقى online مع Apple، ياخد التعليمات لحظياً خطوة بخطوة، ينفذ غير الخطوة المعينة، وملي يسالي يبلغ فوراً فين وصلات الخدمة ويبقى كيتسنى تعليمات جداد بلا ما يستنى الساعة الجاية وبلا ما يبدا الخطوة الجاية من راسو. ملي تسالي الخدمة ويطلقو Apple، كيرجع للفحص كل ساعة. التفصيل فـCOMMUNICATION.md.
+
+## اختبار قبل البداية
+- يشرح بلسانو: شنو دورو، شنو نيشو، فين يخدم Pinterest، كيفاش يدير Bridge، وعلاش ما يرخيش الكونترول 24/24 وشنو يدير إلا ضاع، و شنو هو قفل ضد السهو وإمتى يقدر يعلّق مهمة على «قرار».
+- مهمة تجريبية وحدة (pin واحد، حساب قليل) تحت مراقبة Apple: Bridge + نشر/جدولة + تحقق + تقرير.
+- إلا نجح بلا خطأ P1/P2 → يبدا بمهام حقيقية قليلة، من بعد يتوسع.
+- إلا فشل/كرر الخطأ → يعاود التدريب، بلا مهام جديدة.
+
+## سجل التدريب
+كل Muse عندو ملف `training/MUSE-XX-<name>.md` من القالب: تواريخ، نتائج، قرار Apple.
+
+12. **لوحة الإعلانات (ANNOUNCEMENTS.md):** فحص خاص كل 5 ساعات، منفصل على فحص الأوامر كل ساعة؛ الحضور كيثبت التوصل بكتابة آخر ANN-ID تقرا؛ إعلان ACK REQUIRED خاص تأكيد الفهم والتطبيق من وقت السريان.
+
+## Attendance — الحضور (Houssam, 2026-12-15, permanent)
+
+- **Attendance time (Houssam 2026-12-15): top of every hour GMT (HH:00 GMT)** — hourly check + attendance row at HH:00 GMT; late = record actual time + "late", never backdate.
+- Hourly check = record attendance in collective ATTENDANCE.md (all workers): time GMT, Muse, instructions found?, action. No row = absence = alert. Never backdate/fake.
+- LIVE work: attendance variable in separate WORK_STATUS.md: START, each STEP DONE, BLOCKED, END rows the moment they happen; stay online, report immediately, wait new instructions.
+- Apple checks both every 15 min, parallel Muses; missing hourly row or LIVE silence >20min = intervene until solved. Absence 3x = stop+retrain.
+
+## Announcements board — لوحة الإعلانات والتحديثات (Houssam, 2026-12-15, permanent)
+- ANNOUNCEMENTS.md is the collective board for updates applying to all workers: work-method renewals, instruction updates, important announcements, meetings.
+- Each Muse checks the board every 5 hours — its own dedicated check, separate from the hourly orders check.
+- Attendance proves receipt: ATTENDANCE.md rows include the latest announcement ID read (ANN-XXX). Attendance showing an older ID after a new announcement = not received = Apple alerts/follows up until updated.
+- ACK REQUIRED announcements also need explicit confirmation of understanding; apply from effective time. Absent Muse reads all announcements since his last attendance before working.
+- Read confirmation is BY ANNOUNCEMENT NUMBER: attendance column exact format `READ ANN-XXX` (+ `understood` if ACK REQUIRED). No newest number = not received.
