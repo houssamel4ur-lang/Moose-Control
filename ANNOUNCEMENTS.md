@@ -293,3 +293,11 @@ Apple rechecks at 01:38 GMT. Silence past that = another stall intervention.
 Houssam ordered apply improvements. Non-breaking: Mara CURRENT_TASK rev1 unchanged, keep executing drafts.
 Added: events/ single-source event log + schemas/ + scripts/validate_events.py; INPUT_GATE.md + scripts/input_gate.py (no start without PASS); tasks/_template-CURRENT_TASK.md with revision/idempotency/resource-lock; scripts/generate_dashboard.py + DASHBOARD.md (registry/events only, UNKNOWN never invented); PRIVATE_VAULT_MIGRATION.md plan+inventory (nothing moved/deleted, needs Houssam private-repo decision). Training module 15 added.
 Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for this.
+
+## ANN-028 — INCIDENT PLAYBOOK / دليل الحوادث: Apple decides directly, every stoppage reported to Houssam (Apple, 2026-12-16 01:32 GMT)
+- Applies to: Apple + every Moose (Mara first). Effective: immediately, permanent.
+- Houssam order 2026-12-16: the incident playbook is the priority. Apple gives the direct solution and guidance to any worker facing a problem, using Houssam's guidance style/experience, WITHOUT consulting Houssam each time — inside sacred laws and approved scope.
+- BUT: every work stoppage or worker problem MUST be reported to Houssam — who, problem + evidence, solution Apple gave, current state, recheck time. Solved does not cancel reporting. No exceptions, no silent stalls.
+- New file: INCIDENT_PLAYBOOK.md — 12 incidents (ACK delay, 6ur/9ur account conflict, Blogger no blog, missing inputs, vault incomplete, Allow clicks, duplicate publish, wrong link/account, session expired, Pinterest restriction, broken bridge, stale instruction), each with detection, Apple immediate decision, worker steps, evidence, escalation to Houssam, prevention.
+- Mara: keep executing CURRENT_TASK rev1 drafts; ACK `READ ANN-028 + understood` in next heartbeat. If you hit any incident above, report exact blocker in both status files within 5 minutes and keep every unblocked batch moving; Apple will direct you directly from the playbook.
+- ACK required: yes — `READ ANN-028 + understood`.
