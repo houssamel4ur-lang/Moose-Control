@@ -535,3 +535,9 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Mara one check only: if 6ur present + switch allowed, she selects/activates it herself; else STOP — do not retry until condition changes.
 - Report exactly one of: `AUTH_VERIFIED` Domain A, or `BLOCKED_AUTH` reference (exact screen text shown).
 - ACK required: `READ ANN-051 rev23`.
+
+## ANN-052 — 2026-12-16 — Delegation, CURRENT_TASK rev24 CHECK_INPUTS_ONLY (Mara)
+- Apple decides daily + Mara routine unblock; unknown submit verify before retry; blocker owner/resume named; Houssam only auth/permissions/budget/outside scope.
+- COMMUNICATION LIVE: report, then continue approved chain.
+- 002-ES fix: unblocks Apple escalation; BLOCKED_AUTH Mara verify inputs only, no switch/no publish, stop before Pinterest. Batch unblocks Apple.
+- ACK required: `READ ANN-052 rev24`.
