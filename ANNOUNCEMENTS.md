@@ -739,3 +739,14 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
 - Unknown outcome (timeout/unclear save): verify board + scheduled queue first; retry only if proven absent — never blind-retry, never delete to fix.
 - Law 12: ACK ANN-067/rev37 within 5 min of seeing, herself as musemara in both status files, seen + ACK times separate. Law 13: 24/24 control HELD/LOST per surface in every heartbeat/report. Never chat Houssam; report to Apple in-repo only.
 - If control is LOST, account is not seraphinasloane, AUTH_PREFLIGHT fails, or a Bridge/Continue check fails: STOP that batch, publish nothing further, report exact evidence + resume point in both status files.
+
+
+## ANN-068 (2026-12-16 13:58 GMT) — SCALING GATE: wait 3 error-free batches before scaling. CURRENT_TASK-mara.md rev38.
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness). Effective: immediately. Authority: Houssam 2026-12-16 13:58 GMT. Author: Apple (museapple, web editor).
+- SCALING GATE: no scaling until Mara completes 3 consecutive error-free batches AND passes a recovery drill. A batch with any error does not count toward the 3 and breaks the consecutive streak. Only after the gate is passed may scaling begin, and then only ONE variable changes at a time.
+- Until the gate is passed: NO new Moose, NO new accounts, NO new niches.
+- REV37 ROLLOUT PRESERVED: the Spanish remaining-49 rollout continues unchanged — same pilot method, 3/day, category order mesh 6, corset 11, spiderweb 7, bolero 10, bell 6, skull 9 = 49, first batch next 3 mesh 018-ES, 032-ES, 048-ES. DO NOT republish 002-ES. Scaling preparation only may run in parallel; no scaling execution before the gate.
+- BATCH EVIDENCE (every batch, no exceptions): report running counts Bridges x/100 and Spanish x/50, plus errors: zero — or list every error exactly. Also keep the rev37 per-batch evidence: exact scheduled time (GMT) per pin, pin/Bridge URLs, and exact title/description/tags/hashtags/destination fields.
+- Law 12: ACK ANN-068/rev38 within 5 minutes of seeing, with understanding, herself as musemara in both status files (status/MUSE-01-mara.md + status/mara-heartbeat.md), seen time + ACK time as separate fields; LIVE check ANNOUNCEMENTS + CURRENT_TASK every 5 minutes; heartbeat every 5 minutes even while busy.
+- Law 13: browser/tablet control Houssam grants is held 24/24, never released/closed/allowed to lapse; every heartbeat states HELD or LOST per surface with evidence; any loss reported immediately with evidence, timeline and source.
+- Pinterest only in Houssam's PC browser, never cloud/Mara session. Never chat Houssam; report to Apple in-repo only.
