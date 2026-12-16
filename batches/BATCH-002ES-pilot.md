@@ -1,13 +1,13 @@
 # Batch Card — BATCH-002ES-pilot
 - Owner Moose: MUSE-01 Mara | Pinterest account: pin10 seraphinasloane | Article: crochet-black-lace-mesh-crop-top | Bridge domain: A gothcrochetmeshtop.blogspot.com
-- Pins: 002-ES (1/1 pilot, Spanish 1/50)
-- Status: BRIDGE_EXISTS_VERIFIED 06:30 GMT | Pin instructed NOW by ANN-054 rev25 (2026-12-16) + ANN-055 Law 11 session-first
+- Pins: 002-ES (1/1 pilot, Spanish 1/50) | Progress: Bridges 1/100, Spanish pins 0/50
+- Status: BRIDGE_EXISTS_VERIFIED 06:30 GMT | Pin instructed by ANN-054 rev25 + ANN-055 Law 11 session-first | CORRECTION ANN-056 rev26 (2026-12-16 09:17 GMT): Mara 09:15 GMT BLOCKED_EXTERNAL was wrong browser + wrong pin number (pin08 in Mara cloud) — Pinterest NEVER in Mara browser/cloud, ONLY Houssam PC browser pin10 seraphinasloane; pin08/pin09 untouched
 - Bridge URL: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html
 - Article URL: https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/
-- Next step (owner Mara): session inventory + AUTH_PREFLIGHT + CONTROL_PINTEREST gates, then publish pilot pin 002-ES exactly per ANN-054 / CURRENT_TASK rev25 specs, verify live, report pin URL + exact fields + GMT, then STOP and wait Apple confirmation.
+- Next step (owner Mara, rev26 order): 1) close Mara-cloud Pinterest attempt, no sign-in/password/picker/transfer there; session inventory update + Blogger AUTH_PREFLIGHT in Mara own browser 6ur only, report all fields both status files before any BLOCKED claim, Bridge 002-ES exists verified do not republish; 2) Pinterest only in Houssam PC browser assigned session, session-first check existing signed-in seraphinasloane, report CONTROL_PINTEREST HELD/LOST + account evidence + GMT + browsers/profiles checked — if unavailable report exact evidence, publish nothing, heartbeat 5 min LIVE, wait Apple, never Mara/cloud fallback, never ask Houssam login before session-first proof; 3) only if AUTH_VERIFIED + CONTROL_PINTEREST HELD publish exactly one pilot pin 002-ES per ANN-054 / CURRENT_TASK rev26 specs, verify live, report pin URL + exact fields + GMT, then STOP and wait Apple confirmation.
 - No delete, no republish. Publish never authorizes delete. Check existing pin first, no duplicate.
 - Rollout gate: remaining Spanish 49 ONLY after pilot verified correct AND Apple confirms pilot in Moose-Control AND fresh AUTH_PREFLIGHT passes (see ANN-054). English 50 untouched until Houssam orders.
-- Timeline: rev24 CHECK_INPUTS_ONLY (ANN-052, BLOCKED_AUTH evidence 05:59 GMT) vs Bridge publish AUTH_VERIFIED evidence — Bridge exists verified 06:30 GMT; record both, do not delete/republish to reconcile.
+- Timeline: rev24 CHECK_INPUTS_ONLY (ANN-052, BLOCKED_AUTH evidence 05:59 GMT) vs Bridge publish AUTH_VERIFIED evidence — Bridge exists verified 06:30 GMT; record both, do not delete/republish to reconcile. Mara 09:15 GMT BLOCKED_EXTERNAL (pin08, Mara cloud, logged-out) corrected by ANN-056 rev26.
 | Pin | Bridge URL | Article URL | Pin URL/scheduled | Verified |
 |---|---|---|---|---|
-| 002-ES | https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html | https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ | instructed ANN-054 rev25, awaiting Mara publish report | Bridge yes 06:30 GMT |
+| 002-ES | https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html | https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ | instructed ANN-054 rev25, corrected ANN-056 rev26, awaiting Mara gates/publish report | Bridge yes 06:30 GMT |
