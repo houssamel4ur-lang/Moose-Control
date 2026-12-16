@@ -2225,3 +2225,4 @@ DONE/TOTAL Bridges 21/100, Spanish published+scheduled 18/50, scheduled total 16
 CONTROL HELD / Pinterest NOT in Mara browser
 NEXT Houssam-browser scheduling batch7+batch8
 BLOCKER none; no QC gate
+READ ANN-087 + CURRENT_TASK rev57 + understood
