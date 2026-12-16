@@ -1,4 +1,23 @@
 # CURRENT TASK — MUSE-01 Mara
+- Revision: 39
+- Updated: 2026-12-16 14:05 GMT by Apple (ANN-069; Moose ID card V1 adopted)
+- Status: SPANISH_ROLLOUT_CLEARED + SCALING_GATE — rev38 rollout/gate PRESERVED unchanged below; ID card added as generated view/index only
+- ACK: ACK rev39/ANN-069 within 5 minutes of seeing it, with understanding (seen time + ACK time as separate fields), herself as musemara in both status files (status/MUSE-01-mara-gothic-pins.md + status/mara-heartbeat.md). Apple never edits Mara status.
+- Progress: Pins = 1, Bridges 1/100, vault 100/100, Spanish pins 1/50, remaining 49 cleared to roll out; first batch 018-ES / 032-ES / 048-ES
+
+## ANN-069 (2026-12-16 14:05 GMT) — MOOSE ID CARD V1 (ChatGPT design adopted)
+- Created: `cards/TEMPLATE-moose-id-card.md` + `cards/MUSE-01-mara.md`.
+- A card is a **generated view / index, not source of truth**. Sources (registry/task/announcements/status/batch/vault/laws) stay authoritative. On any card-vs-source mismatch: freshness = CONFLICT, STOP on that field, report to Apple; source wins.
+- Front = one page: ID, name, niche, lifecycle, lead Apple, executor, reviewer, current slot/language/board/control, verified task revision, permission state, evidence, ACK control, next step + owner, counts, freshness. Appendix = refs to registry/task/batch/log/domain/article/vault/laws/scorecard/incidents. Every field group carries source_ref + observed_at (GMT) + revision.
+- Freshness: CURRENT / STALE / UNKNOWN / CONFLICT; stop on mismatch. Updates are event-driven (new rev/ANN, ACK, control, slot/language/board/domain, batch, counts, permission/gate, incident, lifecycle).
+- ID stable, never reused (MUSE-01 = Mara for life). QR deferred; any future QR is private login-only, never public, never encodes secrets.
+- Privacy (public repo): no passwords, full emails, secrets, tokens, cookies or session data on cards; slot/account refs only, no new sensitive linkage beyond already public; UNKNOWN never assumed zero.
+- Mara card current evidence: MUSE-01 Mara, gothic, ACTIVE, pin10 current, Spanish, board Gothic Crochet Tops, control HELD; Bridges 1/100, Spanish 1/50, remaining 49, first batch 018/032/048; pilot pin https://es.pinterest.com/pin/230316968442124981/ ; Domain A/B refs; vault 100/100; Laws 11/12/13.
+- **Rollout + scaling gate preserved exactly as rev38 below** — this revision changes no rollout, scheduling, batch, or gate term. Next step remains Mara batch evidence (018/032/048) per rev38, then continue rollout as rev38 states; no scaling until the rev38 gate is passed.
+
+---
+
+# CURRENT TASK — MUSE-01 Mara (rev38 preserved)
 - Revision: 38
 - Updated: 2026-12-16 13:58 GMT by Apple (ANN-068; Houssam order 13:58 GMT)
 - Status: SPANISH_ROLLOUT_CLEARED + SCALING_GATE — remaining 49, same pilot method, 3/day; FIRST BATCH next 3 mesh now; NO scaling and no new Moose/accounts/niches until the gate is passed
