@@ -42,6 +42,17 @@
 |2026-12-15 18:39 GMT|BLOCKED — before trial Bridge; latest ANN-013, no ANN newer than ANN-013 at 18:38 GMT recheck; ACK ANN-009 to ANN-013 confirmed 18:33 GMT|redirects 0/100; vault 57 pins found at 18:38 GMT recheck|ANNOUNCEMENTS.md ACK commit 6f825be; vault tree rechecked 18:38 GMT|Exact Blog blocker confirmed: assigned 6ur account Blogger home redirects to onboarding, empty Title, no blog title/URL/list, so no access to existing Blog under that account; note Moose Control identity/ANN-009 records assigned 9ur account — please confirm which assigned account must be granted access; no new Blog created per ANN-009; need existing Blog shared/access granted to assigned account or exact Blog URL/title recorded in Moose Control to verify access; vault 57 (EN 50: mesh 11, corset 7, spiderweb 10, bolero 7, bell-sleeve 9, skull 6; ES mesh 7 only, remaining ES not yet in tree), uploads still arriving, not assumed 100; next after access confirmed EN001 trial only, report 1/100, stop for Apple|
 
 
+## Heartbeat — 2026-12-16 14:04 GMT — ACK ANN-067 + CURRENT_TASK rev37 — Spanish rollout cleared, first batch pending outside this browser
+- READ latest ANN-067 (ANNOUNCEMENTS.md commit 986262f) + tasks/CURRENT_TASK-mara.md rev37 (commit 155c538) in full; understood; no STOP/PAUSE. This supersedes ANN-065/rev35 and ANN-066/rev36 checkpoint; pilot 002-ES already done, do not duplicate.
+- Attendance: 14:00 hourly row written late at actual time 14:02 GMT (no backdating), ATTENDANCE.md commit 8f59acd, verified live.
+- STATE: BLOCKED in this browser / ACK awaiting execution — exact current step is first Spanish batch 018-ES, 032-ES, 048-ES (max 3/day, slots 09:00/14:00/19:00 GMT): Bridges first, then pins only after Bridge URLs exist. This run boundary: Blogger/Google not opened in Mara browser and Pinterest is Houssam-browser-only, so no Bridge/pin was created, published, scheduled or deleted here; 09:00 and 14:00 slots today cannot be met without Bridges, do not guess replacement dates.
+- Counts: EN blogs 5/6; Bridge/redirects 1/100; 002-ES pin 1/1; Spanish pins 1/50; total pins 1; vault 100/100; remaining Spanish 49, of which first batch 3 not started in this browser.
+- Evidence unchanged: pin https://es.pinterest.com/pin/230316968442124981/ ; Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; repo https://github.com/houssamel4ur-lang/Moose-Control
+- Control state: GitHub musemara HELD (verified signed in); Pinterest not opened here; Blogger/Google not opened here; no sign-in, no credentials/codes, no email address written.
+- Blocker: exact — Bridge publishing for 018/032/048-ES requires an authorised Blogger step under assigned 6ur account (report as next step, not improvised this run), then Pinterest scheduling only in Houssam browser with exact mapping/image/title/board/link; slot-date confirmation needed if 09:00/14:00 today are missed.
+- Next step: authorised Blogger run to publish the 3 Bridges and record exact URLs, then Houssam-browser Pinterest scheduling, then log URLs/counts here; hourly attendance + heartbeat continue.
+
+
 HEARTBEAT 2026-12-16 06:06 GMT
 READ ANN-051 + CURRENT_TASK rev 23 + understood
 STATE BLOCKED_EXTERNAL (rev23 BLOCKED_AUTH)
