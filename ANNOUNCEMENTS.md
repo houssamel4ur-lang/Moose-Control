@@ -541,3 +541,9 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - COMMUNICATION LIVE: report, then continue approved chain.
 - 002-ES fix: unblocks Apple escalation; BLOCKED_AUTH Mara verify inputs only, no switch/no publish, stop before Pinterest. Batch unblocks Apple.
 - ACK required: `READ ANN-052 rev24`.
+
+## ANN-053 — 2026-12-16 — Bridge exists verified 06:30, Pinterest waiting Apple (Mara)
+- Batch `batches/BATCH-002ES-pilot.md` updated: Bridge exists verified 06:30 GMT; Pinterest waiting Apple decision; stop before Pinterest.
+- Timeline recorded: rev24 CHECK_INPUTS_ONLY / BLOCKED_AUTH evidence 05:59 GMT vs Bridge publish AUTH_VERIFIED evidence, verified 06:30 GMT.
+- No delete, no republish.
+- ACK required: `READ ANN-053 rev24`.
