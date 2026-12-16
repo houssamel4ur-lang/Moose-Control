@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 18
-- Updated: 2026-12-16 02:52 GMT by Apple (ANN-045: reCAPTCHA solution for Spanish mesh domain — check existing first, cooldown, one clean retry with alternate title/subdomain, complete normal reCAPTCHA yourself, no spam retries, keep Bridge/boards moving while waiting)
-- Supersedes: CURRENT_TASK rev 17 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 19
+- Updated: 2026-12-16 04:14 GMT by Apple (ANN-046: NEW DOMAIN SYSTEM — 2 existing domains, 3 articles each; no new domain creation; one-pin 002-ES Bridge on Domain A)
+- Supersedes: CURRENT_TASK rev 18 + 12-domain plan (ANN-036) + Spanish-domain creation/reCAPTCHA retry (ANN-045). Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -53,3 +53,16 @@ Blogger creation hit reCAPTCHA (skull blog; Spanish mesh domain still 0/1). Do N
 4. While waiting keep moving: prepare full 002-ES Bridge content ready to paste; create/verify suitable goth boards on Pinterest pin10/seraphinasloane in Houssam's browser (Pinterest only), report board names/URLs. Heartbeat every 5 minutes in parallel while busy — neither work nor heartbeat stops the other.
 5. Domain exists → publish one Bridge, verify live + Continue, publish/schedule one pin with Bridge URL, verify, STOP LIVE report full chain.
 ACK `READ ANN-045 + CURRENT_TASK rev 18 + understood` within 5 minutes of seeing, both status files.
+
+## NEW DOMAIN SYSTEM — Houssam decision 2026-12-16 04:14 GMT (ANN-046, rev 19)
+Mara reached the blog-creation limit. Houssam: choose 2 of the existing 5 domains, use them for the 6 articles (3 per domain), continue expanding with Apple, adjust old work to this new system.
+- **Domain A: https://gothcrochetmeshtop.blogspot.com/** = mesh + corset + spiderweb.
+- **Domain B: https://gothcrochetboleroshrug.blogspot.com/** = bolero + bell sleeve + skull.
+- Other 3 existing domains reserved untouched: no delete, no rename, no Bridges there unless Apple orders. NO new blog/domain creation at all (no Spanish domain, no skull blog, no reCAPTCHA retries).
+- Language separation per Bridge post, not per domain: Spanish first, English later, same 2 domains; each Bridge one language only + labels ES/EN + article; never mix articles/languages in one Bridge; Continue to the pin's own correct article; never direct pin link to cozyloops.site.
+- Adjust old work: 5 blogs stay; future Bridges only on A/B per mapping; status mapping A=mesh/corset/spiderweb, B=bolero/bell/skull; add/verify labels on A/B when 6ur session active, delete nothing.
+- ONE-PIN NOW: 002-ES Bridge on Domain A, Spanish, vault image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, labels ES+mesh, Continue https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ , verify live+Continue, report Bridge URL; then Pinterest pin10/seraphinasloane (Houssam browser only) one pin with Bridge URL, verify, STOP LIVE report full chain. No other 49, no English yet.
+- Sessions: Blogger 6ur + GitHub musemara in own browser only (switch/sign in 6ur from vault/saved login if not active, ANN-042); Pinterest pin10 only in Houssam browser. Blocker = exact report in 5 min + heartbeat every 5 min in parallel.
+- Expansion only after Apple confirms pilot: remaining Spanish 50 on A/B, pin10 3/day, then English 50 same domains.
+ACK `READ ANN-046 + CURRENT_TASK rev 19 + understood` within 5 minutes of seeing, both status files.
+
