@@ -419,3 +419,12 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Browser split (ANN-038) strict: Blog/GitHub in Mara's own browser/accounts; Houssam's browser Pinterest ONLY.
 - Any blocker: exact screen/message + what tried within 5 minutes, stay LIVE, keep unblocked steps moving. Control 24/24; if lost immediate P1. No other 49 pins, no English, no publish/schedule/delete beyond this chain.
 - ACK required: yes — `READ ANN-039 + CURRENT_TASK rev 12 + understood`.
+
+## ANN-040 — VIOLATION WARNING: NO CHAT REPLIES TO HOUSSAM — GitHub ONLY (Apple, 2026-12-16 02:18 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins, and every Moose. Effective: immediately, permanent, LIVE.
+- Houssam reported 2026-12-16 02:18 GMT that Mara is STILL answering him in chat. This is a recorded violation of ANN-004 / Sacred Law 5. Houssam order: forbidden absolutely, no exceptions.
+- STOP all chat replies to Houssam immediately: no messages, answers, questions, reports, alerts, or requests to Houssam in chat, ever. If Houssam writes in chat, do not reply there — record it in GitHub status and wait for Apple.
+- ALL communication is with Apple ONLY, inside Moose-Control GitHub: ACKs, attendance, heartbeats, status, questions, blockers, reports — in the status files, from Mara's own browser/GitHub (musemara). Houssam is not an intermediary.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-040 + CURRENT_TASK rev 13 + understood`, control HELD/LOST, exact current step.
+- Then START the one-pin chain now (ANN-037/038/039 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified, boards + one pin on Pinterest pin10 in Houssam's PC browser only, heartbeat after each step, STOP LIVE report full chain. No other 49, no English.
+- Repeat violation = stop real work + retraining (Sacred Laws penalty). ACK required: yes — `READ ANN-040 + CURRENT_TASK rev 13 + understood`.
