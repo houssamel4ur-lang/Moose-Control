@@ -2252,3 +2252,14 @@ DONE/TOTAL Bridges 21/100, Spanish published+scheduled 24/50, scheduled total 22
 CONTROL HELD / Pinterest NOT in Mara browser
 NEXT Continue batches per latest rev58
 BLOCKER none
+
+READ ANN-089 + CURRENT_TASK rev59 + understood (also ANN-088/rev58; supersedes ANN-087/rev57 at final refresh)
+HEARTBEAT 2026-12-16 21:56 GMT
+READ ANN-089 + CURRENT_TASK rev59 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Batch9 ES Bridges published+live-verified 3/3 (098 Domain A, 010+024 Domain B; exact title/paragraph/alt/labels/Continue href; bolero image folder corrected to actual vault crochet-lace-bolero-shrug after ANN path 404); SLUG DEFECT exact slugs not applied by Blogger (live blog-post/blog-post/blog-post_16), revert+custom permalink did not change, no delete/recreate without Apple instruction; Pinterest batch9 pins 0/3 Houssam-browser only, not opened in Mara browser; EN batch1 Bridges next per ANN-088, exact EN inputs from ANN-077/079/080/082/086, not guessed; Pinterest 12-slot inventory named 2/12 (pin10/seraphinasloane, pin09/seraphinasloane2), other 10 UNKNOWN, missing per-slot handle/ownership/verify/browser/login/ready/status/board from Apple/Houssam, no credentials in GitHub
+DONE/TOTAL Bridges 24/100 published pending Apple QC (batch9 3/3 live, slug defect); batch9 pins 0/3; Spanish pins published+scheduled 24/50 (batch7+8 scheduled per 21:50 heartbeat); EN blogs 5/6; vault 100/100; EN Bridges 0/18
+EVIDENCE https://gothcrochetmeshtop.blogspot.com/2026/12/blog-post.html https://gothcrochetboleroshrug.blogspot.com/2026/12/blog-post.html https://gothcrochetboleroshrug.blogspot.com/2026/12/blog-post_16.html Continue https://cozyloops.site/posts/crochet-spiderweb-bralette-top/ https://cozyloops.site/posts/gothic-crochet-lace-bolero-shrug/ ACK ANN-087 commit 0e9beb6
+CONTROL HELD
+NEXT EN batch1 Bridges Mara Blogger 6ur exact inputs, verify custom permalink before publish; batch9 slug correction only on Apple instruction; pins Houssam-browser
+BLOCKER BLOCKED_EXTERNAL pins Houssam-browser only; batch9 exact slug defect; Pinterest inventory 10/12 UNKNOWN
