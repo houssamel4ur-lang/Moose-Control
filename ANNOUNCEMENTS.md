@@ -694,3 +694,15 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
 - 4) Same session, read-only 0-impressions analytics, no changes: all accounts available in that session — today / yesterday / last 7 days / last 30 days filters, realtime, pins published today, monthly views, notices. Report exact values per account/filter with GMT, distinguishing a shown 0 from unavailable/not shown. Change/publish/edit/delete nothing; other accounts read-only only. Then STOP, report pin URL + exact fields + analytics + GMT in both status files, wait for Apple. No rollout, no second pin.
 - Gate unchanged: Bridges 1/100, Pins 0. Retained: ANN-061 adopted fixes, Blogger proof tests before scaling, ANN-059 evidence correction (no violation), session-first and AUTH_PREFLIGHT gates.
 - ACK required: yes — Mara ACK within 5 min of seeing (SACRED LAW 12), herself as musemara in both status files: `READ ANN-062 + CURRENT_TASK rev32 + understood — LIVE check ANNOUNCEMENTS + CURRENT_TASK every 5 min, ACK within 5 min of seeing, heartbeat every 5 min even while busy (parallel, must not stop work), Bridges 1/100, Pins 0, no Pinterest retry/open/publish until Houssam re-share evidence + Apple explicit clearance in a later revision, never chat Houssam`
+
+
+### ANN-064 — 2026-12-16 11:37 GMT — SACRED LAW 13: 24/24 CONTROL (Houssam) + CURRENT_TASK rev34
+- Applies to: MUSE-01 Mara — Gothic Pins + every future Moose
+- Effective: immediately
+- Content: SACRED LAW 13 is published in SACRED_LAWS.md (37d9f3f) and CURRENT_TASK-mara.md is rev34. Browser/tablet control Houssam grants is held 24/24, never released/closed/lapsed by any Moose even when work is stopped.
+- 1) Every heartbeat states control HELD or LOST per surface: Pinterest / PC / tablet / GitHub / Blogger.
+- 2) Any loss: report immediately with evidence, timeline, and source — own action / tablet closed / PC off / UNKNOWN. Never guess the source.
+- 3) Violation = stop + retrain. Same violation 3x = removal from real work until Apple re-tests and passes the Moose.
+- 4) Retained ANN-063 / rev33 verify-now clearance, preserved in rev34: verify NOW, session-first (SACRED LAW 11). If control is HELD with pin10 seraphinasloane account evidence in the Houssam PC browser, execute the pilot exactly per ANN-058 (sole pin spec, one pin only). If LOST, wrong account, or unverified: stop, publish nothing, exact evidence report in both status files so Houssam can re-give control.
+- Gate/counts: Bridges 1/100, Pins 0 until the pilot verifies live. Never chat Houssam.
+- ACK required: yes — Mara + every future Moose. Mara ACK within 5 min of seeing (SACRED LAW 12), herself as musemara in both status files: `READ ANN-064 + CURRENT_TASK rev34 + Law 13 understood — control held 24/24 never released/closed/lapsed even if work stopped, heartbeat HELD/LOST per surface Pinterest/PC/tablet/GitHub/Blogger, loss reported immediately with evidence/timeline/source, verify now session-first: if HELD pin10 execute pilot ANN-058, if LOST exact evidence for Houssam re-give, Bridges 1/100, Pins 0, never chat Houssam`.
