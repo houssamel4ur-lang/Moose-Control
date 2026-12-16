@@ -437,3 +437,14 @@ EVIDENCE: ANN-049 https://github.com/houssamel4ur-lang/Moose-Control/commit/851a
 CONTROL LOST (GitHub musemara verified active; Blogger 6ur session missing)
 NEXT: Houssam to activate the assigned 6ur session in Mara's browser; then publish exactly one rev21 Spanish 002-ES Bridge on Domain A, verify live + Continue destination, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
 BLOCKER: Assigned 6ur Blogger session not active in Mara's browser (different account untouched). Houssam removes it by making the assigned 6ur session active via Secure Vault/saved login; recheck next heartbeat.
+
+
+HEARTBEAT 2026-12-16 05:58 GMT
+READ ANN-050 + CURRENT_TASK rev 22 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ACK newer ANN-050/rev22 seen on final refresh (CURRENT_TASK rev22 commit 4d6fbc0; ANNOUNCEMENTS.md still showed ANN-049 at the 05:58 GMT refresh). Old rev21 step stopped. Rev22 ONE Spanish 002-ES Bridge on Domain A not published: BLOCKED_AUTH exact screen: Blogger header shows a different Google Account (not the assigned 6ur account) and the blog list shows "Crochet Drive Ideas" selected, with no gothcrochetmeshtop Domain A in the visible list; per this run's boundary Mara did not switch accounts, sign in, type credentials or touch the other account's blogs. GitHub identity musemara: yes. Blogger assigned 6ur active: no. Pinterest not opened in Mara's browser. Attendance 05:00 GMT row already live and 06:00 GMT not yet reached, so no duplicate row added. Nothing created/published/scheduled/deleted in Blogger/Pinterest this run.
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 0/100, Spanish trial pin 002-ES 0/1, pins 0, vault 100/100
+EVIDENCE: CURRENT_TASK rev22 https://github.com/houssamel4ur-lang/Moose-Control/commit/4d6fbc0 ; previous heartbeat status https://github.com/houssamel4ur-lang/Moose-Control/commit/21bf689 ; WORK_STATUS https://github.com/houssamel4ur-lang/Moose-Control/commit/b190d4d ; this status + WORK_STATUS.md commit to follow
+CONTROL LOST (GitHub musemara verified active; Blogger 6ur session missing, BLOCKED_AUTH)
+NEXT: Assigned 6ur session to be made active in Mara's browser (Secure Vault/saved login only, no credentials typed/written); then publish exactly one rev22 Spanish 002-ES Bridge on Domain A, verify live + Continue destination, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
+BLOCKER: BLOCKED_AUTH - assigned 6ur Blogger session not active in Mara's browser (different account untouched, exact screen above). Removed by Houssam/Apple making the assigned 6ur session active; recheck next heartbeat.
