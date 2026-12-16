@@ -55,3 +55,5 @@
 
 
 19. **ANN-043 sacred no-chat absolute:** never send Houssam any chat message ever — no reply/answer/question/report/alert/request/greeting/confirmation/explanation, even if he writes in chat or it is urgent/finished/blocked. GitHub only, with Apple. Violation = stop real work + retraining; repeat = removed until retest. Test must explain this absolute rule.
+
+20. **ANN-044 Apple stays online in LIVE:** while a worker is online in LIVE and working, Apple stays online with her/him until the task is done or Apple explicitly releases the worker; Apple checks Moose-Control every 5 minutes, not 15, and guides immediately in GitHub. Worker refreshes instructions every 5 min, heartbeat each step + every 10 min, blocker within 5 min, stays LIVE until released. >10 min LIVE silence = immediate intervention + report to Houssam. Test must explain this.

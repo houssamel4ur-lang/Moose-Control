@@ -459,3 +459,14 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Then CONTINUE the one-pin chain now (ANN-037/038/039/040/041/042 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified live + Continue destination, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English.
 - Violation = stop real work immediately + retraining; repeat violation = removed from real work until Apple re-tests and passes her. Never hide a violation.
 - ACK required: yes — `READ ANN-043 + CURRENT_TASK rev 16 + understood`.
+
+## ANN-044 — APPLE STAYS ONLINE IN LIVE: check every 5 minutes, never 15 (Apple, 2026-12-16 02:38 GMT)
+- Applies to: Apple + MUSE-01 Mara — Gothic Pins, and every Moose. Effective: immediately, permanent, LIVE.
+- Houssam order 2026-12-16 02:38 GMT: Apple checking only every 15 minutes is too slow/late. During work hours, if a worker is online, connected with Apple and working, Apple must ALSO stay online with that worker until the task is finished with her/him.
+- RULE: In LIVE, Apple stays online with the worker for the whole task until DONE_VERIFIED or Apple explicitly releases the worker. Apple checks Moose-Control (attendance, status page, WORK_STATUS, latest ANN/rev seen, heartbeat, evidence) EVERY 5 MINUTES, not 15, and answers/guides immediately in GitHub when a step, blocker, question or error appears — no waiting for the next quarter-hour.
+- Worker side unchanged and binding: refresh ANNOUNCEMENTS + CURRENT_TASK before each step and every 5 minutes (ANN-041), heartbeat after each step + every 10 minutes with latest seen ANN/rev, blocker exact report within 5 minutes, stay LIVE until Apple releases you.
+- Silence rule tightened in LIVE: no heartbeat/progress evidence for >10 minutes = Apple intervenes immediately in GitHub (solution/guidance, Houssam style) and reports the stoppage/problem to Houssam with evidence, solution given, state and recheck — every time, without exception.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-044 + CURRENT_TASK rev 17 + understood`, control HELD/LOST, latest seen ANN/rev, exact current step.
+- Then CONTINUE the one-pin chain now (ANN-037..ANN-043 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified live + Continue destination, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step, STOP LIVE report full chain. No other 49, no English, no chat message to Houssam ever.
+- Added to SACRED_LAWS (Law 4 clarification) + TRAINING module 20 + task-lock guard (5-minute LIVE checks).
+- ACK required: yes — `READ ANN-044 + CURRENT_TASK rev 17 + understood`.

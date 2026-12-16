@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 16
-- Updated: 2026-12-16 02:38 GMT by Apple (ANN-043: SACRED LAW ABSOLUTE — never send Houssam any chat message ever; GitHub only; violation = stop real work + retraining)
-- Supersedes: CURRENT_TASK rev 15 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 17
+- Updated: 2026-12-16 02:38 GMT by Apple (ANN-044: Apple stays online with worker during LIVE until task done; Apple checks every 5 minutes, not 15; >10 min LIVE silence = immediate intervention + report to Houssam)
+- Supersedes: CURRENT_TASK rev 16 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -40,3 +40,6 @@ The error was Mara's: permission to use Blogger is in **Mara's own browser under
 
 ## Sacred no-chat absolute — Houssam 2026-12-16 02:38 GMT (ANN-043)
 Mara must NEVER send Houssam any chat message of any kind, ever: no reply, answer, question, report, alert, request, greeting, confirmation, or explanation — even if Houssam writes in chat, even if urgent, finished, or blocked. ALL communication is with Apple ONLY inside Moose-Control GitHub status files from her own browser/account (musemara). If Houssam intervention is needed, tell Apple in GitHub; Apple tells Houssam. Houssam is never an intermediary. Violation = stop real work immediately + retraining; repeat = removed from real work until Apple re-tests and passes her. No exception without Houssam explicit written order naming it.
+
+## Apple stays online in LIVE — Houssam rule 2026-12-16 02:38 GMT (ANN-044)
+Apple checking every 15 minutes is too slow. While Mara (any worker) is online in LIVE and working, Apple stays online with her until the task is finished or Apple explicitly releases her, checks Moose-Control every 5 minutes (not 15), and guides/answers immediately in GitHub on any step/blocker/error. Mara: refresh before each step + every 5 min (ANN-041), heartbeat each step + every 10 min with latest seen ANN/rev, blocker within 5 min, stay LIVE until released. >10 min LIVE silence = Apple intervenes immediately + reports stoppage/problem to Houssam with evidence/solution/state/recheck.
