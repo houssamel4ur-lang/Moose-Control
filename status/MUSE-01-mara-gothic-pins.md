@@ -1377,3 +1377,12 @@ EVIDENCE ANN-071 + rev41 commit 3baa269; 018-ES scheduled 2026-12-16 19:00 GMT h
 CONTROL HELD GitHub musemara verified in Mara browser
 NEXT Create/publish batch 2 Bridges 034-ES, 001-ES, 019-ES with exact rev41 inputs, report each live URL immediately; then pins only via Houssam PC browser route per rev41; next attendance 16:00 GMT
 BLOCKER none yet for Bridges; duplicate Bridge Set B cleanup awaits Apple, not used/deleted
+HEARTBEAT 15:24 GMT CORRECTION
+READ ANN-071 + CURRENT_TASK rev41 + understood
+STATE WORKING
+CURRENT STEP CORRECTION: batch 2 IDs in my 15:19-15:21 ACK entries were wrong; correct rev41 batch 2 is 062-ES, 078-ES, 092-ES only. No post/pin was created for the wrong IDs. AUTH_PREFLIGHT 15:21 GMT Mara own browser: GitHub musemara; Blogger active account is assigned 6ur account, blog Goth Crochet Mesh Top (Domain A gothcrochetmeshtop.blogspot.com) selected, post list All (7) checked, no 062-ES/078-ES/092-ES batch 2 titles present, so no duplicate; permission rev41 Bridges first in Mara browser, Pinterest Houssam PC browser only
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 4/100, Spanish pins 4/50, first batch Bridges 3/3, first batch pins scheduled 3/3, batch 2 Bridges 0/3, batch 2 pins scheduled 0/3, vault 100/100
+EVIDENCE ACK commits 3a7a972, be09fe2, c4c8f2b; Blogger Domain A post list 7 published at 15:21 GMT, no batch 2 titles
+CONTROL HELD
+NEXT Create/publish Bridges 062-ES, 078-ES, 092-ES in order with exact rev41 image/title/paragraph/Continue link Ver el patrón gratis to https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ labels ES, mesh; verify each live URL + Continue href; report each immediately; Pinterest only via Houssam PC route after 3/3 Bridges
+BLOCKER none for Bridges at preflight; duplicate Bridge Set B cleanup awaits Apple, not used/deleted
