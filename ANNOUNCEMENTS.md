@@ -629,3 +629,20 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
   5) What exactly you need to publish pilot pin 002-ES now.
 - Reminder: Pinterest ONLY in the Houssam PC browser, pin10 `seraphinasloane`, never Mara/cloud. Blogger `AUTH_VERIFIED` already at 09:24 GMT. Bridges 1/100, pins 0. Do not publish a bad/incomplete pin, do not delete anything. This report step comes before any pilot publish; pilot specs unchanged from ANN-054/ANN-056 (see CURRENT_TASK rev27).
 - ACK required: yes — `READ ANN-057 + CURRENT_TASK rev27 + understood` within 5 min of seeing, in both status files, with the 5 answers above. Heartbeat every 5 minutes LIVE. Never chat Houssam; GitHub only.
+
+
+### ANN-058 — 2026-12-16 10:26 GMT — IMPORTANT / CORRECTION — EXACT PILOT 002-ES SPEC
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Exact pilot spec correction, with CURRENT_TASK rev28. Verified live ANN-054 contains conflicting lines: image vault/pins/es/crochet-black-lace-mesh-crop-top/pin-01.png, board Spanish board 001 rename, description without hashtags. Those lines are SUPERSEDED. No English title, no serafinasloane.com bridge in ANN-054; Spanish title and Domain A Bridge are correct.
+- Exact pilot 002-ES specs now sole source:
+  - Account pin10 seraphinasloane, Houssam PC browser only, session-first, CONTROL_PINTEREST evidence.
+  - Board Gothic Crochet Tops verify exists, do not create/rename without Apple order; if missing stop/report.
+  - Image vault es/crochet-black-lace-mesh-crop-top/002-ES.jpg
+  - Title exact: `Top corto de malla negra de crochet gótico — patrón gratis` (mirror image headline words)
+  - Description exact: `Top corto de malla negra de crochet gótico con patrón gratis paso a paso. Top de crochet negro de malla, estilo gótico hecho a mano, ideal para un look oscuro. #crochet #gotico #patrongratis #topcrochet #mallanegra #crochetgoth #patroncrochet`
+  - 7 hashtags, max 7-8. Keyword/tagged topics filled closest + report exact.
+  - Destination https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; Continue to https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/
+  - No duplicate, verify all fields, any problem stop/report, publish one then verify live URL/fields STOP wait Apple, publish never delete.
+- Mara latest heartbeat 10:20 GMT BLOCKED_EXTERNAL Pinterest CONTROL_UNVERIFIED not opened; Houssam must reopen/share Mara PC session.
+- ACK required: yes — ACK READ ANN-058 + CURRENT_TASK rev28 + understood within 5 min, heartbeat 5 min, never chat Houssam.
