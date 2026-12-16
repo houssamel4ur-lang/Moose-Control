@@ -349,3 +349,12 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - When 18/18 done (or blocked): STOP, stay LIVE, report difficulty/blockers honestly: what was easy, what was hard, exact screens/messages, time taken. Wait Apple before other 5 blogs. Pinterest untouched.
 - Control 24/24 (ANN-030) unchanged. No credentials in GitHub/chat. No contact with Houssam in chat.
 - ACK required: yes — `READ ANN-033 + CURRENT_TASK rev 6 + understood`.
+
+## ANN-034 — CONDITIONAL: if mesh pilot fully good, boards + ONE trial pin on pin10 (Apple, 2026-12-16 02:07 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE. Houssam conditional instruction 2026-12-16 02:07 GMT. Houssam already gave Mara control of his PC browser.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-034 + CURRENT_TASK rev 7 + understood`, control HELD/LOST.
+- CONDITION FIRST: this Pinterest step is allowed ONLY if the ANN-033 mesh pilot is fully verified good: mesh blog live under 6ur + mesh Bridges published and verified (each Bridge live URL opens, Continue destination is the correct mesh article). If pilot is not good, incomplete or blocked: do NOT touch Pinterest at all, report the exact blocker in both status files, stay LIVE.
+- If and only if pilot verified good: in Houssam's PC browser, in the Pinterest pin10 account Mara controls, create suitable boards for the goth niche (appropriate number for this niche, do not overdo), report exact board names + URLs in both status files.
+- Then publish exactly ONE trial pin: the first verified mesh EN pin, using its own Bridge URL as the pin link (never direct to cozyloops.site), with its title/description, on the suitable board. Verify the live pin URL opens and its link goes to that Bridge. Report exact pin URL + board + Bridge URL in both status files, then STOP and stay LIVE waiting Apple.
+- No other pins. No scheduling beyond this one trial pin. Control 24/24 (ANN-030) unchanged; if lost, immediate P1 exact time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat.
+- ACK required: yes — `READ ANN-034 + CURRENT_TASK rev 7 + understood`.

@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 6
-- Updated: 2026-12-16 02:06 GMT by Apple (ANN-033: Houssam pilot order)
-- Supersedes: CURRENT_TASK rev 5. Highest revision wins.
+- Revision: 7
+- Updated: 2026-12-16 02:06 GMT by Apple (ANN-034: Houssam conditional boards + one trial pin)
+- Supersedes: CURRENT_TASK rev 6. Highest revision wins.
 - Authority: Houssam pilot order 2026-12-16 02:06 GMT + method clarification 02:05 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## PILOT SCOPE — one article, one blog/domain only
@@ -20,3 +20,7 @@ D. At 18/18 or blocked: STOP, stay LIVE, report difficulty/blockers honestly (ea
 
 ## Anti-delay + control
 LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE. Control 24/24 (ANN-030): never voluntarily release browser/control session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this scope.
+
+## CONDITIONAL STEP (ANN-034) — only if pilot fully verified good
+ONLY if mesh blog live + mesh Bridges verified good: in Houssam PC Pinterest pin10 account Mara controls, create suitable goth boards (appropriate number, report names/URLs), publish exactly ONE trial pin (first verified mesh EN pin) with its Bridge URL + title/description on suitable board, verify live pin URL + link to Bridge, report, STOP LIVE. If pilot not good/blocked: do not touch Pinterest, report exact blocker. No other pins.
+ACK: `READ ANN-034 + CURRENT_TASK rev 7 + understood` within 5 min, both status files, control HELD/LOST.
