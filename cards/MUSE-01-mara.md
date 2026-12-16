@@ -52,3 +52,9 @@
 ## Update rule
 
 Event-driven regeneration per template §5: new revision/ANN, ACK, control change, slot/language/board/domain change, batch start/finish, count change, permission/gate change, incident, lifecycle change. Freshness states: `CURRENT / STALE / UNKNOWN / CONFLICT` — stop on mismatch.
+
+
+## Pending index note — 2026-12-16 23:37 GMT (ANN-098 / rev66)
+- Source of truth: ANNOUNCEMENTS.md ANN-098 + tasks/CURRENT_TASK-mara.md rev66. This card remains a generated view; regenerate on ACK/control/identity events.
+- Mara third Pinterest account: identity UNKNOWN (do not guess; not oliviaquenby/seraphinasloane), currently American/US per Houssam, target Germany only when Houssam gives control in his PC + exact identity, session-first, verify first, evidence before/after, ACK5.
+- Architecture: 12 Pinterest accounts, one micro-niche each, no mixing. Third/Germany = dark crochet pants only; later separate = gothic crochet accessories; hats separate. Status: ACK_PENDING / WAITING_CONTROL_AND_IDENTITY.
