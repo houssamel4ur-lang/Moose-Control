@@ -40,3 +40,13 @@ EVIDENCE: Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-ma
 CONTROL HELD (GitHub musemara, identity verified in this browser; Pinterest control per external GitHub record only, not verified here; rev36-named status/MUSE-01-mara.md does not exist in repo, so ACK recorded in status/MUSE-01-mara-gothic-pins.md)
 NEXT: Wait Apple next exact instruction; recheck ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md each heartbeat; attendance 14:00 GMT when due
 BLOCKER: none for ACK/STOP; remaining 49 blocked pending Apple explicit clearance/next exact instruction (Apple removes it; recheck next heartbeat)
+
+HEARTBEAT 2026-12-16 14:03 GMT
+READ ANN-067 + CURRENT_TASK rev 37 + understood (seen 13:58 GMT on final refresh, superseding ANN-066/rev36 ACK above)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ACK ANN-067/rev37 Spanish rollout clearance, first batch 018-ES + 032-ES + 048-ES (crochet-black-lace-mesh-crop-top, Domain A); batch NOT started in Mara browser this bounded run - no Bridge created, no pin created/scheduled; Pinterest scheduling is Houssam PC only (pin10/seraphinasloane) and unavailable here, and exact per-item Bridge inputs were not verified complete in this run, so no Blogger edit was made
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 1/100, 002-ES pin 1/1, Spanish pins 1/50, pins 1, vault 100/100, first batch 0/3, remaining 49 cleared by ANN-067 but not started
+EVIDENCE: ANN-067 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/986262f ; CURRENT_TASK rev37 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/155c538 ; status ACK commit https://github.com/houssamel4ur-lang/Moose-Control/commit/59594a4 ; WORK_STATUS ACK commit https://github.com/houssamel4ur-lang/Moose-Control/commit/c180edd ; Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; pilot pin as recorded in GitHub https://es.pinterest.com/pin/230316968442124981/ ; Pinterest not opened/verified in Mara browser this run; Blogger not opened/edited this run
+CONTROL HELD (GitHub musemara, identity verified in this browser; Pinterest control per external GitHub record only, not verified here)
+NEXT: Execute first batch 018/032/048 only with verified exact per-item inputs and Houssam-browser Pinterest control; recheck ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md next heartbeat; attendance 14:00 GMT now due, checking this run
+BLOCKER: BLOCKED_EXTERNAL - Pinterest step requires Houssam PC browser control (Houssam/Apple removes it by providing that control window and confirming exact Bridge inputs); recheck next heartbeat
