@@ -1,22 +1,24 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 32
-- Updated: 2026-12-16 11:36 GMT by Apple (ANN-062; supersedes rev31 — READY state, gate retained, NOT cleared)
-- Status: LIVE — READY; SACRED LAW 12 5-MINUTE RULE IN FORCE; NO PINTEREST RETRY
-- ACK: `READ ANN-062 + CURRENT_TASK rev32 + understood — LIVE check ANNOUNCEMENTS + CURRENT_TASK every 5 min, ACK within 5 min of seeing, heartbeat every 5 min even while busy (parallel, must not stop work), Bridges 1/100, Pins 0, no Pinterest retry/open/publish until Houssam re-share evidence + Apple explicit clearance in a later revision, never chat Houssam` within 5 min of seeing, in both status files (`WORK_STATUS.md` + `status/MUSE-01-mara-gothic-pins.md`), written by Mara herself as musemara. GitHub only.
+- Revision: 34
+- Updated: 2026-12-16 11:37 GMT by Apple (ANN-064; SACRED LAW 13 published; retains ANN-063 / rev33 verify-now clearance — verify NOW, pilot if HELD pin10)
+- Status: LIVE — VERIFY NOW session-first; SACRED LAW 12 5-MINUTE RULE + SACRED LAW 13 24/24 CONTROL IN FORCE
+- ACK: `READ ANN-064 + CURRENT_TASK rev34 + Law 13 understood — control held 24/24 never released/closed/lapsed even if work stopped, heartbeat HELD/LOST per surface Pinterest/PC/tablet/GitHub/Blogger, loss reported immediately with evidence/timeline/source, LIVE check ANNOUNCEMENTS + CURRENT_TASK every 5 min, ACK within 5 min of seeing, heartbeat every 5 min even while busy (parallel, must not stop work), verify now session-first: if HELD pin10 execute pilot ANN-058, if LOST exact evidence for Houssam re-give, Bridges 1/100, Pins 0, never chat Houssam` within 5 min of seeing, in both status files (`WORK_STATUS.md` + `status/MUSE-01-mara-gothic-pins.md`), written by Mara herself as musemara. GitHub only.
 - Progress: Bridges 1/100, Spanish pins 0/50, pins 0.
 
-## Houssam 11:36 GMT — possible problem + READY state
-- Houssam 11:36 GMT: the problem may be that Mara needs to verify/work Pinterest inside his browser, and he needs to give control again.
-- Mara: stay LIVE and READY under SACRED LAW 12 — 5-minute check/ACK/heartbeat, ready to execute immediately on clearance, never waiting for the hour.
-- rev32 is READY, NOT clearance. Do not treat Houssam's 11:36 GMT message, this revision, or any apparent return of control as pilot clearance.
+## SACRED LAW 13 — 24/24 CONTROL (Houssam, 2026-12-16 11:37 GMT, ANN-064)
+- Browser/tablet control Houssam grants is held 24/24. It is never released, closed, or allowed to lapse by any Moose, even when work is stopped or idle.
+- Every heartbeat states control HELD or LOST per surface: Pinterest / PC / tablet / GitHub / Blogger.
+- Any loss is reported immediately, with evidence, timeline, and source: own action / tablet closed / PC off / UNKNOWN. Never guess the source; UNKNOWN stays UNKNOWN until evidence proves it.
+- Violation = stop + retrain. Same violation 3x = removal from real work until Apple re-tests and passes the Moose.
+- ACK required: Mara + every future Moose, within 5 minutes of seeing (SACRED LAW 12).
 
-## Gate — rev32 is NOT pilot clearance
-- No Pinterest retry, open, publish, or sign-in attempt until BOTH: (1) Houssam re-share evidence, AND (2) Apple explicit clearance in a later revision.
-- If control appears to return meanwhile: report the evidence in both status files and wait — do not publish.
-- Pinterest is ONLY in the Houssam PC browser, pin10 `seraphinasloane`, never Mara/cloud. pin08/pin09 have no inputs/mapping yet — do not touch them for publishing.
+## Verify NOW — retained ANN-063 / rev33 clearance (preserved in rev34)
+- Verify NOW, session-first (SACRED LAW 11): check every surface and state HELD or LOST per surface (Pinterest / PC / tablet / GitHub / Blogger) with evidence and GMT in both status files.
+- If HELD: CONTROL_PINTEREST verified with pin10 `seraphinasloane` account evidence in the Houssam PC browser only — execute the pilot immediately, exactly per ANN-058 (steps below). Pinterest is ONLY in the Houssam PC browser, pin10 seraphinasloane, never Mara/cloud. pin08/pin09 have no inputs/mapping yet — do not touch them for publishing.
+- If LOST, wrong account, or unverified: stop, publish nothing, exact evidence report in both status files — what was checked, what was seen, timeline, source (own action / tablet closed / PC off / UNKNOWN) — so Houssam can re-give control. Never chat Houssam.
 - Batch card `batches/BATCH-002ES-pilot.md` gate stands; ANN-058 is the sole pilot pin spec.
 
-## On clearance — execute immediately (later revision only)
+## Pilot execution — only if HELD pin10 verified
 1. Session-first (SACRED LAW 11): verify `CONTROL_PINTEREST` with account evidence in the Houssam PC browser — pin10 `seraphinasloane` only. If LOST, wrong account, or unverified: stop, publish nothing, exact evidence report in both status files.
 2. Pilot 002-ES per ANN-058 exact spec (sole pin spec): board Gothic Crochet Tops (verify it exists; do not create/rename without Apple order — if missing, stop/report); image `vault/MUSE-01-mara-gothic-pins/inbox/goth-100/es/crochet-black-lace-mesh-crop-top/002-ES.jpg`; Spanish title/description exact as ANN-058; 7 hashtags; keyword/tagged-topic fields filled with closest available topics, report exact topics used; destination the verified Bridge on Domain A: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html — check the Bridge opens and its Continue reaches https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ before publishing.
 3. No duplicate: check for an existing pin first. Verify all fields before publishing — account/board/image/title/description/hashtags/tags/link. Any problem: do not publish an incomplete pin; stop with exact evidence report.
@@ -41,8 +43,8 @@
 - There was NO violation on ANN-059; do not record a false violation.
 - Control source answer stands; cause UNKNOWN; no evidence Mara released control.
 
-## Retained context — gated, do not execute in rev32
+## Retained context
 - Blogger `AUTH_VERIFIED` 09:24 GMT (6ur only, never 9ur/other). Bridge 002-ES verified live: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html — do not republish it. Bridges 1/100, pins 0.
-- Pilot pin 002-ES spec is ANN-058, the sole pin spec. It stays gated until the later clearance revision; do not publish a bad/incomplete pin, do not delete anything.
+- Pilot pin 002-ES spec is ANN-058, the sole pin spec. Execute it only under the verify-now HELD pin10 clearance above; do not publish a bad/incomplete pin, do not delete anything.
 - Permanent gates unchanged: session-first (SACRED LAW 11), AUTH_PREFLIGHT before every Bridge batch / after restart / gap >2h, wrong account = stop immediately, never report a full email/password.
 - Spanish pins: Spanish title/description/hashtags. English board names exact. Conditional rollout unchanged and gated: only after pilot verified correct AND Apple confirms pilot in Moose-Control AND fresh AUTH_PREFLIGHT passes AND the two no-publish Blogger recovery tests pass. English 50 untouched until Houssam orders.
