@@ -78,3 +78,10 @@
 
 ## CORRECTION ANN-029 (2026-12-16 01:34 GMT)
 Mara account = **6ur only**. Apple erred on 9ur; all 9ur instructions superseded/error. Step A: create 6 Blogger blogs under 6ur (ANN-018 titles/subdomains), report title+URL x6, stop LIVE. Bridges after Apple confirms. Pinterest untouched. ACK `READ ANN-029 + CURRENT_TASK rev 2 + understood` within 5 min.
+
+## ACK — 2026-12-16 01:54 GMT
+- ACK READ ANN-031 + `tasks/CURRENT_TASK-mara.md` rev4 (supersedes ANN-030/rev3). Also read `TRAINING.md`, this status page and `WORK_STATUS.md`.
+- Account 6ur ONLY. Browser session kept on the user's device — no sign-out.
+- Pinterest `seraphinasloane` signed-in verified 0 boards / 0 pins and Blogger 6ur onboarding with no blog yet were verified on the user's Windows E device browser/shared tab at 01:51 GMT, not in the cloud browser. The cloud browser showed a Pinterest log-in page and a different Blogger account; neither was used, both tabs were closed, and no sign-out was performed.
+- Next: Step A — create the 6 Blogger blogs under 6ur in rev4 order, then report each URL / taken-subdomain result here and in `WORK_STATUS.md`. No posts or pins yet.
+- Training note (from `TRAINING.md`): learned that a verified identity on one service does not prove the account/session on another service, and that I must re-verify account + session before acting and never sign out to fix a mismatch. Applied here by checking Pinterest/Blogger separately, stopping when the cloud browser did not match the device-verified 6ur session, closing those tabs without using them, and recording the device-vs-cloud distinction accurately instead of claiming cloud verification.
