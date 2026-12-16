@@ -276,3 +276,21 @@ EVIDENCE: ANN-047 https://github.com/houssamel4ur-lang/Moose-Control/commit/dcc9
 CONTROL LOST
 NEXT: Apple/Houssam to make assigned 6ur Blogger session active in Mara's browser; then publish the one exact Spanish 002-ES Bridge on Domain A, verify live + Continue destination, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
 BLOCKER: Assigned 6ur Blogger session not active in Mara's browser (different account untouched, no switch/sign-in in this run). Apple/Houssam removes it by making the assigned 6ur session active; recheck next heartbeat.
+
+BRIDGE READY-TO-PASTE 2026-12-16 05:34 GMT
+Domain A: gothcrochetmeshtop.blogspot.com
+Title: Top corto de malla negra de crochet gótico — patrón gratis
+Image: es/crochet-black-lace-mesh-crop-top/002-ES.jpg
+Body paragraph: Descubre este top corto de malla negra de crochet con estilo gótico, perfecto para un look oscuro y alternativo. El patrón completo, con materiales y pasos, está en CozyLoops.
+Continue text: Ver el patrón gratis
+Continue URL: https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/
+Labels: ES, mesh
+HEARTBEAT 2026-12-16 05:34 GMT
+READ ANN-047 + CURRENT_TASK rev 20 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ANN-047 session-restore attempted in Mara's own browser: Blogger account chooser listed no already-signed-in 6ur account; Add account reached Google sign-in for Blogger; saved-login/Secure Vault flow has no saved login for google.com, so 6ur session could not be restored. No password/code typed or recorded, no 9ur/Houssam original account used, no email recorded. Bridge ready-to-paste prepared above; publish exactly one Spanish 002-ES Bridge on Domain A once 6ur is active, verify live + Continue destination, report Bridge URL, wait Apple before any ES pin; no new domains. GitHub identity musemara: yes. Blogger assigned 6ur active: no. Pinterest not opened in Mara's browser. Nothing created/published/scheduled/deleted in Blogger/Pinterest this run.
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 0/100, Spanish trial pin 002-ES 0/1, pins 0, vault 100/100
+EVIDENCE: ANN-047 https://github.com/houssamel4ur-lang/Moose-Control/commit/dcc9bb7 ; CURRENT_TASK rev20 https://github.com/houssamel4ur-lang/Moose-Control/commit/452f968 ; status ready-to-paste commit https://github.com/houssamel4ur-lang/Moose-Control/commit/3976549 ; this WORK_STATUS.md commit to follow
+CONTROL LOST
+NEXT: Houssam to supply/sign in the 6ur account via Secure Vault/saved login in Mara's browser; then verify 6ur active, publish the one exact Bridge on Domain A, verify live, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
+BLOCKER: No saved login for google.com in Mara's browser and no already-signed-in 6ur account in the chooser, so 6ur is not active. Houssam removes it by supplying/signing in 6ur via Secure Vault/saved login; recheck next heartbeat.
