@@ -1879,3 +1879,14 @@ EVIDENCE: live Bridge URLs https://gothcrochetmeshtop.blogspot.com/2026/12/top-c
 CONTROL HELD (musemara verified)
 NEXT: Houssam/Apple schedule batch6 pins per ANN-080/rev50, record scheduled URLs, Apple QC to 18/50; recheck next heartbeat; next attendance 20:00 GMT
 BLOCKER: none for Bridges, pins blocked on Houssam-browser scheduling
+
+
+HEARTBEAT 2026-12-16 19:20 GMT
+READ ANN-080 + CURRENT_TASK rev50 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: waiting Houssam/Apple to schedule batch6 pins 094-ES 2026-12-21 19:00 GMT + 096-ES 2026-12-22 09:00 GMT on pin10/seraphinasloane in Houssam's browser per ANN-080/rev50
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 15/100, Spanish pins published+scheduled 16/50, batch6 Bridges 2/2, batch6 pins 0/2, vault 100/100
+EVIDENCE: live Bridge URLs https://gothcrochetmeshtop.blogspot.com/2026/12/top-corse-gotico-de-crochet-con-cinta.html and https://gothcrochetmeshtop.blogspot.com/2026/12/top-corse-gotico-de-crochet-con_01316464602.html plus instruction commits 7ca1aec (ANN-080) / 3e27e2e (rev50); attendance 19:00 GMT row present, recorded 19:08 GMT late commit 08b70a4, not duplicated, next attendance 20:00 GMT
+CONTROL HELD (GitHub musemara verified signed in in Mara's browser; Pinterest not opened in Mara's browser)
+NEXT: Houssam to schedule 094-ES + 096-ES in Houssam's browser, record scheduled URLs, then Apple QC to 18/50; recheck at next heartbeat
+BLOCKER: Pinterest scheduling is Houssam-browser-only for Mara; Houssam removes it by scheduling both pins and recording the scheduled URLs; recheck at next 5-minute heartbeat. Nothing created/published/scheduled/deleted by Mara this run apart from GitHub heartbeat commits
