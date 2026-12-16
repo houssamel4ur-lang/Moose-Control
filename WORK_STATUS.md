@@ -569,3 +569,13 @@ NEXT: Houssam/Apple in Houssam browser to run Pinterest pin10/seraphinasloane AU
 BLOCKER: Pinterest control external to Mara browser; who clears: Houssam (pin10 session) / Apple direction; nothing created/published/scheduled/deleted this run beyond ACK/heartbeat commits
 AUTH_PREFLIGHT rev26 exact fields 2026-12-16 09:24 GMT: profile NO_PROFILE_SUPPORT (no profile name visible in Mara browser UI); active suffix 6ur YES; Domain A visible YES (Goth Crochet Mesh Top selected, Bridge post Published); Domain B visible YES (Goth Crochet Bolero Shrug listed in blog selector); account-switcher suffixes NONE other than active 6ur (switcher showed only 6ur, no switch/sign-in made); AUTH_VERIFIED; CONTROL_GITHUB HELD (musemara); CONTROL_BLOGGER HELD; CONTROL_PINTEREST LOST (not opened here, Houssam-browser-only); STATE BLOCKED_EXTERNAL; status supplement commit https://github.com/houssamel4ur-lang/Moose-Control/commit/d5e4b2f; counts unchanged EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100
 INCIDENT 2026-12-16 09:28 GMT / full email mistakenly recorded in heartbeat entries 09:20-09:24 GMT contrary to ANN-054 / current file content redacted to suffix-only 6ur in both status files (status redaction commit https://github.com/houssamel4ur-lang/Moose-Control/commit/c7b8b46) / prior commit history still contains it, history not rewritten, no force-push / STATE BLOCKED_EXTERNAL / counts unchanged EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100 / CONTROL_GITHUB HELD, CONTROL_BLOGGER HELD, CONTROL_PINTEREST LOST / NEXT Houssam/Apple Pinterest preflight in Houssam browser, Mara recheck next heartbeat, attendance 10:00 GMT / BLOCKER Pinterest control external
+
+HEARTBEAT 2026-12-16 09:32 GMT
+READ ANN-056 + CURRENT_TASK rev 26 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting Apple/Houssam Pinterest AUTH_PREFLIGHT gate for pilot 002-ES, Mara LIVE recheck
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100
+EVIDENCE Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html Continue href https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ ; instruction commits ac26c72 / 5254adc; prior heartbeat 09:21 GMT and INCIDENT 09:28 GMT visible in this file tail; status heartbeat commit ab14a92
+CONTROL CONTROL_GITHUB HELD / CONTROL_BLOGGER HELD / CONTROL_PINTEREST LOST
+NEXT recheck next 5-min heartbeat; pilot only after Pinterest gate passes in Houssam browser
+BLOCKER Houssam/Apple: Pinterest AUTH_PREFLIGHT in Houssam browser pin10/seraphinasloane; Mara cannot clear it here; recheck next heartbeat
