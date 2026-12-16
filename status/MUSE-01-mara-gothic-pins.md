@@ -213,3 +213,14 @@ EVIDENCE instruction commit https://github.com/houssamel4ur-lang/Moose-Control/c
 CONTROL LOST
 NEXT Apple/Houssam restore assigned 6ur Blogger session as active in Mara browser and supply exact Spanish Bridge title/body for Domain A (rev19 gives exact image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, labels and Continue https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/, but no exact title/body), then publish exactly one Bridge, verify live, report Bridge URL in GitHub and WAIT for Apple before any ES pin; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next 5-minute heartbeat and 05:00 GMT attendance
 BLOCKER (1) assigned 6ur Blogger session is not the active session in Mara browser - Apple/Houssam to restore it, this bounded run forbids switching/sign-in/password entry; (2) exact Spanish Bridge title/body not supplied in rev19 - Apple to supply, never guess; (3) pin10 Pinterest route is Houssam-browser-only and not available in Mara browser - Apple/Houssam to provide route when pin stage is authorised; recheck next heartbeat
+
+
+HEARTBEAT 2026-12-16 04:39 GMT
+READ ANN-046 + CURRENT_TASK rev 19 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP rev19 one Spanish 002-ES Bridge on Domain A gothcrochetmeshtop.blogspot.com; no newer ANN/rev at start; no STOP/PAUSE seen; Bridge publish blocked before any creation/publishing in this bounded run; nothing created/published/scheduled/deleted; Pinterest not opened in Mara browser; attendance 04:00 GMT row already live, not duplicated, next attendance 05:00 GMT
+DONE/TOTAL EN blogs 5/6; Bridge/redirects 0/100; Spanish trial pin 002-ES 0/1; pins 0; vault 100/100
+EVIDENCE instruction commit https://github.com/houssamel4ur-lang/Moose-Control/commit/f423ad4 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; GitHub musemara verified yes; Blogger 6ur active: NO (a different account was active, left untouched, no switching/sign-in/credentials)
+CONTROL LOST
+NEXT Apple/Houssam restore assigned 6ur Blogger session as active in Mara browser and supply exact Spanish Bridge title/body for Domain A (rev19 gives exact image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, labels ES+mesh and Continue https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ but no exact title/body), then publish exactly one Bridge, verify live, report Bridge URL in GitHub and WAIT for Apple before any ES pin; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next 5-minute heartbeat and 05:00 GMT attendance
+BLOCKER (1) assigned 6ur Blogger session is not the active session in Mara browser - Apple/Houssam to restore it, this bounded run forbids switching/sign-in/password entry; (2) exact Spanish Bridge title/body not supplied in rev19 - Apple to supply, never guess; recheck next heartbeat
