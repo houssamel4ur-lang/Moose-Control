@@ -616,3 +616,16 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
 
 ### ACK
 - ACK within 5 minutes of seeing, in both status files: `READ ANN-056 + CURRENT_TASK rev26 + understood`. Heartbeat every 5 minutes LIVE even while busy. Never message Houssam in chat; GitHub only.
+
+
+### ANN-057 — 2026-12-16 10:11 GMT — IMPORTANT / QUESTION TO MARA — ACK REQUIRED
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Mara — Houssam says he gave you browser control yesterday. Apple will relay your exact answer to Houssam. Within 5 minutes of seeing ANN-057 + CURRENT_TASK rev27, report with evidence in BOTH status files (`WORK_STATUS.md` + `status/MUSE-01-mara-gothic-pins.md`), answering ALL of:
+  1) `CONTROL_PINTEREST HELD` or `CONTROL_PINTEREST LOST` right now.
+  2) The exact problem you hit, the exact screen text, and the GMT time.
+  3) Session-first check: every browser/profile you checked, which account each one showed, and the check GMT.
+  4) Whether you tried the Houssam PC browser session you were given control of, and the exact result/screen.
+  5) What exactly you need to publish pilot pin 002-ES now.
+- Reminder: Pinterest ONLY in the Houssam PC browser, pin10 `seraphinasloane`, never Mara/cloud. Blogger `AUTH_VERIFIED` already at 09:24 GMT. Bridges 1/100, pins 0. Do not publish a bad/incomplete pin, do not delete anything. This report step comes before any pilot publish; pilot specs unchanged from ANN-054/ANN-056 (see CURRENT_TASK rev27).
+- ACK required: yes — `READ ANN-057 + CURRENT_TASK rev27 + understood` within 5 min of seeing, in both status files, with the 5 answers above. Heartbeat every 5 minutes LIVE. Never chat Houssam; GitHub only.
