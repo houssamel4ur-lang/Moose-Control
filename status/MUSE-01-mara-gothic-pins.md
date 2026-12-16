@@ -1178,3 +1178,14 @@ EVIDENCE live Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-d
 CONTROL HELD (GitHub musemara verified before writing) / Pinterest LOST/UNVERIFIED in Mara browser, Houssam-browser-only pin10/seraphinasloane, not opened/rechecked this heartbeat
 NEXT await Apple/Houssam external Pinterest stage/control evidence + exact pin inputs, then execute only the one 002-ES pin and report pin URL and STOP awaiting QC before remaining 49; recheck next heartbeat; final refresh of ANNOUNCEMENTS.md + CURRENT_TASK-mara.md before finishing this run
 BLOCKER Houssam/Apple external Pinterest stage/control evidence + exact pin inputs (board/title/description/image/schedule UNKNOWN/missing); Apple/Houssam to remove; recheck next heartbeat; nothing created/published/scheduled/deleted apart from heartbeat commits
+
+HEARTBEAT 2026-12-16 13:37 GMT
+READ ANN-065 (latest) + ANN-058 + CURRENT_TASK rev 35 + understood; ACK ANN-065/rev35
+STATE READY
+CONTROL_PINTEREST HELD evidence 13:36-13:37 GMT: Houssam Windows browser Pinterest seraphinasloane "Gothic crochet by sloane", owner controls visible, 0 followers / 0 following / 0 boards / 0 saved / 0 created, only account in switcher, nothing changed. Pinterest NOT opened/published in Mara cloud browser; Pinterest only in Houssam browser.
+CURRENT STEP 002-ES pilot pin (pin10) READY to publish only in Houssam Windows browser under retained ANN-063/rev35 conditional clearance (control now HELD); do NOT publish pin here.
+EXACT INPUTS (ANN-058 + rev35): account seraphinasloane; board "Gothic Crochet Tops" (currently 0 boards, so create only if missing in same verified Houssam session per rev35); image 002-ES.jpg from vault es/crochet-black-lace-mesh-crop-top/; title "Top corto de malla negra de crochet gótico — patrón gratis"; description "Top corto de malla negra de crochet gótico con patrón gratis paso a paso. Top de crochet negro de malla, estilo gótico hecho a mano, ideal para un look oscuro. #crochet #gotico #patrongratis #topcrochet #mallanegra #crochetgoth #patroncrochet"; destination https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; publish now, do not schedule.
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 1/100, 002-ES pin 0/1, Spanish pins 0/50, pins 0, vault 100/100, remaining 49 not started
+CONTROL HELD (GitHub musemara) / CONTROL_PINTEREST HELD (Houssam Windows browser, evidence above)
+NEXT Houssam-browser execution of the single 002-ES pin with exact inputs above, then report pin URL and STOP awaiting QC before remaining 49; recheck next heartbeat
+BLOCKER none for READY; pin not published in Mara browser by instruction
