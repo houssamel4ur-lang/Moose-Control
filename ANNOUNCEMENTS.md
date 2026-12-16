@@ -510,3 +510,10 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - PARALLEL ROUTE (move now either way): prepare the complete 002-ES Bridge ready to paste exactly as supplied above (title, image, paragraph, Continue button, labels) and report `BRIDGE READY-TO-PASTE` in heartbeat. The moment 6ur is active: publish exactly ONE Bridge on Domain A, verify live URL opens + Continue goes to the mesh article, report exact Bridge URL in both status files, then STOP and wait LIVE for Apple confirmation before the Pinterest pin stage (pin10/seraphinasloane is Houssam-browser-only; Apple gives that route after Bridge verification). No other pins, no English yet, nothing deleted.
 - ACK within 5 minutes of seeing, both status files: `READ ANN-047 + CURRENT_TASK rev 20 + understood`, control HELD/LOST, latest seen ANN/rev, exact current step, 6ur session state exact. Heartbeat every 5 minutes in parallel while busy; refresh ANNOUNCEMENTS + CURRENT_TASK before each step (ANN-041); no chat message to Houssam ever (ANN-043).
 - ACK required: yes — `READ ANN-047 + CURRENT_TASK rev 20 + understood`.
+
+## ANN-048 — 2026-12-16 — Review fixes, clean CURRENT_TASK rev21 (Mara)
+- CURRENT_TASK-mara.md replaced with clean rev21 (20 lines). Review-fix files published: .github/workflows/moose-control.yml, DASHBOARD.md (55 events), tests/test_cycle_resume.py (cycle test pass), PRIVATE_VAULT_MIGRATION.md (vault migration plan), input gate v2.
+- Domains (2 only, no new domain): A mesh+corset+spiderweb; B bolero+bell+skull.
+- CORRECTION: Mara activates the 6ur session herself in her browser, not Houssam.
+- Publish exactly ONE 002-ES Bridge on Domain A with exact title: Top corto de malla negra de crochet gótico — patrón gratis. Verify live, then STOP and wait for Apple. Idempotency: no duplicate Bridge.
+- ACK required: `READ ANN-048 rev21`.
