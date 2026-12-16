@@ -946,3 +946,13 @@ EVIDENCE: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-neg
 CONTROL LOST: GitHub musemara held; CONTROL_PINTEREST not evidenced / LOST for Mara - no Pinterest control claimed
 NEXT: Recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md for Apple explicit pilot clearance + CONTROL_PINTEREST evidence + exact pin inputs (account/board/title/description/link/image/schedule)
 BLOCKER: Apple/Houssam to provide pilot clearance, CONTROL_PINTEREST evidence and exact pin inputs; recheck next heartbeat
+
+HEARTBEAT 2026-12-16 11:41 GMT
+READ ANN-064 + CURRENT_TASK rev 34 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ACK ANN-064/rev34 + Law 13 per-surface control; verify-now pilot clearance retained from ANN-063/rev33 only if Pinterest pin10/seraphinasloane HELD in Houssam PC browser - that surface is UNVERIFIED in this Mara GitHub-only browser (Pinterest not opened here, Houssam browser only), so publish nothing, no pin created; ANN-064 commit ed0159a, CURRENT_TASK rev34 commit ff88188
+DONE/TOTAL: EN blogs 5/6; Bridge/redirects 1/100; 002-ES pin 0/1; Spanish pins 0/50; pins 0; vault 100/100; remaining 49 not started
+EVIDENCE: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; https://github.com/houssamel4ur-lang/Moose-Control/commit/ed0159a ; https://github.com/houssamel4ur-lang/Moose-Control/commit/ff88188
+CONTROL HELD GitHub musemara in this browser; CONTROL LOST Pinterest pin10/seraphinasloane UNVERIFIED/LOST for Mara in this browser (not opened, Houssam PC browser only); CONTROL LOST Blogger UNVERIFIED in this run (not opened); CONTROL LOST PC/tablet UNVERIFIED (no evidence seen)
+NEXT: Houssam/Apple evidence CONTROL_PINTEREST HELD pin10/seraphinasloane in Houssam PC browser + exact title/description/image/board for the single 002-ES pilot pin, or execute pilot in that browser; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md
+BLOCKER: Houssam/Apple to evidence Pinterest HELD on Houssam PC browser and supply exact pin inputs missing in rev34 (title/description/image/board/schedule); recheck next heartbeat
