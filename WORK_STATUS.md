@@ -1278,3 +1278,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/4300e5a ; htt
 CONTROL HELD (GitHub musemara verified; Blogger/Pinterest not opened this run, no verification claimed for them)
 NEXT await Apple QC/next ANN/rev; recheck next heartbeat; attendance next 17:00 GMT, 16:00 row present and not duplicated
 BLOCKER none
+
+HEARTBEAT 2026-12-16 16:25 GMT
+ACK READ ANN-072 + CURRENT_TASK rev42 + understood (new during this run; supersedes ANN-071/rev41 awaiting state)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP batch3 corset 004-ES/006-ES/020-ES authorised, Bridges first then Pinterest check/schedule; ACK recorded in this bounded heartbeat run, batch3 not started, nothing created/published/scheduled/deleted this run beyond heartbeat/ACK commits
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 7/100, Spanish pins published+scheduled 7/50, batch2 Bridges 3/3 pins scheduled 3/3, batch3 Bridges 0/3 pins 0/3, vault 100/100
+EVIDENCE ANN-072 https://github.com/houssamel4ur-lang/Moose-Control/commit/9553e95 ; CURRENT_TASK rev42 https://github.com/houssamel4ur-lang/Moose-Control/commit/2ddc606 ; this-run status ACK https://github.com/houssamel4ur-lang/Moose-Control/commit/3102548 ; prior WORK_STATUS heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/1bd758a ; attendance 16:00 GMT row commit 873618a
+CONTROL HELD (GitHub musemara verified; Blogger/Pinterest not opened this run, no verification claimed for them)
+NEXT execute rev42 in order: AUTH_PREFLIGHT Blogger/Google 6ur in Mara browser, batch3 Bridges first, then Pinterest only in Houssam browser pin10/seraphinasloane; attendance next 17:00 GMT, 16:00 row present and not duplicated
+BLOCKER Pinterest AUTH_PREFLIGHT/scheduling requires Houssam browser pin10/seraphinasloane, not Mara browser; Houssam/Apple to provide that route, recheck next heartbeat. Blogger Bridges pending execution run, not started in this bounded check
