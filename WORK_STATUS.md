@@ -163,3 +163,15 @@ EVIDENCE instruction commit https://github.com/houssamel4ur-lang/Moose-Control/c
 CONTROL LOST
 NEXT Apple/Houssam restore assigned 6ur Blogger session as active in Mara browser and supply exact Spanish Bridge title/body for Domain A (rev19 gives exact image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, labels ES+mesh and Continue https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ but no exact title/body), then publish exactly one Bridge, verify live, report Bridge URL in GitHub and WAIT for Apple before any ES pin; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next 5-minute heartbeat and 05:00 GMT attendance
 BLOCKER (1) assigned 6ur Blogger session is not the active session in Mara browser - Apple/Houssam to restore it, this bounded run forbids switching/sign-in/password entry; (2) exact Spanish Bridge title/body not supplied in rev19 - Apple to supply, never guess; recheck next heartbeat
+
+
+HEARTBEAT 2026-12-16 04:44 GMT
+READ ANN-046 + CURRENT_TASK rev 19 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: rev19 one-pin pilot — publish exactly ONE Spanish 002-ES Bridge on Domain A gothcrochetmeshtop.blogspot.com with vault image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, rev19 labels, Continue https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/; Domain B gothcrochetboleroshrug.blogspot.com for bolero/bell sleeve/skull; no new domains (blog-creation limit); verify live, report Bridge URL, wait Apple before any pin. No new ANN/rev vs ANN-046 + rev19; no STOP/PAUSE. GitHub identity musemara: yes. Blogger assigned 6ur active: no (different account untouched; no switch/sign-in). Pinterest not opened in Mara's browser. Nothing created/published/scheduled/deleted in Blogger/Pinterest this run. Attendance not duplicated (04:00 GMT row already live; next 05:00 GMT not due).
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 0/100, Spanish trial pin 002-ES 0/1, pins 0, vault 100/100
+EVIDENCE: instruction commit https://github.com/houssamel4ur-lang/Moose-Control/commit/f423ad4 ; status heartbeat commit https://github.com/houssamel4ur-lang/Moose-Control/commit/e12a5b3 ; this WORK_STATUS.md heartbeat commit
+CONTROL LOST
+NEXT: Apple/Houssam to supply exact Spanish 002-ES Bridge title/body and restore assigned 6ur Blogger session as active in Mara's browser; then publish the one Bridge on Domain A, verify live, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
+BLOCKER: Exact Spanish 002-ES Bridge title/body missing from live rev19 (only generic Spanish title/description) AND assigned 6ur Blogger session not active in Mara's browser (different account untouched). Apple/Houssam removes it by supplying exact title/body and making the assigned 6ur session active; recheck next heartbeat.
+INCIDENT: BLOCKED_EXTERNAL persists — missing exact Spanish Bridge title/body + assigned 6ur Blogger session not active; evidence instruction commit f423ad4 and status heartbeat commit e12a5b3; no Blogger/Pinterest change made; owner Apple/Houssam; recheck next heartbeat.
