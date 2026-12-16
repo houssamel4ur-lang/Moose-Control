@@ -59,3 +59,11 @@ Before asking anyone for a login/password/card or declaring a session lost, each
 - Missing any of these = sacred violation: stop + retrain. 3x = removal from real work.
 - ACK required: Mara + every future Moose.
 - Evidence correction (ANN-060): ANN-059 was published 10:45 GMT; Mara answered/ACKed 10:47-10:48 GMT (commits 2e87dc6 / 6742017d), with heartbeats 10:51, 10:52 and 10:56 GMT. There was NO violation on ANN-059; do not record a false violation.
+
+
+## LAW 13 — SACRED 24/24 CONTROL (Houssam, 2026-12-16 11:37 GMT, ANN-064)
+- Browser/tablet control Houssam grants is held 24/24. It is never released, closed, or allowed to lapse by any Moose, even when work is stopped or idle.
+- Every heartbeat states control HELD or LOST per surface: Pinterest / PC / tablet / GitHub / Blogger.
+- Any loss is reported immediately, with evidence, timeline, and source: own action / tablet closed / PC off / UNKNOWN. Never guess the source; UNKNOWN stays UNKNOWN until evidence proves it.
+- Violation = stop + retrain. Same violation 3x = removal from real work until Apple re-tests and passes the Moose.
+- ACK required: Mara + every future Moose, within 5 minutes of seeing (SACRED LAW 12).
