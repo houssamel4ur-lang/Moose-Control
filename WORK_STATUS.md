@@ -794,3 +794,13 @@ CONTROL HELD GitHub musemara verified 11:27 GMT; CONTROL_PINTEREST not evidenced
 NEXT recheck next heartbeat; pin exactly 1 trial only if Apple explicit pilot clearance + CONTROL_PINTEREST evidence + exact inputs, link Bridge never CozyLoops direct; attendance 11:00 row live, next 12:00 GMT not due, no duplicate
 BLOCKER Apple/Houssam remove: CONTROL_PINTEREST HELD evidenced in Houssam PC browser pin10/seraphinasloane + Apple explicit pilot clearance + exact pin inputs; recheck next heartbeat. Nothing created/published/scheduled/deleted except heartbeat commits.
 CORRECTION 2026-12-16 11:33 GMT rev31 commit is https://github.com/houssamel4ur-lang/Moose-Control/commit/b0ebc89 (not 9f7dd4a in 11:30 heartbeat evidence); ANN-061 commit addce4d correct; final refresh 11:31 GMT ANN-061 + CURRENT_TASK rev31 unchanged, STATE BLOCKED_EXTERNAL; status correction commit https://github.com/houssamel4ur-lang/Moose-Control/commit/e2ef9fe
+
+HEARTBEAT 2026-12-16 11:38 GMT
+READ ANN-061 + CURRENT_TASK rev 31 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: Gated wait - no pilot clearance, no CONTROL_PINTEREST evidence, no exact pin inputs; do not create pin, do not start remaining 49; ANN-061 commit addce4d, CURRENT_TASK rev31 commit b0ebc89
+DONE/TOTAL: EN blogs 5/6; Bridge/redirects 1/100; 002-ES pin 0/1; Spanish pins 0/50; pins 0; vault 100/100; remaining 49 not started
+EVIDENCE: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; https://github.com/houssamel4ur-lang/Moose-Control/commit/addce4d ; https://github.com/houssamel4ur-lang/Moose-Control/commit/b0ebc89 ; status heartbeat commit https://github.com/houssamel4ur-lang/Moose-Control/commit/6d0443a
+CONTROL LOST: GitHub musemara held; CONTROL_PINTEREST not evidenced / LOST for Mara - no Pinterest control claimed
+NEXT: Recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md for Apple explicit pilot clearance + CONTROL_PINTEREST evidence + exact pin inputs (account/board/title/description/link/image/schedule)
+BLOCKER: Apple/Houssam to provide pilot clearance, CONTROL_PINTEREST evidence and exact pin inputs; recheck next heartbeat
