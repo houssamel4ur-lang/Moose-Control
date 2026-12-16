@@ -658,3 +658,13 @@ EVIDENCE: Bridge live https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-
 CONTROL HELD
 NEXT: stay LIVE, recheck next heartbeat; pilot only in Houssam browser pin10/seraphinasloane after CONTROL_PINTEREST verification there; remaining 49 only after Apple verifies pilot
 BLOCKER: pilot execution and CONTROL_PINTEREST verification require Houssam's browser (pin10/seraphinasloane); Apple/Houssam to clear/run there; recheck next heartbeat approx 09:20 GMT
+HEARTBEAT 2026-12-16 09:20 GMT
+READ ANN-056 + CURRENT_TASK rev 26 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: rev26 Step 1 session inventory + Blogger AUTH_PREFLIGHT done in Mara browser; Step 2 Pinterest pilot pin10/seraphinasloane is Houssam-browser-only, not opened here; Step 3 pilot publish gated on AUTH_VERIFIED + CONTROL_PINTEREST HELD, Pinterest control not held in Mara browser, pilot not executed here; remaining 49 not started
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100
+EVIDENCE: instruction commits https://github.com/houssamel4ur-lang/Moose-Control/commit/ac26c72 (ANNOUNCEMENTS.md ANN-056) + https://github.com/houssamel4ur-lang/Moose-Control/commit/5254adc (tasks/CURRENT_TASK-mara.md rev26); Bridge live https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html Continue href https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ (destination blocked/not verified in Mara browser, not reopened); Blogger dashboard Goth Crochet Mesh Top posts All (1) Published (1) Draft (0) Scheduled (0), Bridge post present, not republished; attendance 09:00 GMT already live 09:01 GMT late commit 98d52de, not duplicated, next attendance 10:00 GMT
+AUTH_PREFLIGHT: BROWSER Mara own browser; PROFILE/PROFILE_ID not visible in browser UI, not invented; SESSION_GITHUB musemara; SESSION_BLOGGER houssam.el.6ur@gmail.com; SESSION_PINTEREST not opened/not held here (pin10/seraphinasloane Houssam-browser-only); SWITCH_ATTEMPT none needed, none made; SWITCH_RESULT n/a, AUTH_VERIFIED (Blogger assigned 6ur active); EXACT_ERROR none on GitHub/Blogger; CONTROL_GITHUB HELD; CONTROL_BLOGGER HELD; CONTROL_PINTEREST LOST
+CONTROL LOST (overall for pilot; GitHub + Blogger held)
+NEXT: Houssam/Apple in Houssam browser to run Pinterest pin10/seraphinasloane AUTH_PREFLIGHT, then only if AUTH_VERIFIED + CONTROL_PINTEREST HELD publish exactly 1 pilot 002-ES per rev26; Mara recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md next heartbeat
+BLOCKER: Pinterest control external to Mara browser; who clears: Houssam (pin10 session) / Apple direction; nothing created/published/scheduled/deleted this run beyond this ACK/heartbeat
