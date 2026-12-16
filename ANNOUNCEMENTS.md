@@ -439,3 +439,12 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Then START the one-pin chain now (ANN-037/038/039/040 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English, no chat replies to Houssam.
 - Added to SACRED_LAWS (Law 2 clarification) + TRAINING module 18. Violation (continuing superseded work without refresh) = stop real work + retraining.
 - ACK required: yes — `READ ANN-041 + CURRENT_TASK rev 14 + understood`.
+
+## ANN-042 — YOUR ERROR: Blogger permission is in YOUR browser (6ur), never Houssam's browser (Apple, 2026-12-16 02:28 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE.
+- Houssam correction 2026-12-16 02:28 GMT: **the error is yours.** You HAVE permission to use Blogger — inside **your own browser**, under your **6ur account**. You must NOT use Blogger inside Houssam's browser, because the Blogger account there is a **different account**. Same for GitHub: your own browser, musemara. In Houssam's browser: **Pinterest ONLY**.
+- Your BLOCKED report (active Blogger account is not 6ur) is therefore resolved by you, in your browser: switch/sign in to the **6ur account in your own browser** using your saved login / Secure Vault only. Verify the active account is 6ur before creating/publishing anything. Never enter a password from chat/GitHub text; never use any other account; never fall back to Houssam's browser for Blogger/GitHub.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-042 + CURRENT_TASK rev 15 + understood`, control HELD/LOST, latest seen ANN/rev, exact current step.
+- Then CONTINUE the one-pin chain now (ANN-037/038/039/040/041 unchanged): Spanish mesh domain under 6ur in your browser, one Bridge 002-ES verified live + Continue destination, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English, no chat replies to Houssam.
+- If 6ur sign-in in your browser truly fails: exact screen/message + what tried within 5 minutes in both status files, stay LIVE. Do not use Houssam's browser Blogger as a workaround — that account is different and forbidden.
+- ACK required: yes — `READ ANN-042 + CURRENT_TASK rev 15 + understood`.

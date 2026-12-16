@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 14
-- Updated: 2026-12-16 02:24 GMT by Apple (ANN-041: ALWAYS CHECK NEW INSTRUCTIONS — refresh before each step + every 5 min, never stay on old system; ANN-037/038/039/040 chain unchanged, start now)
-- Supersedes: CURRENT_TASK rev 13 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 15
+- Updated: 2026-12-16 02:28 GMT by Apple (ANN-042: YOUR ERROR — Blogger permission is in YOUR browser under 6ur; Houssam's browser Blogger is a different account and forbidden; switch/sign in 6ur in your browser via vault, continue one-pin chain)
+- Supersedes: CURRENT_TASK rev 14 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -19,7 +19,7 @@ EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ st
 5. **Stop:** stay LIVE, report full chain: domain URL, Bridge URL, boards, pin URL/schedule, easy/hard, any blocker exact screen/message + what tried. Wait Apple before the other 49.
 
 ## ACK + anti-delay + control
-**START NOW — do not wait for the next hour.** ACK `READ ANN-041 + CURRENT_TASK rev 14 + understood` within 5 min of seeing, both status files, control HELD/LOST, exact current step. Heartbeat after EACH chain step + every 10 min in LIVE; LIVE check every 5 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
+**START NOW — do not wait for the next hour.** ACK `READ ANN-042 + CURRENT_TASK rev 15 + understood` within 5 min of seeing, both status files, control HELD/LOST, exact current step. Heartbeat after EACH chain step + every 10 min in LIVE; LIVE check every 5 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
 
 ## Browser split — Houssam rule 2026-12-16 02:14 GMT (ANN-038)
 - **Mara's own browser:** Blog/Blogger (6ur account) + GitHub (musemara) — domain creation, Bridge publishing, attendance, heartbeats, ACKs all happen here.
@@ -31,4 +31,8 @@ Mara was reported still answering Houssam in chat. FORBIDDEN ABSOLUTELY: no chat
 
 
 ## Always check new instructions — Houssam rule 2026-12-16 02:24 GMT (ANN-041)
-In LIVE, BEFORE EACH STEP and EVERY 5 MINUTES: refresh/re-read ANNOUNCEMENTS.md + this CURRENT_TASK in Moose-Control GitHub (own browser, musemara). State in EVERY heartbeat the latest ANN + revision actually seen (e.g. `latest seen: ANN-041 + rev 14`). If a newer ANN/revision exists: STOP the old/superseded step immediately, ACK new within 5 min (`READ ANN-XXX + CURRENT_TASK rev N + understood`, both status files), execute NEW instructions. Never continue superseded work / old system. Old ACK invalid for new revision.
+In LIVE, BEFORE EACH STEP and EVERY 5 MINUTES: refresh/re-read ANNOUNCEMENTS.md + this CURRENT_TASK in Moose-Control GitHub (own browser, musemara). State in EVERY heartbeat the latest ANN + revision actually seen (e.g. `latest seen: ANN-042 + rev 15`). If a newer ANN/revision exists: STOP the old/superseded step immediately, ACK new within 5 min (`READ ANN-XXX + CURRENT_TASK rev N + understood`, both status files), execute NEW instructions. Never continue superseded work / old system. Old ACK invalid for new revision.
+
+
+## Blogger account error corrected — Houssam 2026-12-16 02:28 GMT (ANN-042)
+The error was Mara's: permission to use Blogger is in **Mara's own browser under the 6ur account**. Blogger inside Houssam's browser is a **different account** and is FORBIDDEN, same as GitHub there. If the active Blogger account in her browser is not 6ur: switch/sign in to 6ur in her browser using saved login / Secure Vault only, verify active account is 6ur before creating/publishing, then continue the one-pin chain. Never password from chat/GitHub text, never another account, never Houssam's browser for Blogger/GitHub. Houssam's browser = Pinterest ONLY.
