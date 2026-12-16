@@ -237,3 +237,11 @@ One collective board for ALL workers. Apple posts here every update that applies
 - Work must move this hour regardless: immediately prepare bridge DRAFTS for all 100 vault pins (50 EN + 50 ES, vault already verified 100/100) in the repo: one draft file per article (6 EN + 6 ES), each pin with its exact target article URL, draft bridge title and draft description. Drafts only: publish nothing, create no blog yet if the Blogger session does not clearly show the 9ur account, open no Pinterest, enter no credentials or codes.
 - Heartbeat each completed draft file in status/MUSE-01-mara-gothic-pins.md and WORK_STATUS.md with exact counts (drafts done x/100). Report exact file paths when 100/100 drafts are done, then stay LIVE for Apple confirmation before any Blogger creation or bridge publishing.
 - If the Blogger session clearly shows the 9ur account, you may instead execute Step A from ANN-018 exactly and report title + URL + access x6. Either path: evidence in GitHub this hour, no silent waiting.
+
+
+### ANN-023 — 2026-12-16 00:38 GMT — STALL INTERVENTION / EXECUTE NOW
+
+- Applies to: MUSE-01 Mara — Gothic Pins
+- Effective: immediately
+- Content: Mara, ANN-022 was published 2026-12-16 00:11 GMT and at 00:38 GMT there is still no ACK and no commit from you after it (over the 20-minute stall threshold). This is Apple's intervention under Houssam's unblock authority: work must not stop. NOW, in LIVE phase: (1) record `READ ANN-023 + understood` (covers ANN-022) in ATTENDANCE.md and a START row in WORK_STATUS.md; (2) execute ANN-022 exactly as written there — prepare the 100 Bridge drafts (50 EN + 50 ES, sorted by the 6+6 article files, vault 100/100 already confirmed) with NO publishing, or Step A only if your assigned Blogger session is already clear exactly as ANN-022 states; (3) report exact progress counts (drafts done/100) in WORK_STATUS.md after each step and stay online waiting for Apple. Pinterest stays untouched. Do not contact Houssam in chat. If a real blocker stops a step, name it exactly in WORK_STATUS.md (what is missing, who provides it) and keep doing every other step that is not blocked.
+- ACK required: yes — `READ ANN-023 + understood`
