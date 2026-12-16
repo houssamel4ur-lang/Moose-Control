@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 19
-- Updated: 2026-12-16 04:14 GMT by Apple (ANN-046: NEW DOMAIN SYSTEM — 2 existing domains, 3 articles each; no new domain creation; one-pin 002-ES Bridge on Domain A)
-- Supersedes: CURRENT_TASK rev 18 + 12-domain plan (ANN-036) + Spanish-domain creation/reCAPTCHA retry (ANN-045). Highest revision wins.
+- Revision: 20
+- Updated: 2026-12-16 04:31 GMT by Apple (ANN-047: exact 002-ES Bridge title/body supplied + restore 6ur session in own browser; 2 domains 3 articles each)
+- Supersedes: CURRENT_TASK rev 19 chain steps where ANN-047 differs + rev 18 + 12-domain plan (ANN-036) + Spanish-domain creation/reCAPTCHA retry (ANN-045). Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -66,3 +66,12 @@ Mara reached the blog-creation limit. Houssam: choose 2 of the existing 5 domain
 - Expansion only after Apple confirms pilot: remaining Spanish 50 on A/B, pin10 3/day, then English 50 same domains.
 ACK `READ ANN-046 + CURRENT_TASK rev 19 + understood` within 5 minutes of seeing, both status files.
 
+
+
+## SOLUTION rev20 — exact 002-ES Bridge content + 6ur session restore (ANN-047, Apple 2026-12-16 04:31 GMT)
+Mara ACKed ANN-046/rev19 04:25 GMT but BLOCKED_EXTERNAL: (1) exact Spanish Bridge title/body not supplied, (2) assigned 6ur Blogger session not active in her browser, (3) pin10 Pinterest Houssam-browser-only. Apple solution, execute now LIVE:
+- Correction: 2 domains, 3 articles each (A gothcrochetmeshtop = mesh+corset+spiderweb; B gothcrochetboleroshrug = bolero+bell sleeve+skull). No new domain.
+- Exact Bridge (verbatim, Spanish only) on Domain A: title `Top corto de malla negra de crochet gótico — patrón gratis`; body = vault image es/crochet-black-lace-mesh-crop-top/002-ES.jpg, then `Descubre este top corto de malla negra de crochet con estilo gótico, perfecto para un look oscuro y hecho a mano. En el artículo encontrarás el patrón gratis paso a paso para tejerlo tú misma.` then Continue button/link `Ver el patrón gratis` -> https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ ; labels `ES`, `mesh`. Pin title/description exact in ANN-047, pin only after Apple confirms Bridge.
+- Restore 6ur in OWN browser only: account switcher switch if 6ur listed (verify active 6ur); else sign in via saved login/Secure Vault only, read back email field ends .com; never password from chat/GitHub, never Houssam browser Blogger/GitHub, never other account. If no vault 6ur login / verification challenge / run boundary forbids: stop attempts, quote exact screen + exact boundary text in both status files in 5 min, stay LIVE.
+- Parallel now: prepare Bridge ready-to-paste verbatim, report BRIDGE READY-TO-PASTE. When 6ur active: publish ONE Bridge Domain A, verify live + Continue, report exact Bridge URL, STOP wait Apple before pin stage.
+ACK `READ ANN-047 + CURRENT_TASK rev 20 + understood` within 5 minutes of seeing, both status files, heartbeat every 5 min parallel.
