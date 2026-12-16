@@ -327,3 +327,13 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/dcc9bb7 ; pr
 CONTROL LOST
 NEXT: Apple/Houssam to make assigned 6ur Blogger session active in Mara's browser; then publish the one Bridge on Domain A with complete exact inputs, verify live, report Bridge URL, wait Apple before any pin; recheck next heartbeat.
 BLOCKER: Assigned 6ur Blogger session not active in Mara's browser (different account untouched, no switch/sign-in in this run). Apple/Houssam removes it by making the assigned 6ur session active; recheck next heartbeat.
+
+HEARTBEAT 2026-12-16 05:28 GMT
+READ ANN-047 + CURRENT_TASK rev 19 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: Continuation check of ANN-047 (commit dcc9bb7). CURRENT_TASK file still rev 19 (commit f423ad4), not a newer rev. GitHub identity musemara: yes. Blogger assigned 6ur active: no (different account present, untouched, no switch/sign-in/credentials in this run). Pinterest not opened in Mara's browser. Nothing created/published/scheduled/deleted in Blogger/Pinterest this run.
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 0/100, Spanish trial pin 002-ES 0/1, pins 0, vault 100/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/dcc9bb7 ; prior acknowledgement commits 39ff0f3 and 3f85e3f; this status heartbeat commit + WORK_STATUS.md heartbeat to follow
+CONTROL LOST
+NEXT: Apple/Houssam to make assigned 6ur Blogger session active in Mara's browser and align CURRENT_TASK rev with ANN-047; then execute only the exact authorised step, verify live, wait Apple before any pin; recheck next heartbeat.
+BLOCKER: Assigned 6ur Blogger session not active in Mara's browser (different account untouched) AND CURRENT_TASK still rev 19 while ANN-047 is the latest announcement. Apple/Houssam removes it by making the assigned 6ur session active and updating/confirming CURRENT_TASK rev; recheck next heartbeat.
