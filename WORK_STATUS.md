@@ -2091,3 +2091,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/e0afacd ANN-0
 CONTROL HELD GitHub musemara verified in Mara browser; Pinterest not opened/not verified in Mara browser; Blogger/Google not opened in this run
 NEXT Batch9 pins 3 in Houssam browser pin10/seraphinasloane to corrected Bridge URLs, then batch10 ES Bridges 026/040/054 only after batch9 pins complete; recheck ANNOUNCEMENTS and CURRENT_TASK next heartbeat; attendance 23:00 GMT not yet due at 22:54
 BLOCKER BLOCKED_EXTERNAL batch9 pins 0/3 route is Houssam browser pin10/seraphinasloane only and not available in this Mara task, removed by Houssam/Apple providing that route, recheck next heartbeat; rev63 text missing from CURRENT_TASK at this check
+
+HEARTBEAT 2026-12-16 22:58 GMT
+READ ANN-095 + CURRENT_TASK rev 63 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP rev63 batch9 pins 0/3 on Houssam PC pin10/seraphinasloane only; batch10 ES Bridges held after batch9 pins; no new ANN/rev beyond ANN-095/rev63 and no STOP/PAUSE/new order at this refresh
+DONE/TOTAL Bridges 24/100 pending Apple QC, Spanish pins published+scheduled 24/50, batch9 Bridges 3/3 slug-fixed live (098-ES/010-ES/024-ES), batch9 pins 0/3, EN blogs 5/6, vault 100/100, EN Bridges 0/18, US pins 0
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/e0afacd ANN-095, https://github.com/houssamel4ur-lang/Moose-Control/commit/a5c12cf CURRENT_TASK rev63, this heartbeat status commit https://github.com/houssamel4ur-lang/Moose-Control/commit/469faba, prior heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/e011eca and https://github.com/houssamel4ur-lang/Moose-Control/commit/9a0e804, 098-ES https://gothcrochetmeshtop.blogspot.com/2026/12/top-gotico-telarana-de-crochet-patron-paso-a-paso.html, 010-ES https://gothcrochetboleroshrug.blogspot.com/2026/12/bolero-de-encaje-gotico-de-crochet-patron-gratis.html, 024-ES https://gothcrochetboleroshrug.blogspot.com/2026/12/bolero-crochet-gotico-de-encaje-hazlo-tu-paso-a-paso.html
+CONTROL HELD GitHub musemara verified signed in in Mara browser; Pinterest not opened/not verified in Mara browser; Blogger not opened in this run
+NEXT Batch9 pins 3 in Houssam browser pin10/seraphinasloane to corrected Bridge URLs, then batch10 ES Bridges only after batch9 pins per rev63; attendance next 23:00 GMT, not yet due at 22:58 GMT; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md next heartbeat
+BLOCKER BLOCKED_EXTERNAL batch9 pins 0/3 route is Houssam browser pin10/seraphinasloane only and not available in Mara browser, removed by Houssam/Apple providing Houssam-browser route, recheck next heartbeat
