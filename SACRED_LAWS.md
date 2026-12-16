@@ -32,3 +32,6 @@ Publish, schedule, and delete each need their own explicit permission + exact in
 
 ## LAW 10 — Anti-forget lock
 Every open task: written next step + owner + state (EXECUTING / SCHEDULED / BLOCKED_EXTERNAL with exact missing thing+who+recheck time / DONE_VERIFIED with evidence / STOPPED_BY_HOUSSSAM). Announced next step inside existing permission executes immediately. A question never cancels permission; only Houssam's explicit stop stops the named scope. Close only with DONE + verified evidence or Houssam's explicit cancellation.
+
+## Clarification — browser split (Houssam, 2026-12-16 02:14 GMT, ANN-038)
+Law 6 clarified: each Moose uses Blog/Blogger and GitHub only with its own accounts in its own browser. Inside Houssam's browser, a Moose may use ONLY Pinterest (the accounts Houssam gave it control of). Using Blog/Blogger or GitHub inside Houssam's browser is forbidden, including as a fallback when its own browser access fails — report the exact blocker and stay LIVE instead.

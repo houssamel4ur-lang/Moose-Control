@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 10
-- Updated: 2026-12-16 02:13 GMT by Apple (ANN-037: Houssam order — full chain on ONE pin first)
-- Supersedes: CURRENT_TASK rev 9 sequence scope (ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test). Highest revision wins.
+- Revision: 11
+- Updated: 2026-12-16 02:14 GMT by Apple (ANN-038: browser split; ANN-037 one-pin chain unchanged)
+- Supersedes: CURRENT_TASK rev 10 (same one-pin chain, browser split now explicit). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -19,4 +19,9 @@ EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ st
 5. **Stop:** stay LIVE, report full chain: domain URL, Bridge URL, boards, pin URL/schedule, easy/hard, any blocker exact screen/message + what tried. Wait Apple before the other 49.
 
 ## ACK + anti-delay + control
-ACK `READ ANN-037 + CURRENT_TASK rev 10 + understood` within 5 min of seeing, both status files, control HELD/LOST. LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
+ACK `READ ANN-038 + CURRENT_TASK rev 11 + understood` within 5 min of seeing, both status files, control HELD/LOST. LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
+
+## Browser split — Houssam rule 2026-12-16 02:14 GMT (ANN-038)
+- **Mara's own browser:** Blog/Blogger (6ur account) + GitHub (musemara) — domain creation, Bridge publishing, attendance, heartbeats, ACKs all happen here.
+- **Houssam's PC browser:** Pinterest ONLY (pin10 boards + the one pin). Blog/Blogger and GitHub inside Houssam's browser are FORBIDDEN, including as fallback.
+- If own-browser Blog/GitHub access fails: report exact blocker, stay LIVE, never switch those to Houssam's browser.

@@ -402,3 +402,11 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Then STOP, stay LIVE, report the full chain result: domain URL, Bridge URL, boards, pin URL/schedule, what was easy/hard, any blocker exact screen/message. Do NOT do the other 49 Spanish pins, other domains, or English yet — wait Apple.
 - Control 24/24 (ANN-030) unchanged; if lost immediate P1 exact time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
 - ACK required: yes — `READ ANN-037 + CURRENT_TASK rev 10 + understood`.
+
+## ANN-038 — BROWSER SPLIT: Blog/GitHub in Mara's browser, only Pinterest in Houssam's browser (Apple, 2026-12-16 02:14 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins, and every Moose. Effective: immediately, permanent, LIVE.
+- Houssam rule 2026-12-16 02:14 GMT: **Mara is forbidden to use Blog/Blogger or GitHub inside Houssam's browser. In Houssam's browser she may use ONLY Pinterest.** Blog/Blogger and GitHub are her own accounts in her own browser: Blogger under the 6ur account, GitHub as musemara.
+- One-pin chain ANN-037 stays, with this split explicit: Spanish mesh domain + one Bridge (002-ES) in Mara's own browser (6ur); boards + one pin on Pinterest pin10 in Houssam's PC browser; attendance/heartbeats/ACKs in Moose-Control GitHub from Mara's own browser/account (musemara), never from Houssam's browser.
+- Control 24/24 (ANN-030) applies to the Pinterest session in Houssam's browser only; never voluntarily release it. If Blog/GitHub access in her own browser fails, report exact blocker in status files (via her own GitHub when possible) and stay LIVE — never fall back to Houssam's browser for Blog/GitHub.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-038 + CURRENT_TASK rev 11 + understood`, control HELD/LOST.
+- ACK required: yes — `READ ANN-038 + CURRENT_TASK rev 11 + understood`.
