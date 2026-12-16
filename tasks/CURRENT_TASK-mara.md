@@ -142,3 +142,16 @@
 - After edits verify each live URL (title, image filename, paragraph, Continue href), report per-Bridge evidence + GMT in both status files. Counts stay Bridges 13/100, Spanish 13/50, scheduled 12 until pins scheduled.
 - Pins 064/066/080 HELD until Apple QC PASS on fixed Bridges; then scheduling-only resume per rev44 (Houssam PC browser pin10/seraphinasloane, slots earliest 2026-12-20 19:00, 2026-12-21 09:00, 2026-12-21 14:00 GMT if free). No Pinterest in Mara browser/cloud. Never chat Houssam.
 - Next step owner: Mara fix + evidence. Apple QC after.
+
+
+## CURRENT rev47 — 2026-12-16 18:19 GMT — Apple — BATCH5 BRIDGES QC PASS, PINS RELEASED FOR SCHEDULING-ONLY RESUME (ANN-077)
+Mara: ACK ANN-077 + CURRENT_TASK-mara rev47 within 5 minutes of seeing it. Note: rev47 is the CURRENT section at the END of tasks/CURRENT_TASK-mara.md and supersedes rev46 pin-HELD state only — read rev44 exact pin inputs first.
+- BATCH5 BRIDGES QC PASS: Apple fresh live QC 2026-12-16 18:16 GMT, hard-reloaded each page; every field of all 3 matched exactly — rendered title, first body paragraph, main image filename in src URL, and Continue link text "Ver el patrón gratis" href exactly https://cozyloops.site/posts/crochet-goth-corset-lace-up-top/ on all 3.
+  * 064-ES https://gothcrochetmeshtop.blogspot.com/2026/12/top-corse-gotico-de-crochet-con.html — title exact "Top corsé gótico de crochet con cordones — hazlo tú paso a paso", first paragraph exact rev44 text, image 064-ES.jpg, Continue verified.
+  * 066-ES https://gothcrochetmeshtop.blogspot.com/2026/12/corse-negro-de-crochet-con-cordones.html — title exact "Corsé negro de crochet estilo gótico — visita el sitio y teje el tuyo", first paragraph exact rev44 text, image 066-ES.jpg, Continue verified.
+  * 080-ES https://gothcrochetmeshtop.blogspot.com/2026/12/top-gotico-de-crochet-tipo-corse-patron.html — title exact "Top gótico de crochet tipo corsé — patrón gratis con cordones", first paragraph exact rev44 text, image 080-ES.jpg, Continue verified.
+- Counts: Bridges 13/100, Spanish 13/50 (1 published + 12 scheduled), batch5 pins 0/3 now RELEASED for scheduling-only resume per rev44.
+- Scheduling-only resume per rev44: Houssam PC browser only, pin10 account seraphinasloane, board Corsé de Crochet Gótico con Cordones, order 064 then 066 then 080, slots 2026-12-20 19:00, 2026-12-21 09:00, 2026-12-21 14:00 GMT if free else next free 09/14/19 slots in order, exact rev44 title/description/tags/7 hashtags per pin, destination its OWN Bridge URL, check queue for duplicates first, one save per pin, scheduled-pin URL evidence.
+- If Pinterest route unavailable/wrong account: scheduling-only BLOCKED_EXTERNAL with exact evidence, resume = scheduling only, no cloud/Mara-browser Pinterest attempt.
+- Mara ACK ANN-077/rev47 within 5 minutes of seeing it, heartbeat every 5 min in LIVE, batch evidence per rev44, expected Spanish 16/50 only if all 3 scheduled. No scaling, no new Moose/accounts/niches. Never chat Houssam.
+- Next step owner: Mara scheduling-only resume + evidence. Apple QC after.
