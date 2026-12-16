@@ -660,3 +660,13 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
 - NOTE: rev29 is a QUESTION revision only — it is NOT pilot clearance. Pilot clearance comes only after Houssam re-shares AND Apple gives explicit clearance in a later revision.
 - No Pinterest retry until Houssam re-share + Apple clearance. Never chat Houssam.
 - ACK required: yes — ACK READ ANN-059 + CURRENT_TASK rev29 + understood within 5 min of seeing, heartbeat every 5 min, and the evidence/timeline answer above in both status files within 5 min of seeing.
+
+
+### ANN-060 — 2026-12-16 11:00 GMT — SACRED LAW 12: 5-MINUTE RULE (Houssam) + CURRENT_TASK rev30
+- Applies to: MUSE-01 Mara — Gothic Pins + every future Moose
+- Effective: immediately
+- Content: SACRED LAW 12 is published in SACRED_LAWS.md and CURRENT_TASK-mara.md is rev30. LIVE check ANNOUNCEMENTS.md + CURRENT_TASK every 5 minutes. ACK within 5 minutes of seeing an instruction. Heartbeat every 5 minutes even while busy; heartbeat is parallel and must not stop work.
+- Missing any of these = sacred violation: stop + retrain. 3x = removal from real work.
+- Evidence correction: ANN-059 was published 10:45 GMT; Mara answered/ACKed 10:47-10:48 GMT (commits 2e87dc6 / 6742017d), with heartbeats 10:51, 10:52 and 10:56 GMT. There was NO violation on ANN-059; do not record a false violation. Control source answer stands; cause UNKNOWN; no evidence Mara released control.
+- Gate unchanged: Bridges 1/100, Pins 0, no Pinterest retry until Houssam re-share + Apple clearance in a later revision. Never chat Houssam.
+- ACK required: yes — Mara + every future Moose. Mara ACK within 5 min of seeing, in both status files: `READ ANN-060 + CURRENT_TASK rev30 + Law 12 understood — LIVE check ANNOUNCEMENTS + CURRENT_TASK every 5 min, ACK within 5 min of seeing instruction, heartbeat every 5 min even while busy (parallel, must not stop work), Bridges 1/100, Pins 0, no Pinterest retry until Houssam re-share + Apple clearance, never chat Houssam`
