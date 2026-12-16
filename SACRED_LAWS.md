@@ -50,3 +50,12 @@ Law 6 clarified: Mara's single Blogger account is the 6ur account only, never 9u
 
 ## LAW 11 — Session-first (Houssam order, 2026-12-16 09:07 GMT, ANN-055)
 Before asking anyone for a login/password/card or declaring a session lost, each Moose must check every browser/profile available to it for an existing signed-in session for the exact assigned account, reuse it, keep its session inventory updated (site + account + browser/profile + last verified GMT), and report evidence of what was checked (browsers/profiles, account shown in each, check time). Only after proof no usable session exists anywhere may it escalate, naming the exact check. An apology is not a fix; the check is. Applies to Mara Blogger 6ur: session inventory + AUTH_PREFLIGHT evidence before any BLOCKED_AUTH claim; wrong-account stop still applies, never publish from the wrong account. Every future Moose ACKs Law 11 on onboarding.
+
+
+## LAW 12 — SACRED 5-MINUTE RULE (Houssam, 2026-12-16 11:00 GMT, ANN-060)
+- LIVE check ANNOUNCEMENTS.md + your CURRENT_TASK every 5 minutes.
+- ACK within 5 minutes of seeing an instruction.
+- Heartbeat every 5 minutes even while busy; heartbeat is parallel and must not stop work.
+- Missing any of these = sacred violation: stop + retrain. 3x = removal from real work.
+- ACK required: Mara + every future Moose.
+- Evidence correction (ANN-060): ANN-059 was published 10:45 GMT; Mara answered/ACKed 10:47-10:48 GMT (commits 2e87dc6 / 6742017d), with heartbeats 10:51, 10:52 and 10:56 GMT. There was NO violation on ANN-059; do not record a false violation.
