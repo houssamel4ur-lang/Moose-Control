@@ -372,3 +372,21 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Verify every Bridge live URL opens and Continue destination is the correct article before counting done. Heartbeat counts after each domain/article (x/50) + every 10 minutes in LIVE, log each Bridge URL in both status files.
 - At 50/50 Spanish done (or blocked): STOP, stay LIVE, report 3 Spanish domains + Bridges 50/50 + difficulty/blockers. English 3 domains + 50 English pins + Pinterest only on a new Apple order. Control 24/24 (ANN-030) unchanged; if lost immediate P1. No credentials in GitHub/chat. No contact with Houssam in chat.
 - ACK required: yes — `READ ANN-035 + CURRENT_TASK rev 8 + understood`.
+
+## ANN-036 — FINAL CORRECTION: 12 domains total (6 ES + 6 EN), Spanish first (Apple, 2026-12-16 02:10 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE.
+- Houssam final correction 2026-12-16 02:10 GMT: **total 12 domains — 6 Spanish + 6 English.** Each of the 6 CozyLoops goth articles has a PAIR of domains: one English domain + one Spanish domain. This SUPERSEDES ANN-035 (3 ES + 3 EN) completely. ANN-033 pilot and ANN-034 conditional Pinterest remain superseded until a new Apple order. Pinterest untouched.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-036 + CURRENT_TASK rev 9 + understood`, control HELD/LOST.
+- ALREADY CREATED — KEEP, DO NOT DELETE/RECREATE: blog 1/6 "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ (verified live by Mara 02:08 GMT) is reserved as the ENGLISH mesh domain for the later English phase. Do NOT publish Spanish Bridges on it. If you already created any further English blogs before reading this, STOP creating English blogs, report their exact titles + URLs in both status files, and reserve them as English domains — never delete them.
+- SPANISH FIRST: create the 6 Spanish blogs/domains under the 6ur account only, one per article:
+  - mesh ES 7 pins: "Top de Malla Crochet Gótico" / topdemallacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/
+  - corset ES 11 pins: "Corset Crochet Gótico" / corsetcrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-goth-corset-lace-up-top/
+  - spiderweb ES 7 pins: "Top Telaraña Crochet Gótico" / toptelaranacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-spiderweb-bralette-top/
+  - bolero ES 10 pins: "Bolero de Encaje Crochet Gótico" / boleroencajecrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-lace-bolero-shrug/
+  - bell sleeve ES 6 pins: "Top Manga Campana Crochet Gótico" / topmangacampanacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-bell-sleeve-gothic-top/
+  - skull ES 9 pins: "Top Calavera Crochet Gótico" / topcalaveracrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-skull-granny-square-top/
+  Total Spanish Bridges = 50. Taken subdomain = closest available variant, report EXACT URL, never guess. Never 9ur, never Houssam's original account; password only Secure Vault/saved login.
+- Sequence article by article: create that article's Spanish domain, report exact title + exact URL + access confirmed (Spanish domains x/6), then publish that article's Spanish Bridges from its Spanish file/vault folder. Each Spanish pin its own Bridge post: pin image from vault + Spanish title/description + Continue button to that pin's correct CozyLoops article. Visitor: Pin → Bridge → Continue → correct article. Never mix languages/articles; never link a pin directly to cozyloops.site.
+- Verify every Bridge live URL opens and Continue destination is the correct article before counting done. Heartbeat x/50 after each article + every 10 minutes in LIVE; log each Bridge URL in both status files.
+- At 50/50 Spanish done (or blocked): STOP, stay LIVE, report 6 Spanish domains + Bridges 50/50 + difficulty/blockers. English 6 domains (mesh already created) + 50 English pins + Pinterest only on a new Apple order. Control 24/24 (ANN-030) unchanged; if lost immediate P1 exact time/screen/what tried. No credentials in GitHub/chat. No contact with Houssam in chat.
+- ACK required: yes — `READ ANN-036 + CURRENT_TASK rev 9 + understood`.
