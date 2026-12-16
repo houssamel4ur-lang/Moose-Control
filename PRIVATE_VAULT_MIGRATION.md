@@ -14,3 +14,6 @@ Moose-Control repo is public. Pin images in vault/ + account-identifying announc
 6. Public repo keeps laws/dashboard non-sensitive only.
 ## Blocked on
 Houssam decision: private repo name/owner + delete-public-pins permission. No accounts created, no spend, nothing deleted by Apple.
+
+## Update 2026-12-16 review (ANN-048)
+Priority before adding workers. Folder-per-Muse is organisation only, not permission. Move vault images + account info to private storage with real per-Muse access (private repo collaborators or object storage ACLs). Deleting from public repo HEAD keeps blobs in Git history: either accept exposure of already-public pins, or owner-approved history rewrite (git filter-repo) + force-push + collaborator re-clone. Rotate anything secret found (none expected). Steps: 1 Houssam creates private repo/storage as owner; 2 invite museapple+musemara only; 3 copy+verify 100/100 hashes via input_gate v2 manifest; 4 point CURRENT_TASK to private vault, ACK; 5 only with explicit Houssam permission remove public copies / rewrite history. Nothing moved/deleted yet.
