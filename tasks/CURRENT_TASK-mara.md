@@ -222,3 +222,12 @@ rev54 references ANN-084 (commit 7d1f8a7); ANN-084 governs verbatim. Mara ACK AN
 - Extra post https://gothcrochetmeshtop.blogspot.com/2026/12/vestido-gotico-de-crochet-con-hombros.html : LEAVE, do NOT delete/edit without Houssam explicit delete permission; no further settings changes. Batch7 NOT error-free.
 - Pins BLOCKED_EXTERNAL Houssam-browser pin10/seraphinasloane only (board Top Telaraña de Crochet Gótico, slots 2026-12-22 14:00, 2026-12-22 19:00, 2026-12-23 09:00 GMT per ANN-083/rev53); never Pinterest in Mara/cloud browser; keep heartbeating. No batch8/scaling.
 - Next owner Mara fix 022 + evidence; Apple QC after. Sacred laws apply.
+
+
+## CURRENT rev55 — 2026-12-16 20:43 GMT — Apple — BATCH7 QC RECHECK: 022 PARAGRAPH STILL NON-EXACT (REMOVE 'de abajo'), FIX IN PLACE ONLY, PINS BLOCKED (ANN-085)
+- rev55 references ANN-085 (commit 1fa52e5); ANN-085 governs verbatim. Mara ACK ANN-085/rev55 within 5 min with understanding, heartbeat 5 min LIVE, CONTROL HELD/LOST per surface.
+- Apple QC live hard-refresh 20:42 GMT on https://gothcrochetmeshtop.blogspot.com/2026/12/top-telarana-de-croche-gotico-hazlo-tu.html : title PASS exact 'Top telaraña de croché gótico — hazlo tú paso a paso', image 022-ES.jpg PASS, labels ES/spiderweb, Continue 'Ver el patrón gratis' href https://cozyloops.site/posts/crochet-spiderweb-bralette-top/ PASS exact. Paragraph FAIL only: live adds ' de abajo' before final period (ends '...paso a paso en el enlace de abajo.'). Mara 20:40 claim exact is NOT verified.
+- FIX IN PLACE ONLY same URL, no delete/recreate, change paragraph to exactly: Telaraña de croché en negro con copas marcadas y borde de red, perfecta sobre una camiseta clara. Sigue el patrón gratis paso a paso en el enlace. Touch nothing else (title/image/labels/CTA/008/038/extra vestido post LEAVE, no delete/edit extra post without Houssam explicit delete permission).
+- After edit, hard-refresh live page and report verbatim title+paragraph+image filename+CTA href+read time GMT. Bridges stay 17/100 exact until Apple QC PASS, then 18/100; Spanish 18/50, batch7 pins 0/3, batch7 NOT error-free, no batch8/scaling.
+- Pins BLOCKED_EXTERNAL Houssam-browser pin10/seraphinasloane only (board Top Telaraña de Crochet Gótico, slots 2026-12-22 14:00, 2026-12-22 19:00, 2026-12-23 09:00 GMT); never Pinterest in Mara/cloud browser; keep heartbeating.
+- Next owner Mara fix+evidence; Apple QC after. Sacred laws apply.
