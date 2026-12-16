@@ -1380,3 +1380,13 @@ EVIDENCE checked ANNOUNCEMENTS.md, tasks/CURRENT_TASK-mara.md, ATTENDANCE.md, st
 CONTROL HELD (GitHub musemara verified yes; Blogger/Google not opened; Pinterest not opened in Mara browser); nothing created/published/scheduled/deleted this visit apart from attendance/heartbeat commits
 NEXT wait Apple / next controlled batch instruction with complete exact inputs; next attendance 18:00 GMT
 BLOCKER none for rev42
+
+HEARTBEAT 2026-12-16 17:12 GMT
+READ ANN-073 + CURRENT_TASK rev 43 + understood; ACK ANN-073/rev43 (ANN commit 83be5f0 17:07 GMT; CURRENT_TASK rev43 commit fed6891 17:10 GMT); no STOP/PAUSE; batch3 QC PASS; new instruction NOT executed in this bounded heartbeat-only run
+STATE EXECUTING
+CURRENT STEP: ACK rev43; next authorised work run: recovery drill (NO-PUBLISH) A then B, only if PASS then batch4 corset 034/036/050 exactly as rev43; this heartbeat run made no Blogger/Pinterest/blog/post/pin change
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 10/100, Spanish pins published+scheduled 10/50 (1 published + 9 scheduled), batch3 Bridges 3/3, batch3 pins 3/3, vault 100/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-073, commit 83be5f0); https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev43, commit fed6891); status heartbeat 17:11 GMT commit 80e2431; attendance 17:00 row actual 17:01 GMT commit a15326b; batch3 scheduled 004-ES 2026-12-18 19:00 GMT, 006-ES 2026-12-19 09:00 GMT, 020-ES 2026-12-19 14:00 GMT per ANN-073/rev43
+CONTROL HELD (GitHub musemara verified yes in Mara own browser; Pinterest Houssam-browser control not independently re-verified this run; Blogger/Pinterest not opened in this browser)
+NEXT: Next authorised work run execute rev43 order exactly: ACK (this entry), drill A then B no-publish, only if PASS batch4 034/036/050; next attendance 18:00 GMT; 5-min heartbeat continues
+BLOCKER: none for this heartbeat; rev43 drill/batch4 not executed in this heartbeat-only run per bounded assignment
