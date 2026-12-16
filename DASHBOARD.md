@@ -1,5 +1,5 @@
 # Moose Control Dashboard
-Generated: 2026-12-16 05:47 GMT (from registry.json + events/ only)
+Generated: 2026-12-16 05:48 GMT (from registry.json + events/ only)
 
 ## Moose
 - MUSE-00 Apple niche=all status=ACTIVE
