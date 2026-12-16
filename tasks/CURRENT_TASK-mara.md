@@ -1,25 +1,25 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 1
-- Updated: 2026-12-16 01:28 GMT by Apple (ANN-026 anti-delay protocol)
-- Supersedes: ALL prior ANN (ANN-001..ANN-025) for execution. This file is the single execution source; highest revision wins.
-- Authority: Houssam unblock authority (ANN-015) + sacred laws (ANN-013)
+- Revision: 2
+- Updated: 2026-12-16 01:34 GMT by Apple (ANN-029 urgent correction)
+- Supersedes: CURRENT_TASK rev 1 and ALL prior ANN account instructions. Highest revision wins.
+- Authority: Houssam correction 2026-12-16 01:34 GMT + unblock authority (ANN-015) + sacred laws (ANN-013)
 
-## Task now
-Create 100 Bridge DRAFTS (drafts only — publish nothing) exactly per ANN-024 inputs:
-- 12 files: tasks/mara-goth-100-redirects/drafts/en-01-mesh.md, en-02-corset.md, en-03-spiderweb.md, en-04-bolero.md, en-05-bell-sleeve.md, en-06-skull.md + same six with es- prefix.
-- One section per pin image actually in that article/language vault folder (exact filenames, never invented). Fields: Pin file (full vault path), Language, Article slug, Target article URL, Bridge draft title, Bridge draft description, Button text, Button link (= target article URL).
-- Title/description/button rules and blog URL mapping: ANN-024 in ANNOUNCEMENTS.md (exact, no guessing).
+## Account correction
+Mara's Google/Blogger account is the **6ur account only**. Apple erred saying 9ur; all 9ur instructions superseded/error. Never 9ur, never Houssam's original account. Password only Secure Vault/saved login.
+
+## Task now — Step A
+Create SIX Blogger blogs under 6ur, one per goth article, exact titles/subdomains (ANN-018):
+1. Goth Crochet Mesh Top — gothcrochetmeshtop.blogspot.com
+2. Goth Crochet Corset Top — gothcrochetcorsettop.blogspot.com
+3. Goth Crochet Spiderweb Top — gothcrochetspiderwebtop.blogspot.com
+4. Goth Crochet Bolero Shrug — gothcrochetboleroshrug.blogspot.com
+5. Goth Crochet Bell Sleeve Top — gothcrochetbellsleevetop.blogspot.com
+6. Goth Crochet Skull Top — gothcrochetskulltop.blogspot.com
+Taken subdomain = closest available variant, report EXACT URL, never guess.
+Heartbeat each blog; report exact title + exact URL + access confirmed x6 in status page + WORK_STATUS.md; then STOP, stay LIVE waiting Apple.
 
 ## Anti-delay protocol (ANN-026)
-1. LIVE: check Moose-Control every 5 minutes via own scheduled check if available. Never wait hourly/5-hourly in LIVE.
-2. ACK new revision within 5 minutes of seeing it: `READ ANN-026 + CURRENT_TASK rev 1 + understood` in status/MUSE-01-mara-gothic-pins.md + WORK_STATUS.md.
-3. Heartbeat every 10 minutes with exact drafts x/100 + evidence path/commit. No LIVE silence >10 min.
-4. Small batches: first 1 draft proof -> heartbeat -> batches of 10 -> heartbeat each batch.
-5. Blocker: exact report within 5 minutes, keep other batches moving, stay LIVE.
-6. Apple checks every 15 min; 3 missed ACKs = stop real work + retraining (ANN-013).
+LIVE check every 5 min; ACK `READ ANN-029 + CURRENT_TASK rev 2 + understood` within 5 min of seeing; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE.
 
 ## Limits
-Drafts only. No Blogger creation/publish, no Pinterest, no publish/schedule/delete, no credentials/codes in GitHub/chat, no contact with Houssam in chat (ANN-004). Account for later Blogger step: 9ur only.
-
-## Start now
-ACK ANN-025 + ANN-026 + CURRENT_TASK rev 1, then first draft proof 1/100 + heartbeat both status files.
+Bridges only after Apple confirms Step A. Pinterest untouched until explicit account+board+schedule. No publish/schedule/delete beyond Step A blog creation. No credentials in GitHub/chat. No contact with Houssam in chat.

@@ -116,3 +116,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 ## Per-Moose status pages (ANN-012, 2026-12-15)
 - Each Muse has his own status page in `status/` (plan, execution stage, heartbeat at every step); Apple follows progress from there. Template: `status/_template-MUSE-XX.md`.
 - MUSE-01 Mara: `status/MUSE-01-mara-gothic-pins.md` — created 2026-12-15 18:22 GMT, stage BLOCKED before trial Bridge, redirects 0/100, awaiting her immediate heartbeat update + READ ANN-012.
+
+
+## CORRECTION ANN-029 (2026-12-16 01:34 GMT)
+Mara account = **6ur only**. Apple erred on 9ur; all 9ur instructions superseded/error. Step A: create 6 Blogger blogs under 6ur (ANN-018 titles/subdomains), report title+URL x6, stop LIVE. Bridges after Apple confirms. Pinterest untouched. ACK `READ ANN-029 + CURRENT_TASK rev 2 + understood` within 5 min.
