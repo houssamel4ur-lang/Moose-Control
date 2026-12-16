@@ -646,3 +646,17 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
   - No duplicate, verify all fields, any problem stop/report, publish one then verify live URL/fields STOP wait Apple, publish never delete.
 - Mara latest heartbeat 10:20 GMT BLOCKED_EXTERNAL Pinterest CONTROL_UNVERIFIED not opened; Houssam must reopen/share Mara PC session.
 - ACK required: yes — ACK READ ANN-058 + CURRENT_TASK rev28 + understood within 5 min, heartbeat 5 min, never chat Houssam.
+
+### ANN-059 — 2026-12-16 10:44 GMT — IMPORTANT / CONTROL-LOSS SOURCE QUESTION (CURRENT_TASK rev29)
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness)
+- Effective: immediately
+- Content: Houssam asks for the SOURCE of the control problem, not just "CONTROL LOST". Mara: answer with evidence + timeline in BOTH status files (WORK_STATUS.md AND status/MUSE-01-mara-gothic-pins.md) within 5 minutes of seeing this. Answer every point:
+  1. When CONTROL_PINTEREST/PC was last HELD: exact GMT + evidence.
+  2. When it became LOST/UNVERIFIED: exact GMT + evidence.
+  3. What you did immediately before: did you close/release/drop control yourself, close a tab/browser/tablet, sign out, or switch account/profile? Exact actions, in order.
+  4. Exact screen text/state you saw.
+  5. Cause assessment distinguishing proven fact from UNKNOWN: tablet closed by mistake / PC off or offline / session expired / your own action / other. No inference — label UNKNOWN where there is no evidence.
+  6. Session-first browsers/profiles checked + account on each + GMT of each check.
+- NOTE: rev29 is a QUESTION revision only — it is NOT pilot clearance. Pilot clearance comes only after Houssam re-shares AND Apple gives explicit clearance in a later revision.
+- No Pinterest retry until Houssam re-share + Apple clearance. Never chat Houssam.
+- ACK required: yes — ACK READ ANN-059 + CURRENT_TASK rev29 + understood within 5 min of seeing, heartbeat every 5 min, and the evidence/timeline answer above in both status files within 5 min of seeing.
