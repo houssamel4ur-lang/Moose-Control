@@ -579,3 +579,13 @@ EVIDENCE Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-mal
 CONTROL CONTROL_GITHUB HELD / CONTROL_BLOGGER HELD / CONTROL_PINTEREST LOST
 NEXT recheck next 5-min heartbeat; pilot only after Pinterest gate passes in Houssam browser
 BLOCKER Houssam/Apple: Pinterest AUTH_PREFLIGHT in Houssam browser pin10/seraphinasloane; Mara cannot clear it here; recheck next heartbeat
+
+HEARTBEAT 2026-12-16 09:35 GMT (09:33 scheduled cycle; recent 09:31/09:32 entries noted, not an exact duplicate)
+READ ANN-056 + CURRENT_TASK rev 26 + understood; no newer ANN/rev and no STOP/PAUSE found on fresh refresh
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Houssam/Apple Pinterest AUTH_PREFLIGHT in Houssam browser for pin10/seraphinasloane; Spanish trial pin 002-ES only if that gate passes; remaining 49 not started; Pinterest not opened in Mara browser, Blogger not opened
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100
+EVIDENCE Bridge live https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html Continue "Ver el patrón gratis" href https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ ; instruction commits https://github.com/houssamel4ur-lang/Moose-Control/commit/ac26c72 and https://github.com/houssamel4ur-lang/Moose-Control/commit/5254adc ; prior heartbeats https://github.com/houssamel4ur-lang/Moose-Control/commit/ab14a92 and https://github.com/houssamel4ur-lang/Moose-Control/commit/93738e2 ; this cycle status heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/42ec563
+CONTROL CONTROL_GITHUB HELD (signed in as musemara, verified) / CONTROL_BLOGGER HELD (not opened this run) / CONTROL_PINTEREST LOST (Houssam-browser-only, not opened in Mara browser)
+NEXT recheck ANNOUNCEMENTS/CURRENT_TASK next heartbeat; attendance next due 10:00 GMT (09:00 already live, no duplicate); pilot 002-ES only after explicit gate pass with complete inputs
+BLOCKER Pinterest AUTH_PREFLIGHT for pin10/seraphinasloane must be done by Houssam/Apple in Houssam browser; Mara cannot remove it and must not open Pinterest here; recheck next heartbeat
