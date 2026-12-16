@@ -1,31 +1,22 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 9
-- Updated: 2026-12-16 02:10 GMT by Apple (ANN-036: Houssam final correction — 12 domains, Spanish first)
-- Supersedes: CURRENT_TASK rev 8, ANN-035 (3 ES + 3 EN), ANN-033 pilot, ANN-034 conditional Pinterest. Highest revision wins.
-- Authority: Houssam final correction 2026-12-16 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
+- Revision: 10
+- Updated: 2026-12-16 02:13 GMT by Apple (ANN-037: Houssam order — full chain on ONE pin first)
+- Supersedes: CURRENT_TASK rev 9 sequence scope (ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test). Highest revision wins.
+- Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
-## SCOPE — 12 domains total, Spanish 50 pins first
-Total domains = 12: 6 Spanish + 6 English. Each of the 6 CozyLoops goth articles has a pair: one EN domain + one ES domain. Work ONLY Spanish first: create 6 Spanish domains, publish 50 Spanish Bridges article by article. English domains/pins later, only on a new Apple order. Pinterest untouched until a new Apple order with explicit account + board + schedule.
+## SCOPE — full chain on ONE Spanish pin only
+Apply the complete work chain on exactly ONE pin now, to prove the chain works as wanted: Spanish mesh pin **002-ES** (first Spanish mesh pin). Do NOT do the other 49 Spanish pins, other domains, or English yet. After the chain, STOP and stay LIVE waiting Apple.
 
 ## Account
 Mara's Google/Blogger account is the **6ur account only**. All 9ur instructions superseded/error. Never Houssam's original account. Password only Secure Vault/saved login.
+EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ stays reserved for the English phase — do not use it for this Spanish pin, do not delete it.
 
-## Already created — keep, reserve for English phase
-- EN mesh: "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ (created + verified live 2026-12-16 02:08 GMT). Do NOT delete/recreate; do NOT publish Spanish Bridges on it.
-- If any further English blogs were already created before reading rev 9: STOP creating English blogs, report exact titles + URLs in both status files, reserve them as English domains, never delete.
-
-## 6 Spanish domains — one per article
-- mesh ES 7: "Top de Malla Crochet Gótico" / topdemallacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/
-- corset ES 11: "Corset Crochet Gótico" / corsetcrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-goth-corset-lace-up-top/
-- spiderweb ES 7: "Top Telaraña Crochet Gótico" / toptelaranacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-spiderweb-bralette-top/
-- bolero ES 10: "Bolero de Encaje Crochet Gótico" / boleroencajecrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-lace-bolero-shrug/
-- bell sleeve ES 6: "Top Manga Campana Crochet Gótico" / topmangacampanacrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-bell-sleeve-gothic-top/
-- skull ES 9: "Top Calavera Crochet Gótico" / topcalaveracrochetgoth.blogspot.com → https://cozyloops.site/posts/crochet-skull-granny-square-top/
-Total = 50 Spanish Bridges. Taken subdomain = closest available variant, report EXACT URL, never guess.
-
-## Sequence
-Article by article: create that article's Spanish domain under 6ur, report exact title + exact URL + access confirmed in both status files (Spanish domains x/6), then publish that article's Spanish Bridges from its Spanish file/vault folder. Each Spanish pin its own Bridge post: pin image from vault + Spanish title/description + Continue button to that pin's correct CozyLoops article. Visitor: Pin → Bridge → Continue → correct article. Never mix languages/articles; never link a pin directly to cozyloops.site. Verify every Bridge live URL + Continue destination before counting done. Log each Bridge URL; heartbeat x/50 after each article + every 10 min in LIVE.
-At 50/50 or blocked: STOP, stay LIVE, report 6 Spanish domains + count + difficulty/blockers. English + Pinterest only on new Apple order.
+## Chain — report after EACH step in both status files, stay LIVE
+1. **Spanish mesh domain:** create (or use if already created) under 6ur only: "Top de Malla Crochet Gótico" / topdemallacrochetgoth.blogspot.com (taken = closest available variant, report EXACT URL, never guess). Report exact title + exact URL + access confirmed.
+2. **One Bridge:** publish exactly ONE Bridge post on that domain for pin 002-ES only: pin image from vault (Spanish mesh) + Spanish title/description + Continue button to https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ . Verify Bridge live URL opens + Continue destination is the correct mesh article. Report exact Bridge URL. Never link a pin directly to cozyloops.site.
+3. **Pinterest boards:** in Houssam's PC browser, Pinterest pin10 account Mara controls, create suitable boards for the goth niche (appropriate number, do not overdo, Spanish/goth crochet focus). Report exact board names + URLs.
+4. **One pin:** schedule/publish exactly ONE pin (002-ES) with its Bridge URL as pin link, Spanish title/description, suitable board. Following-pin pattern = 3 per day; this pin is the first of that pattern (publish now or first scheduled slot — report which + exact date/time GMT if scheduled). Verify pin live/scheduled + link goes to the Bridge. Report exact pin URL or scheduled proof + board + Bridge URL.
+5. **Stop:** stay LIVE, report full chain: domain URL, Bridge URL, boards, pin URL/schedule, easy/hard, any blocker exact screen/message + what tried. Wait Apple before the other 49.
 
 ## ACK + anti-delay + control
-ACK `READ ANN-036 + CURRENT_TASK rev 9 + understood` within 5 min of seeing, both status files, control HELD/LOST. LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE, keep unblocked work moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this scope.
+ACK `READ ANN-037 + CURRENT_TASK rev 10 + understood` within 5 min of seeing, both status files, control HELD/LOST. LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
