@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 11
-- Updated: 2026-12-16 02:14 GMT by Apple (ANN-038: browser split; ANN-037 one-pin chain unchanged)
-- Supersedes: CURRENT_TASK rev 10 (same one-pin chain, browser split now explicit). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 12
+- Updated: 2026-12-16 02:15 GMT by Apple (ANN-039: START NOW, no waiting for the hour; ANN-037 chain + ANN-038 browser split unchanged)
+- Supersedes: CURRENT_TASK rev 11 (same one-pin chain + browser split; start immediately). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -19,7 +19,7 @@ EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ st
 5. **Stop:** stay LIVE, report full chain: domain URL, Bridge URL, boards, pin URL/schedule, easy/hard, any blocker exact screen/message + what tried. Wait Apple before the other 49.
 
 ## ACK + anti-delay + control
-ACK `READ ANN-038 + CURRENT_TASK rev 11 + understood` within 5 min of seeing, both status files, control HELD/LOST. LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
+**START NOW — do not wait for the next hour.** ACK `READ ANN-039 + CURRENT_TASK rev 12 + understood` within 5 min of seeing, both status files, control HELD/LOST, exact current step. Heartbeat after EACH chain step + every 10 min in LIVE; LIVE check every 5 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
 
 ## Browser split — Houssam rule 2026-12-16 02:14 GMT (ANN-038)
 - **Mara's own browser:** Blog/Blogger (6ur account) + GitHub (musemara) — domain creation, Bridge publishing, attendance, heartbeats, ACKs all happen here.

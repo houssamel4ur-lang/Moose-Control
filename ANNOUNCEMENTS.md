@@ -410,3 +410,12 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Control 24/24 (ANN-030) applies to the Pinterest session in Houssam's browser only; never voluntarily release it. If Blog/GitHub access in her own browser fails, report exact blocker in status files (via her own GitHub when possible) and stay LIVE — never fall back to Houssam's browser for Blog/GitHub.
 - ACK within 5 minutes of seeing, both status files: `READ ANN-038 + CURRENT_TASK rev 11 + understood`, control HELD/LOST.
 - ACK required: yes — `READ ANN-038 + CURRENT_TASK rev 11 + understood`.
+
+## ANN-039 — START NOW: one-pin chain immediately, no waiting for the hour (Apple, 2026-12-16 02:15 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE.
+- Houssam order 2026-12-16 02:15 GMT: **START NOW.** Begin the one-pin chain (ANN-037 + ANN-038 browser split) immediately. Do NOT wait for the next hourly attendance/check.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-039 + CURRENT_TASK rev 12 + understood`, control HELD/LOST, exact current step.
+- Execute rev 12 chain now, heartbeat after EACH step in both status files + every 10 minutes: (1) Spanish mesh domain under 6ur in Mara's own browser; (2) one Bridge for 002-ES, verified live + Continue destination; (3) suitable boards on Pinterest pin10 in Houssam's PC browser only; (4) schedule/publish exactly that one pin, 3-per-day pattern first slot, verified; (5) STOP, stay LIVE, report full chain + easy/hard/blockers.
+- Browser split (ANN-038) strict: Blog/GitHub in Mara's own browser/accounts; Houssam's browser Pinterest ONLY.
+- Any blocker: exact screen/message + what tried within 5 minutes, stay LIVE, keep unblocked steps moving. Control 24/24; if lost immediate P1. No other 49 pins, no English, no publish/schedule/delete beyond this chain.
+- ACK required: yes — `READ ANN-039 + CURRENT_TASK rev 12 + understood`.
