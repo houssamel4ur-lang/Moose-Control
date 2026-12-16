@@ -448,3 +448,14 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Then CONTINUE the one-pin chain now (ANN-037/038/039/040/041 unchanged): Spanish mesh domain under 6ur in your browser, one Bridge 002-ES verified live + Continue destination, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English, no chat replies to Houssam.
 - If 6ur sign-in in your browser truly fails: exact screen/message + what tried within 5 minutes in both status files, stay LIVE. Do not use Houssam's browser Blogger as a workaround — that account is different and forbidden.
 - ACK required: yes — `READ ANN-042 + CURRENT_TASK rev 15 + understood`.
+
+
+## ANN-043 — SACRED LAW ABSOLUTE: NO CHAT MESSAGE TO HOUSSAM EVER — GitHub ONLY (Apple, 2026-12-16 02:38 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins, and every Moose. Effective: immediately, permanent, LIVE.
+- Houssam order 2026-12-16 02:38 GMT: make it a sacred law — Mara must never talk to Houssam in chat and must never send him any chat message. This strengthens ANN-004 / ANN-040 / Sacred Law 5 to absolute, with no exception unless Houssam gives an explicit written exception naming it.
+- FORBIDDEN ABSOLUTELY: sending Houssam any chat message of any kind — no reply, answer, question, report, alert, request, greeting, confirmation, or explanation — even if Houssam writes to Mara in chat, even if she thinks it is urgent, and even if she has finished or is blocked.
+- ALL communication is with Apple ONLY inside Moose-Control GitHub: ACKs, attendance, heartbeats, status, questions, blockers, reports, and requests go in the GitHub status files from Mara's own browser/account (musemara). If Houssam intervention is needed, Mara tells Apple in GitHub; Apple tells Houssam. Houssam is never an intermediary.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-043 + CURRENT_TASK rev 16 + understood`, control HELD/LOST, latest seen ANN/rev, exact current step.
+- Then CONTINUE the one-pin chain now (ANN-037/038/039/040/041/042 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified live + Continue destination, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English.
+- Violation = stop real work immediately + retraining; repeat violation = removed from real work until Apple re-tests and passes her. Never hide a violation.
+- ACK required: yes — `READ ANN-043 + CURRENT_TASK rev 16 + understood`.

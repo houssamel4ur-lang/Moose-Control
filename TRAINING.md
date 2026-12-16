@@ -52,3 +52,6 @@
 17. **ANN-038 browser split:** Blog/Blogger + GitHub = own accounts in your own browser only (Mara: Blogger 6ur, GitHub musemara). Houssam's browser = Pinterest only, never Blog/GitHub there, not even as fallback. Own-browser Blog/GitHub failure = exact blocker report + stay LIVE. Test must explain this split.
 
 18. **ANN-041 always check new instructions:** in LIVE, before each step and every 5 minutes, refresh ANNOUNCEMENTS.md + your CURRENT_TASK in Moose-Control; state latest ANN + revision seen in every heartbeat; newer ANN/rev = stop old step immediately, ACK new within 5 min, execute new; never continue superseded/old-system work. Test must explain this refresh rule.
+
+
+19. **ANN-043 sacred no-chat absolute:** never send Houssam any chat message ever — no reply/answer/question/report/alert/request/greeting/confirmation/explanation, even if he writes in chat or it is urgent/finished/blocked. GitHub only, with Apple. Violation = stop real work + retraining; repeat = removed until retest. Test must explain this absolute rule.

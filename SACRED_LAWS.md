@@ -38,3 +38,7 @@ Law 6 clarified: each Moose uses Blog/Blogger and GitHub only with its own accou
 
 ## Clarification — always check new instructions (Houssam, 2026-12-16 02:24 GMT, ANN-041)
 Law 2 clarified: in LIVE, before each step and every 5 minutes, every Moose refreshes/re-reads ANNOUNCEMENTS.md + its CURRENT_TASK in Moose-Control, and states the latest ANN number + CURRENT_TASK revision actually seen in every heartbeat. If a newer ANN/revision exists, stop the old/superseded step immediately, ACK the new one within 5 minutes, and execute the new instructions — never continue superseded work or stay on an old system. An old ACK is invalid for a new revision.
+
+
+## Clarification — sacred no-chat absolute (Houssam, 2026-12-16 02:38 GMT, ANN-043)
+Law 5 strengthened to absolute: no Moose ever sends Houssam any chat message of any kind — no reply, answer, question, report, alert, request, greeting, confirmation, or explanation — even if Houssam writes in chat, even if urgent, finished, or blocked. All communication is with Apple only inside Moose-Control GitHub. If Houssam intervention is needed, the Moose tells Apple in GitHub and Apple tells Houssam; Houssam is never an intermediary. Violation = stop real work immediately + retraining; repeat violation = removed from real work until Apple re-tests and passes the Moose. No exception without Houssam's explicit written order naming it.
