@@ -34,9 +34,9 @@ Effective: 2026-12-16 (ANN-028). Applies to: Apple (MUSE-00) and every Moose wor
 ## 2. Account conflict — 6ur vs 9ur (تعارض الحساب)
 
 - **Detection:** worker reports a different assigned account than CURRENT_TASK/announcements, or account chooser shows ambiguous accounts.
-- **Apple decision:** Houssam's recorded decision wins: **Mara's Google/Blogger account is 9ur** (Houssam 2026-12-15 18:07 GMT). Any 6ur instruction is superseded/error. Apple states this as final; worker does not re-ask Houssam.
-- **Worker steps:** use 9ur only; distinguish by exact email, never by display name; if the session does not clearly show 9ur, do not guess, do not enter credentials — switch to the parallel route (drafts in repo) and report the exact screen.
-- **Evidence:** exact account email seen (never password), screenshot description, what was/was not opened.
+- **Apple decision:** Houssam's recorded decision wins: **Mara's Google/Blogger account is 6ur only, never 9ur/other (ANN-054 rev25)** (Houssam 2026-12-15 18:07 GMT). Any 6ur instruction is superseded/error. Apple states this as final; worker does not re-ask Houssam.
+- **Worker steps:** use 6ur only; distinguish by suffix only (never full email/password in reports), never by display name; session-first + AUTH_PREFLIGHT evidence before any BLOCKED_AUTH claim (ANN-054/055); if the session does not clearly show 9ur, do not guess, do not enter credentials — switch to the parallel route (drafts in repo) and report the exact screen.
+- **Evidence:** account suffix seen (never full email/password), screenshot description, what was/was not opened.
 - **Escalation:** if a direct boundary in the worker's own run forbids the decided account, Apple gives the parallel route immediately and reports the conflict to Houssam with both texts quoted.
 - **Prevention:** identity card per worker (exact emails/accounts), CURRENT_TASK names the account every revision.
 
@@ -44,7 +44,7 @@ Effective: 2026-12-16 (ANN-028). Applies to: Apple (MUSE-00) and every Moose wor
 
 - **Detection:** Blogger shows onboarding / empty Title / no existing blog under the correct account.
 - **Apple decision:** if Houssam approved blog creation (Mara: 6 blogs, one per article, ANN-014/017/018), create them with the exact decided titles/subdomains; taken subdomain → closest available variant, report exact URL, never guess.
-- **Worker steps:** create one by one under 9ur only, heartbeat each, report exact title + exact URL + access confirmed ×6, then stop LIVE for Apple confirmation. No Bridges before Apple confirms.
+- **Worker steps:** create one by one under 6ur only (no new domain without Apple order, ANN-054), heartbeat each, report exact title + exact URL + access confirmed ×6, then stop LIVE for Apple confirmation. No Bridges before Apple confirms.
 - **Evidence:** 6 exact live URLs + titles + access proof.
 - **Escalation:** creation blocked (limit/verification) → exact message to Apple, parallel drafts route, report to Houssam.
 - **Prevention:** never claim a blog exists without URL evidence; registry updated only from reported URLs.
