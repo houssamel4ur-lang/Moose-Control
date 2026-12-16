@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 17
-- Updated: 2026-12-16 02:38 GMT by Apple (ANN-044: Apple stays online with worker during LIVE until task done; Apple checks every 5 minutes, not 15; >10 min LIVE silence = immediate intervention + report to Houssam)
-- Supersedes: CURRENT_TASK rev 16 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 18
+- Updated: 2026-12-16 02:52 GMT by Apple (ANN-045: reCAPTCHA solution for Spanish mesh domain — check existing first, cooldown, one clean retry with alternate title/subdomain, complete normal reCAPTCHA yourself, no spam retries, keep Bridge/boards moving while waiting)
+- Supersedes: CURRENT_TASK rev 17 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -43,3 +43,13 @@ Mara must NEVER send Houssam any chat message of any kind, ever: no reply, answe
 
 ## Apple stays online in LIVE — Houssam rule 2026-12-16 02:38 GMT (ANN-044)
 Apple checking every 15 minutes is too slow. While Mara (any worker) is online in LIVE and working, Apple stays online with her until the task is finished or Apple explicitly releases her, checks Moose-Control every 5 minutes (not 15), and guides/answers immediately in GitHub on any step/blocker/error. Mara: refresh before each step + every 5 min (ANN-041), heartbeat each step + every 10 min with latest seen ANN/rev, blocker within 5 min, stay LIVE until released. >10 min LIVE silence = Apple intervenes immediately + reports stoppage/problem to Houssam with evidence/solution/state/recheck.
+
+
+## reCAPTCHA solution — Spanish mesh domain (ANN-045, Apple 2026-12-16 02:52 GMT)
+Blogger creation hit reCAPTCHA (skull blog; Spanish mesh domain still 0/1). Do NOT spam retries and do NOT stop silently.
+1. Check existing first: Blogger blog list in own browser (6ur). If a Spanish mesh blog already exists from an earlier attempt, use it and report exact title/URL/access. Never use/rename an English article blog for this Spanish pin.
+2. If none: cooldown 10 minutes from last failed attempt (use it for step 4), then ONE clean retry, variants in order: "Top de Malla Crochet Gótico"/topdemallacrochetgoth.blogspot.com → "Malla Crochet Gótica"/mallacrochetgoth.blogspot.com → "Top Crochet Gótico de Malla"/topcrochetgothicodemalla.blogspot.com. Report exact URL.
+3. Normal reCAPTCHA in own browser: complete it yourself, submit once. Invisible reCAPTCHA / no challenge shown: do not hunt/refresh repeatedly — cooldown + one clean retry is the solution. No solver/bypass/other account/Houssam-browser Blogger. If still fails: stop creation retries, exact screen/message/GMT/variant in both status files, retry only after 30 minutes or Apple instruction.
+4. While waiting keep moving: prepare full 002-ES Bridge content ready to paste; create/verify suitable goth boards on Pinterest pin10/seraphinasloane in Houssam's browser (Pinterest only), report board names/URLs. Heartbeat every 5 minutes in parallel while busy — neither work nor heartbeat stops the other.
+5. Domain exists → publish one Bridge, verify live + Continue, publish/schedule one pin with Bridge URL, verify, STOP LIVE report full chain.
+ACK `READ ANN-045 + CURRENT_TASK rev 18 + understood` within 5 minutes of seeing, both status files.
