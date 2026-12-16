@@ -1,6 +1,6 @@
 # Moose Control — Registry / سجل كل Muse
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 Owner: Houssam El Ouardy
 Leader/coordinator: Apple
 
@@ -18,8 +18,8 @@ Leader/coordinator: Apple
 
 | Muse | Role / niche | Pinterest accounts | Blog | Email for Blog | Current tasks | Status | Blocker / next |
 |---|---|---|---|---|---|---|---|
-| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Mara GitHub musemara accepted; awaiting her ANN-009 ACK + Blog URL verification via her 9ur Google account + pin08/pin09/pin10 start/status report; remaining 9 accounts and missing inputs pending |
-| MUSE-01 Mara — Gothic Pins (GitHub: musemara, invite accepted 2026-12-15 14:40 GMT) | Gothic crochet, pin08/pin09/pin10, goth-100-redirects | **3 active now: pin08, pin09, pin10; 9 remaining later (total 12)** | EXISTS — created/set up by Houssam 2026-12-14; URL to be verified by Mara (ANN-006) | **Houssam.el.9ur@gmail.com (9ur) — Mara's own Google/Blogger account (ANN-009); never Houssam's original account** | STEP0 (100 redirects), pin08, pin09, pin10 (mapping pending) | BLOCKED_EXTERNAL | Next Mara: attendance HH:00 GMT `READ ANN-009 + understood`, sign in to Blogger choosing her 9ur account (Houssam.el.9ur@gmail.com), verify existing Blog and report exact Blog URL/title/access in WORK_STATUS.md, start/check only pin08/pin09/pin10, stay online LIVE. Remaining 9 accounts later on new instructions. Needs from Houssam/Apple: pin08/09/10 mapping + images + article links + board/schedule (Blog already exists, created by Houssam 2026-12-14). Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
+| MUSE-00 Apple | Leader/coordinator, all niches | — (coordinates) | — | — | Assign tasks, priorities, quality, registry, vault | ACTIVE | Mara GitHub musemara accepted; awaiting her ANN-054/055 ACK + pilot 002-ES report (Bridges 1/100, Spanish pins 0/50); rollout gated per ANN-054 |
+| MUSE-01 Mara — Gothic Pins (GitHub: musemara, invite accepted 2026-12-15 14:40 GMT) | Gothic crochet, pin08/pin09/pin10, goth-100-redirects | **3 active now: pin08, pin09, pin10; 9 remaining later (total 12)** | Domain A gothcrochetmeshtop.blogspot.com + Domain B gothcrochetboleroshrug.blogspot.com (ANN-054) | **6ur account only (suffix only, ANN-054) — Mara's own Google/Blogger account; never 9ur/other, never Houssam's original account** | ANN-054 rev25 + ANN-055: pilot pin 002-ES, Bridges 1/100, Spanish pins 0/50 | ACTIVE — pilot instructed | Next Mara: ACK within 5 min of seeing `READ ANN-054 + ANN-055 + CURRENT_TASK rev25 + understood`, session inventory + AUTH_PREFLIGHT + CONTROL_PINTEREST, Blogger 6ur only, publish pilot 002-ES, report pin URL/fields/GMT, stop wait Apple, stay LIVE heartbeat 5 min. Rollout gated per ANN-054; English 50 untouched until Houssam orders. Vault: `vault/MUSE-01-mara-gothic-pins/` (inbox empty) |
 
 ## Task board
 
@@ -107,7 +107,7 @@ Assign next number MUSE-XX (never reuse). Copy row above and fill: number, name,
 ## Mara Google account = 9ur (ANN-009, 2026-12-15)
 - Mara's own Google/Blogger email is **Houssam.el.9ur@gmail.com** (the 9ur account). She must remember this permanently and choose it in every Google account chooser.
 - Both accounts may display the name "Houssam" — identify by email, not name: **9ur = Mara's; Houssam's original account is never hers** and must never be chosen/used by her.
-- Next: Mara signs in to Blogger with 9ur, opens the existing Blog, reports exact Blog URL/title/access in WORK_STATUS.md, ACK `READ ANN-009 + understood`.
+- Next: Mara signs in to Blogger with 9ur, opens the existing Blog, reports exact Blog URL/title/access in WORK_STATUS.md, ACK `READ ANN-054 + ANN-055 + CURRENT_TASK rev25 + understood`.
 
 ## Mara start 100 Bridges (ANN-010, 2026-12-15)
 - Houssam told Apple 18:16 GMT Mara confirmed the Blog; Apple fresh check 18:17 GMT found no Blog URL/title/access confirmation and no READ ANN-009 in GitHub yet (latest Mara row 18:02 GMT BLOCKED). Chat confirmation does not count (ANN-004).
