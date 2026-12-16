@@ -529,3 +529,9 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Report exactly one of: `AUTH_VERIFIED` Domain A, or `BLOCKED_AUTH` with the exact screen text shown.
 - Batch card unchanged: `batches/BATCH-002ES-pilot.md` (Owner: Mara).
 - ACK required: `READ ANN-050 rev22`.
+
+## ANN-051 — 2026-12-16 — Unify BLOCKED_AUTH, CURRENT_TASK rev23 (Mara)
+- Status unified: `BLOCKED_AUTH`; batch evidence updated to 05:59 GMT in `batches/BATCH-002ES-pilot.md`.
+- Mara one check only: if 6ur present + switch allowed, she selects/activates it herself; else STOP — do not retry until condition changes.
+- Report exactly one of: `AUTH_VERIFIED` Domain A, or `BLOCKED_AUTH` reference (exact screen text shown).
+- ACK required: `READ ANN-051 rev23`.
