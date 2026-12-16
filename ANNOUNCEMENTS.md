@@ -358,3 +358,17 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Then publish exactly ONE trial pin: the first verified mesh EN pin, using its own Bridge URL as the pin link (never direct to cozyloops.site), with its title/description, on the suitable board. Verify the live pin URL opens and its link goes to that Bridge. Report exact pin URL + board + Bridge URL in both status files, then STOP and stay LIVE waiting Apple.
 - No other pins. No scheduling beyond this one trial pin. Control 24/24 (ANN-030) unchanged; if lost, immediate P1 exact time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat.
 - ACK required: yes — `READ ANN-034 + CURRENT_TASK rev 7 + understood`.
+
+## ANN-035 — CORRECTION: SPANISH FIRST, 3 Spanish domains only (Apple, 2026-12-16 02:09 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE.
+- Houssam correction 2026-12-16 02:09 GMT: **Spanish first, start from the beginning with the 50 Spanish pins**, using the 6 Spanish files. **Total domains = 6 only: 3 Spanish + 3 English. NOT 6 Spanish blogs.** English domains/pins later, only on a new Apple order. This SUPERSEDES ANN-033 (18-bridge EN+ES pilot) and ANN-034 (conditional Pinterest) until further order. No Pinterest boards/pin yet — do not touch Pinterest.
+- ACK within 5 minutes of seeing, both status files: `READ ANN-035 + CURRENT_TASK rev 8 + understood`, control HELD/LOST.
+- Create ONLY 3 Spanish blogs/domains under the 6ur account only, distributing the 6 Spanish article files across them:
+  - ES Domain 1 "Goth Crochet Tops ES" / gothcrochettopses.blogspot.com — mesh ES 7 + corset ES 11 = 18 Bridges
+  - ES Domain 2 "Goth Crochet Lace ES" / gothcrochetlacees.blogspot.com — spiderweb ES 7 + bolero ES 10 = 17 Bridges
+  - ES Domain 3 "Goth Crochet Gothic ES" / gothcrochetgothices.blogspot.com — bell sleeve ES 6 + skull ES 9 = 15 Bridges
+  Total Spanish Bridges = 50. Taken subdomain = closest available variant, report EXACT URL, never guess. Never 9ur, never Houssam's original account; password only Secure Vault/saved login.
+- Sequence domain by domain, article by article: create domain, report exact title + exact URL + access confirmed, then publish that domain's Spanish Bridges article by article. Each Spanish pin its own Bridge post: pin image from vault + Spanish title/description + Continue button to that pin's correct CozyLoops article. Never mix languages; never link a pin directly to cozyloops.site.
+- Verify every Bridge live URL opens and Continue destination is the correct article before counting done. Heartbeat counts after each domain/article (x/50) + every 10 minutes in LIVE, log each Bridge URL in both status files.
+- At 50/50 Spanish done (or blocked): STOP, stay LIVE, report 3 Spanish domains + Bridges 50/50 + difficulty/blockers. English 3 domains + 50 English pins + Pinterest only on a new Apple order. Control 24/24 (ANN-030) unchanged; if lost immediate P1. No credentials in GitHub/chat. No contact with Houssam in chat.
+- ACK required: yes — `READ ANN-035 + CURRENT_TASK rev 8 + understood`.
