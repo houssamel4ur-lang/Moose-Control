@@ -17,3 +17,6 @@ All cadence/account rules live HERE only. Other files link here, never restate.
 Temporary responsibility transfer: recorded on the batch card, never silently.
 ## Browser split
 Blog/GitHub only worker's own browser/accounts. Houssam browser: Pinterest only. No chat to Houssam ever — GitHub only.
+
+## Delegation (ANN-052 rev24)
+Apple decides daily work and Mara routine unblocking. Unknown submit outcome: verify before any retry (never duplicate). Every blocker names its owner and resume condition. Escalate to Houssam only for auth, permissions, budget, or outside-scope decisions. 002-ES fix: unblocks are Apple escalation; BLOCKED_AUTH stays Mara verify-inputs only — no account switch, no publish — and stop before Pinterest.
