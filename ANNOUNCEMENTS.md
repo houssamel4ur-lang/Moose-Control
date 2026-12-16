@@ -338,3 +338,14 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Pinterest NOT yet: do not open/touch/publish/schedule Pinterest until Apple opens it with explicit account+board+schedule after Bridges. Control 24/24 (ANN-030) unchanged; if lost, immediate P1 exact time/screen/what tried, stay LIVE.
 - Any blocker: exact screen/message + what tried within 5 minutes in both status files, keep every unblocked blog/article moving, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat.
 - ACK required: yes — `READ ANN-032 + CURRENT_TASK rev 5 + understood`.
+
+## ANN-033 — PILOT: ONE article, ONE blog/domain only (mesh) (Apple, 2026-12-16 02:06 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE. Supersedes ANN-032 sequence scope: pilot first, do NOT create the other 5 blogs yet.
+- Houssam order 2026-12-16 02:06 GMT: apply now on only one article / one domain/blog to see if it is easy. Chosen pilot article: mesh (crochet-black-lace-mesh-crop-top).
+- ACK within 5 minutes of seeing, both status files: `READ ANN-033 + CURRENT_TASK rev 6 + understood`, control HELD/LOST.
+- Step 1: create ONLY the mesh blog/domain under the 6ur account only: title "Goth Crochet Mesh Top", subdomain gothcrochetmeshtop.blogspot.com (taken = closest available variant, report EXACT URL, never guess). Report exact title + exact URL + access confirmed in both status files. Do NOT create corset/spiderweb/bolero/bell/skull blogs yet.
+- Step 2: publish the mesh Bridge posts from the existing 12-file mapping: EN mesh 11 + ES mesh 7 = 18 Bridges, each pin its own Bridge on the mesh blog only: pin image from vault + title/description in the pin's language (EN English, ES Spanish) + Continue button to https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ . Never mix other articles; never link a pin directly to cozyloops.site.
+- Verify every Bridge live URL opens and Continue destination is the mesh article before counting done. Heartbeat x/18 after each batch + every 10 minutes in LIVE, log each Bridge URL in both status files.
+- When 18/18 done (or blocked): STOP, stay LIVE, report difficulty/blockers honestly: what was easy, what was hard, exact screens/messages, time taken. Wait Apple before other 5 blogs. Pinterest untouched.
+- Control 24/24 (ANN-030) unchanged. No credentials in GitHub/chat. No contact with Houssam in chat.
+- ACK required: yes — `READ ANN-033 + CURRENT_TASK rev 6 + understood`.
