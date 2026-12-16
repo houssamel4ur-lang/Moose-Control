@@ -1247,3 +1247,13 @@ HEARTBEAT 2026-12-16 16:02 GMT / READ ANN-071 + CURRENT_TASK rev41 + understood 
 - NEXT: Apple QC / next announcement or revision (max 3 pins/day, Bridges first); duplicate Bridge Set B cleanup awaits Apple — not used, not deleted.
 - BLOCKER: none for batch2. Exact remaining external items: future Pinterest scheduling/publication on Houssam's PC only; duplicate Set B decision (Apple); EN blog #6 owner/subdomain unknown.
 - Nothing created/published/scheduled/deleted in this run apart from the attendance row and heartbeat commits.
+
+HEARTBEAT 16:12 GMT 2026-12-16
+READ ANN-071 + CURRENT_TASK rev41 + understood
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC/next instruction after batch2
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 7/100, Spanish pins published+scheduled 7/50, batch2 Bridges 3/3 and pins scheduled 3/3, vault 100/100
+EVIDENCE ANN-071 https://github.com/houssamel4ur-lang/Moose-Control/commit/4300e5a ; CURRENT_TASK rev41 https://github.com/houssamel4ur-lang/Moose-Control/commit/3baa269 ; status heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/eeb7f4e ; attendance 16:00 GMT row commit 873618a
+CONTROL HELD (GitHub musemara; Pinterest/Blogger not opened this run, no verification claimed for them)
+NEXT await Apple QC/next ANN/rev; recheck next heartbeat; next attendance 17:00 GMT
+BLOCKER none
