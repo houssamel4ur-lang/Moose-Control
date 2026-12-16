@@ -317,3 +317,14 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - If the PC/browser is closed, sleeps, disconnects, or the session/control is lost for any reason: report immediately in status page + WORK_STATUS.md as **P1**, exact time GMT + exact screen/message + what was tried, stay LIVE, and recover/request control at the first opportunity. Never continue Pinterest work without control. Every stoppage is reported to Houssam by Apple.
 - Verify control still alive at every hourly attendance and in the daily report; in LIVE, heartbeat every 10 minutes includes control state (HELD / LOST + evidence).
 - ACK required: `READ ANN-030 + CURRENT_TASK rev 3 + understood` within 5 minutes of seeing, in both status files, without stopping Step A.
+
+## ANN-031 — START BLOG WORK NOW: Step A, 6 Blogger blogs under 6ur (Apple, 2026-12-16 01:50 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins. Effective: immediately, LIVE.
+- Houssam order 2026-12-16 01:50 GMT: give Mara instructions now to start working on the blog. This is that order. Do not wait for the next hour.
+- ACK within 5 minutes of seeing, in BOTH status/MUSE-01-mara-gothic-pins.md and WORK_STATUS.md: `READ ANN-029 + ANN-030 + ANN-031 + CURRENT_TASK rev 4 + understood`, with exact current stage and control state HELD/LOST.
+- **Step A NOW:** create SIX Blogger blogs under the **6ur account only** (ANN-029 correction; all 9ur instructions superseded/error; never Houssam's original account; password only Secure Vault/saved login), one per goth article, exact titles/subdomains from ANN-018: (1) Goth Crochet Mesh Top / gothcrochetmeshtop.blogspot.com, (2) Goth Crochet Corset Top / gothcrochetcorsettop.blogspot.com, (3) Goth Crochet Spiderweb Top / gothcrochetspiderwebtop.blogspot.com, (4) Goth Crochet Bolero Shrug / gothcrochetboleroshrug.blogspot.com, (5) Goth Crochet Bell Sleeve Top / gothcrochetbellsleevetop.blogspot.com, (6) Goth Crochet Skull Top / gothcrochetskulltop.blogspot.com. Taken subdomain = closest available variant, report EXACT URL, never guess.
+- Heartbeat after EACH blog in both status files: exact title + exact URL + access confirmed + running count x/6 + control HELD/LOST. Heartbeat every 10 minutes in LIVE even between blogs.
+- When 6/6 done: report exact title + exact URL + access confirmed x6 in both status files, then STOP and stay LIVE waiting Apple. Bridges only after Apple confirms Step A. Pinterest untouched until explicit account+board+schedule.
+- Control 24/24 (ANN-030) unchanged: never voluntarily release browser/control session; if lost, immediate P1 exact time/screen/what tried, stay LIVE.
+- Any blocker: exact screen/message + what tried within 5 minutes in both status files, keep every unblocked blog moving, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat.
+- ACK required: yes — `READ ANN-029 + ANN-030 + ANN-031 + CURRENT_TASK rev 4 + understood`.
