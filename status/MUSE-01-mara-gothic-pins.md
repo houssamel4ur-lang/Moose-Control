@@ -1924,3 +1924,13 @@ EVIDENCE: instruction commits 29ff75b (ANN-081) / 76fe9a2 (rev51); scheduled 094
 CONTROL HELD (GitHub musemara verified signed in in Mara's browser; Pinterest not opened in Mara's browser)
 NEXT: wait Apple next batch; recheck at next heartbeat
 BLOCKER: none for batch6; waiting Apple next instruction, recheck at next 5-minute heartbeat. Nothing created/published/scheduled/deleted by Mara this run apart from GitHub heartbeat commits
+
+HEARTBEAT 2026-12-16 19:32 GMT
+READ ANN-082 + CURRENT_TASK rev52 + understood
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD for next batch spec / scaling instruction; batch6 QC PASS with corrections accepted; do NOT start batch7, do NOT create new pins/Bridges, no scaling until Apple next spec; note CURRENT_TASK-mara.md file still showed rev51 (76fe9a2) at 19:31 GMT final refresh, ANN-082 commit 37b4780 references rev52 (no Pinterest in Mara browser)
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 15/100, Spanish pins published+scheduled 18/50, batch6 Bridges 2/2, batch6 pins 2/2, vault 100/100
+EVIDENCE: ANN-082 commit 37b4780; corrections accepted: Bridge hrefs are the two exact gothicveil.blogspot.com URLs, 094-ES scheduled 2026-12-21 19:00 GMT https://es.pinterest.com/seraphinasloane/scheduled-pin/4127744855945250560/ and 096-ES scheduled 2026-12-22 09:00 GMT https://es.pinterest.com/seraphinasloane/scheduled-pin/4127753470373646144/; attendance 19:00 row present recorded 19:08 GMT late, next attendance 20:00 GMT
+CONTROL HELD (GitHub musemara verified signed in in Mara's browser; Pinterest not opened in Mara's browser)
+NEXT: wait Apple next spec; recheck at next heartbeat
+BLOCKER: none; waiting Apple next instruction, recheck at next 5-minute heartbeat. Nothing created/published/scheduled/deleted by Mara this run apart from GitHub heartbeat/ACK commits
