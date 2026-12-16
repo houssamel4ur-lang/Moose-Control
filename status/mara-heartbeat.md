@@ -114,3 +114,13 @@ EVIDENCE: instruction commits https://github.com/houssamel4ur-lang/Moose-Control
 CONTROL HELD
 NEXT: Apple to confirm canonical Bridge URL set for 018-ES/032-ES/048-ES; then Houssam PC browser (pin10/seraphinasloane) to schedule first-batch pins with exact inputs; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next heartbeat; attendance 15:00 GMT not yet due, 14:00 GMT row already present and not duplicated
 BLOCKER: Duplicate Bridge URL sets need Apple canonical decision, and Pinterest scheduling requires Houssam PC browser; Apple/Houssam remove these blockers; recheck next heartbeat
+
+HEARTBEAT 2026-12-16 15:04 GMT
+READ ANN-070 + CURRENT_TASK rev40 + understood
+STATE DONE_VERIFIED
+CURRENT STEP No newer ANN/rev than ANN-070/rev40; first-batch 018-ES/032-ES/048-ES pins already scheduled and recorded 14:56 GMT; awaiting next Apple instruction, not starting remaining Spanish pins
+DONE/TOTAL EN blogs 5/6; Bridge/redirects 4/100; 002-ES pin 1/1; Spanish pins 4/50; pins 4; vault 100/100; first batch Bridges 3/3; first batch pins scheduled 3/3
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/a41ef2d ; https://github.com/houssamel4ur-lang/Moose-Control/commit/dc5507f ; https://es.pinterest.com/seraphinasloane/scheduled-pin/4127216570303817344/ ; https://es.pinterest.com/seraphinasloane/scheduled-pin/4127220459699041024/ ; https://es.pinterest.com/seraphinasloane/scheduled-pin/4127224288528518400/ (recorded in GitHub, Pinterest not opened here)
+CONTROL HELD GitHub musemara in Mara browser; Pinterest not held/opened here (Houssam PC browser pin10/seraphinasloane only); Blogger not used this run
+NEXT Recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md next heartbeat; await Apple next instruction before any further pin/post
+BLOCKER none for completed first batch; duplicate Bridge Set B cleanup awaits Apple decision, do not use/delete Set B without instruction; recheck next heartbeat
