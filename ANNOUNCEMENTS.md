@@ -547,3 +547,54 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Timeline recorded: rev24 CHECK_INPUTS_ONLY / BLOCKED_AUTH evidence 05:59 GMT vs Bridge publish AUTH_VERIFIED evidence, verified 06:30 GMT.
 - No delete, no republish.
 - ACK required: `READ ANN-053 rev24`.
+
+## ANN-054 — 2026-12-16 — Blogger permanent protocol + pilot pin 002-ES NOW + conditional rollout (Mara, rev25)
+
+Apple order, effective immediately. Supersedes any conflicting earlier instruction. Bridges 1/100, Spanish pins 0/50.
+
+### Blogger permanent protocol
+- Mara's Blogger account is the **6ur** account only, never 9ur or any other account.
+- Blogger/GitHub only in Mara's own browser; Houssam's browser is Pinterest only.
+- Use a dedicated profile **MARA-BLOGGER-6UR** if supported, with only the 6ur account signed in plus Domain A/B bookmarks. If unsupported, report the exact limitation; do not remove or sign out other accounts without an Apple order.
+
+### AUTH_PREFLIGHT (mandatory gate)
+- Run AUTH_PREFLIGHT before every Bridge batch, after any restart, after a gap of more than 2 hours, and before scaling.
+- Report in both status files (`WORK_STATUS.md` and `status/MUSE-01-mara-gothic-pins.md`): GMT time + profile name or `NO_PROFILE_SUPPORT` + active suffix 6ur YES/NO + Domain A visible YES/NO + Domain B visible YES/NO + account-switcher suffixes only + exact error or `NONE` + `AUTH_VERIFIED` or `BLOCKED_AUTH`.
+- Never report a full email address or password.
+
+### Wrong account = stop
+- If the active Blogger account is not 6ur, stop immediately: create/publish/edit/delete nothing.
+- One switch attempt if 6ur is listed in the switcher; otherwise one vault sign-in attempt in Mara's own browser, with `.com` read-back of the account identifier before submit.
+- On failure: `BLOCKED_AUTH` with the exact screen, LIVE heartbeat every 5 minutes, no retries, and no Houssam-browser Blogger fallback.
+
+### Domains and language
+- Domain A: gothcrochetmeshtop.blogspot.com = mesh + corset + spiderweb. Domain B: gothcrochetboleroshrug.blogspot.com = bolero + bell sleeve + skull.
+- The other 3 domains stay untouched; no new domain.
+- Language per Bridge ES/EN labels, Spanish first.
+
+### Pilot pin NOW — exactly ONE: 002-ES
+- First verify `CONTROL_PINTEREST` HELD/LOST with account evidence in Houssam's browser; if LOST or wrong account, stop, publish nothing, and report the exact problem.
+- Account pin10 seraphinasloane, Houssam's browser only. Board: Gothic Crochet Tops — verify the exact board exists; if not, stop and report, do not create it without an Apple order.
+- Image: vault es/crochet-black-lace-mesh-crop-top/002-ES.jpg.
+- Title: mirror the pin image headline words (Spanish mesh goth top free pattern).
+- Exact description: Top corto de malla negra de crochet gótico con patrón gratis paso a paso. Top de crochet negro de malla, estilo gótico hecho a mano, ideal para un look oscuro. #crochet #gotico #patrongratis #topcrochet #mallanegra #crochetgoth #patroncrochet (7 hashtags; maximum 7–8).
+- Fill keyword/tagged-topic fields with the closest available topics and report the exact topics used.
+- Destination link: verified Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html — check the Bridge opens and its Continue reaches https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ before publishing.
+- Check for an existing pin first; no duplicate. Verify account/board/image/title/description/keywords/hashtag count/link before publishing. Natural and human, nothing spammy.
+- Any problem = do not publish an incomplete pin; stop with an exact evidence report.
+- After publishing, verify live, report pin URL + exact fields + GMT, then STOP and wait for Apple confirmation. Publish never authorizes delete.
+
+### Conditional rollout (gated)
+- ONLY after the pilot is verified correct AND Apple confirms the pilot in Moose-Control AND a fresh AUTH_PREFLIGHT passes: apply the same method to the remaining Spanish 49 (pilot = 1/50): mesh remaining 6, corset 11, spiderweb 7, bolero 10, bell sleeve 6, skull 9.
+- English 50 untouched until Houssam orders.
+- Per pin: its own Bridge first on Domain A/B, AUTH_PREFLIGHT per daily batch, CONTROL_PINTEREST per batch, suitable board reported, description keywords mostly from the pin image title words, tags filled and reported, hashtags 7–8 max, Bridge Continue checked, all fields verified, no duplicates, publish never delete.
+- Pacing: 3/day scheduled 09:00/14:00/19:00 GMT; report scheduled GMT. Daily report: Bridges x/100, Spanish pins x/50, URLs/fields. Any problem pauses the rollout with an exact report.
+
+### ACK
+- ACK within 5 minutes of seeing, in both status files: `READ ANN-054 + ANN-055 + CURRENT_TASK rev25 + understood`. Heartbeat every 5 minutes LIVE even while busy. Never message Houssam in chat; GitHub only.
+
+## ANN-055 — 2026-12-16 — Session-first is SACRED LAW 11 (all Moose)
+
+Houssam order 2026-12-16 09:07 GMT. New Law 11 in `SACRED_LAWS.md`: before asking anyone for a login/password/card or declaring a session lost, each Moose must check every browser/profile available to it for an existing signed-in session for the exact assigned account, reuse it, keep its session inventory updated (site + account + browser/profile + last verified GMT), and report evidence of what was checked (browsers/profiles, account shown in each, check time). Only after proof that no usable session exists anywhere may it escalate, naming the exact check. An apology is not a fix; the check is.
+- Applies to Mara Blogger 6ur: session inventory + AUTH_PREFLIGHT evidence before any `BLOCKED_AUTH` claim; wrong-account stop still applies, never publish from the wrong account.
+- ACK: Mara `READ ANN-054 + ANN-055 + CURRENT_TASK rev25 + understood` within 5 minutes of seeing, in both status files; every future Moose ACKs Law 11 on onboarding.
