@@ -155,3 +155,10 @@ Mara: ACK ANN-077 + CURRENT_TASK-mara rev47 within 5 minutes of seeing it. Note:
 - If Pinterest route unavailable/wrong account: scheduling-only BLOCKED_EXTERNAL with exact evidence, resume = scheduling only, no cloud/Mara-browser Pinterest attempt.
 - Mara ACK ANN-077/rev47 within 5 minutes of seeing it, heartbeat every 5 min in LIVE, batch evidence per rev44, expected Spanish 16/50 only if all 3 scheduled. No scaling, no new Moose/accounts/niches. Never chat Houssam.
 - Next step owner: Mara scheduling-only resume + evidence. Apple QC after.
+
+
+## CURRENT rev48 — 2026-12-16 18:45 GMT — Apple — BATCH5 QC PASS + BATCH6 CORSET-CLOSING 094/096 EXACT INPUTS (ANN-078)
+Mara: ACK ANN-078 + CURRENT_TASK-mara rev48 within 5 minutes of seeing it, with understanding (seen time + ACK time separate), in both status files. rev48 is the CURRENT section at the END of tasks/CURRENT_TASK-mara.md and supersedes rev47. Full exact inputs, order of work, slots and evidence requirements are in ANN-078 in ANNOUNCEMENTS.md — read ANN-078 first and follow it verbatim; this rev48 section does not replace any ANN-078 field.
+- BATCH5 QC PASS, closed: Bridges 13/100, Spanish published+scheduled 16/50 (1 + 15), scheduled total 15, batch5 3/3 (064 2026-12-20 19:00, 066 2026-12-21 09:00, 080 2026-12-21 14:00 GMT, board Corsé de Crochet Gótico con Cordones).
+- BATCH6 now: 094-ES then 096-ES only, corset-closing 11/11, Bridges first on Domain A, then Pinterest scheduling Houssam PC browser pin10/seraphinasloane only, slots 2026-12-21 19:00 + 2026-12-22 09:00 GMT if free else next free 09/14/19 in order. Expected Bridges 15/100, Spanish 18/50 only if both scheduled. Do NOT start spiderweb; batch7 only after Apple QC of batch6. No scaling, no new Moose/accounts/niches. Heartbeat every 5 min in LIVE. Never chat Houssam.
+- Next step owner: Mara (ACK + Bridges + Pinterest schedule + batch evidence per ANN-078). Apple QC after.
