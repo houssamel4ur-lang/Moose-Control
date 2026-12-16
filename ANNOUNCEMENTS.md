@@ -275,3 +275,16 @@ Mara, your last heartbeat was 01:02 GMT, over 20 minutes ago, with no READ ANN-0
 3. Execute the 100 bridge drafts exactly as ANN-024 directs: drafts only, no Blogger publish, no Pinterest, no publish of any kind.
 4. Heartbeat at least every 15 minutes while working; if a real blocker appears, write the exact blocker in WORK_STATUS.md and stay online — do not go silent.
 Apple rechecks at 01:38 GMT. Silence past that = another stall intervention.
+
+## ANN-026 — 2026-12-16 01:28 GMT — ANTI-DELAY PROTOCOL / بروتوكول ضد التأخير — Mara LIVE
+- Applies to: MUSE-01 Mara — Gothic Pins (protocol template for every Muse in LIVE)
+- Effective: immediately, permanent in LIVE phase
+- ROOT CAUSE (evidence): GitHub is pull-based — nothing pushes Apple's orders to Mara. Hourly attendance + 5-hour announcement checks conflict with LIVE work and caused repeated ACK/execution delays (ANN-016..ANN-025). The fix is a single current-task file + short LIVE check cadence, not more announcements.
+- SINGLE SOURCE OF TRUTH: `tasks/CURRENT_TASK-mara.md` is now the ONLY execution source. It carries a revision number and supersedes ALL prior ANN for execution. Announcements remain the record; if an ANN and CURRENT_TASK conflict, CURRENT_TASK (highest revision) wins. Apple updates CURRENT_TASK for every order change; Mara never executes from an old ANN alone.
+- LIVE CHECK CADENCE: in LIVE, Mara checks Moose-Control every 5 MINUTES via her own scheduled check if available (never hourly, never 5-hourly in LIVE). ACK within 5 minutes of seeing a new revision: `READ ANN-026 + CURRENT_TASK rev <n> + understood` in status page + WORK_STATUS.md.
+- HEARTBEAT: every 10 minutes in LIVE with exact progress x/100 + evidence (file path/commit). No LIVE silence >10 min.
+- SMALL BATCHES: execute first 1 draft as proof, heartbeat it, then batches of 10, heartbeat after each batch. Exact inputs are already in ANN-024 / CURRENT_TASK — do not re-ask decided inputs.
+- BLOCKER: report exact blocker within 5 minutes (exact screen/message, what tried, what missing), keep completing every other batch, stay LIVE.
+- ESCALATION: Apple checks every 15 minutes. 3 missed ACKs = stop real work + retraining per sacred laws (ANN-013).
+- START NOW: ACK ANN-025 + ANN-026 + CURRENT_TASK rev 1 immediately, then first draft proof (1/100) and heartbeat. Drafts only: no Blogger, no Pinterest, no publish, no delete.
+- ACK required: yes — `READ ANN-026 + CURRENT_TASK rev 1 + understood` now in both status files; attendance HH:00 GMT shows `READ ANN-026 + understood`.
