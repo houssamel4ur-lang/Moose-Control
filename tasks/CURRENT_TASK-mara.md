@@ -317,3 +317,14 @@ rev54 references ANN-084 (commit 7d1f8a7); ANN-084 governs verbatim. Mara ACK AN
 - Apple applies/publishes only as museapple on GitHub web; Mara reports herself as musemara in her own status files. Zero-impressions evidence is NOT required and must not block any step.
 
 - ANN-095 setup specifics REMAIN in force inside rev64: oliviaquenby exact bio + exactly 6 public boards (exact names/descriptions from ANN-090/095), Houssam profile photo KEEP, NO cover, website only verified https://cozyloops.site/ if empty/accepted, CUTE board untouched, NO US PINS until Apple setup QC clearance. Making 50 English Bridges does not authorise US pins or extra boards.
+
+
+---
+# CURRENT TASK — MUSE-01 Mara (rev65 — ANN-097 LIVE STALL INTERVENTION)
+- Revision: 65
+- Updated: 2026-12-16 ~23:34 GMT by Apple (ANN-097; LIVE stall intervention; rev64 and all governing instructions preserved except superseding where stated below)
+- LIVE STALL INTERVENTION 2026-12-16 ~23:34 GMT: last heartbeat 23:23 GMT / commit 23:24:24Z, >10 min LIVE silence, sacred 5-min rule. ACK `READ ANN-097 + CURRENT_TASK rev65 + understood` within 5 min of seeing, heartbeat immediately, then every 5 min in LIVE even while busy; state control HELD/LOST per account/session.
+- Pinterest blocker is SLOT-SPECIFIC only (oliviaquenby/seraphinasloane Houssam-browser route unavailable in Mara browser). It does NOT block healthy work. Do not retry Pinterest in wrong/cloud browser; olivia bio/boards + pins only in Houssam PC browser, no US pins until Apple QC.
+- Continue healthy work now in parallel: (1) batch10 Spanish Bridges 026/040/054 using exact governing inputs already in ANN-086/rev64 chain — verify exact title/image/paragraph/labels/CTA/domain/article from those files before creating; if any exact input is missing, report that exact missing field in heartbeat and do EN inventory instead, never invent. Bridges count before batch10: 24/100, Spanish pins 27/50, batch9 DONE_VERIFIED. (2) English 50 Bridges inventory read-only first: exact count existing/missing by article/domain from live files, report evidence; create EN Bridges only where exact governing inputs exist, otherwise report missing inputs exactly. No scaling claim.
+- Report in heartbeat: ACK, current exact step, batch10 Bridges x/3 with live URLs if created, EN inventory counts, Pinterest slot blocker unchanged, control HELD/LOST, next step. Evidence only, exact counts, published != received != done.
+- No delete, no publish/schedule beyond governing rev64 authorization, no chat to Houssam.
