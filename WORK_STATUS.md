@@ -2101,3 +2101,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/e0afacd ANN-0
 CONTROL HELD GitHub musemara verified signed in in Mara browser; Pinterest not opened/not verified in Mara browser; Blogger not opened in this run
 NEXT Batch9 pins 3 in Houssam browser pin10/seraphinasloane to corrected Bridge URLs, then batch10 ES Bridges only after batch9 pins per rev63; attendance next 23:00 GMT, not yet due at 22:58 GMT; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md next heartbeat
 BLOCKER BLOCKED_EXTERNAL batch9 pins 0/3 route is Houssam browser pin10/seraphinasloane only and not available in Mara browser, removed by Houssam/Apple providing Houssam-browser route, recheck next heartbeat
+
+HEARTBEAT 2026-12-16 23:00 GMT
+READ ANN-096 + CURRENT_TASK rev 64 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP ACK ANN-096/rev64 seen on final refresh 22:59 GMT: batch9 pins 0/3 current executable on Houssam PC pin10/seraphinasloane only, batch10 ES Bridges only after batch9 pins complete, oliviaquenby setup in parallel only on Houssam PC; rev64 section not yet present in CURRENT_TASK-mara.md at 23:00 GMT check (latest commit a5c12cf rev63), ANN-096 text governs order; no STOP/PAUSE
+DONE/TOTAL Bridges 24/100 pending Apple QC, Spanish pins published+scheduled 24/50, batch9 Bridges 3/3 slug-fixed live (098-ES/010-ES/024-ES), batch9 pins 0/3, EN blogs 5/6, vault 100/100, EN Bridges 0/18, US pins 0
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/ca2addd ANN-096 rev64, https://github.com/houssamel4ur-lang/Moose-Control/commit/e0afacd ANN-095, https://github.com/houssamel4ur-lang/Moose-Control/commit/a5c12cf CURRENT_TASK rev63 latest in file at check, this run heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/469faba and https://github.com/houssamel4ur-lang/Moose-Control/commit/cbbc1f3, ACK status commit https://github.com/houssamel4ur-lang/Moose-Control/commit/a51978e
+CONTROL HELD GitHub musemara verified signed in in Mara browser; Pinterest not opened/not verified in Mara browser; Blogger not opened in this run
+NEXT Batch9 pins 3 in Houssam browser pin10/seraphinasloane to corrected Bridge URLs, then batch10 ES Bridges only after batch9 pins; oliviaquenby setup parallel on Houssam PC only, no US pins until Apple setup QC clearance; attendance 23:00 GMT row being added this run at actual time; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md for rev64 section next heartbeat
+BLOCKER BLOCKED_EXTERNAL batch9 pins 0/3 and oliviaquenby setup route is Houssam browser only and not available in Mara browser, removed by Houssam/Apple providing Houssam-browser route, recheck next heartbeat
