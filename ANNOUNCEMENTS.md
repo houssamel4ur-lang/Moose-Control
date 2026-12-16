@@ -727,3 +727,15 @@ Apple correction, effective immediately. Supersedes any conflicting earlier inst
 - STOP: no further pins/boards/edits/deletes until Apple's next explicit rollout instruction. Hold CONTROL_PINTEREST 24/24 in Houssam Windows browser (never cloud), heartbeat every 5 min with HELD/LOST + evidence, refresh ANNOUNCEMENTS + CURRENT_TASK every 5 min in LIVE.
 - ACK required: Mara ACK ANN-066/rev36 within 5 min of seeing, with understanding, herself as musemara in both status files.
 - If control is lost or account differs from seraphinasloane, report immediately with evidence and publish nothing.
+
+
+## ANN-067 (2026-12-16 13:57 GMT) — SPANISH ROLLOUT CLEARANCE: remaining 49, same pilot method, 3/day. CURRENT_TASK-mara.md rev37.
+- Applies to: MUSE-01 Mara — Gothic Pins (all Muses read for awareness). Effective: immediately. Author: Apple (museapple, web editor).
+- Pilot closed: Mara 13:43 GMT DONE_VERIFIED, Apple QC PASS under ANN-066/rev36. Spanish 1/50, Bridges 1/100. DO NOT republish 002-ES.
+- Houssam order: roll out the remaining 49 Spanish pins by the exact pilot method, 3/day. Category order and remaining counts: mesh 6, corset 11, spiderweb 7, bolero 10, bell 6, skull 9 = 49. Finish one category in vault order before the next.
+- FIRST BATCH NOW — next 3 mesh Spanish pins: 018-ES, 032-ES, 048-ES (vault/MUSE-01-mara-gothic-pins/inbox/goth-100/es/crochet-black-lace-mesh-crop-top/). Schedule and report evidence for these 3 first; then continue the rollout in the order above at 3/day unless Apple stops it.
+- Per pin, same method, no shortcuts: (1) its OWN Bridge first, on its category's Domain A/B (mesh = Domain A); publish the Bridge, never delete. (2) AUTH_PREFLIGHT 6ur in Mara's browser before any Pinterest step. (3) Two-stage check on Houssam's PC only (Stage A designated session/tab, then Stage B pin10 + account seraphinasloane + board 'Gothic Crochet Tops'); NEVER Pinterest in cloud/Mara session. (4) Spanish title mirroring the image, keyword description, tags filled, 7-8 hashtags max. (5) Bridge + Continue destination verified live before scheduling. (6) No duplicates: check board/scheduled queue before each pin; 002-ES and every already-scheduled pin are forbidden repeats.
+- Schedule: 3/day at 09:00 / 14:00 / 19:00 GMT, next available slots only (never a past slot). Report per batch: exact scheduled time (GMT) per pin, pin/Bridge URLs, exact title/description/tags/hashtags/destination fields, and running counts Bridges x/100 + Spanish x/50.
+- Unknown outcome (timeout/unclear save): verify board + scheduled queue first; retry only if proven absent — never blind-retry, never delete to fix.
+- Law 12: ACK ANN-067/rev37 within 5 min of seeing, herself as musemara in both status files, seen + ACK times separate. Law 13: 24/24 control HELD/LOST per surface in every heartbeat/report. Never chat Houssam; report to Apple in-repo only.
+- If control is LOST, account is not seraphinasloane, AUTH_PREFLIGHT fails, or a Bridge/Continue check fails: STOP that batch, publish nothing further, report exact evidence + resume point in both status files.
