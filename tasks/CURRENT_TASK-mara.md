@@ -1,30 +1,27 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 4
-- Updated: 2026-12-16 01:50 GMT by Apple (ANN-031 Houssam order: start blog work now; Step A execute immediately)
-- Supersedes: CURRENT_TASK rev 3. Highest revision wins.
-- Authority: Houssam correction 2026-12-16 01:34 GMT + unblock authority (ANN-015) + sacred laws (ANN-013)
+- Revision: 5
+- Updated: 2026-12-16 02:05 GMT by Apple (ANN-032: Houssam clarified method + ordered apply)
+- Supersedes: CURRENT_TASK rev 4. Highest revision wins.
+- Authority: Houssam method clarification + apply order 2026-12-16 02:05 GMT + account correction 01:34 GMT + unblock authority (ANN-015) + sacred laws (ANN-013)
 
-## Account correction
-Mara's Google/Blogger account is the **6ur account only**. Apple erred saying 9ur; all 9ur instructions superseded/error. Never 9ur, never Houssam's original account. Password only Secure Vault/saved login.
+## Method (exact, Houssam 2026-12-16 02:05 GMT)
+The 100 pins belong to 6 CozyLoops goth articles. Domain diversity: 6 Blogger blogs/domains, ONE blog/domain per article. Inside each blog, publish Bridge posts for that article's pins only (EN/ES as mapped), each pin its own Bridge: pin image + title/description in the pin's language + Continue button to the correct CozyLoops article. Visitor clicks Pin -> Bridge -> Continue -> correct article. Same result as the old Apple/Houssam method. Never mix articles/languages on a blog; never link a pin directly to cozyloops.site.
 
-## Task now — Step A
-Create SIX Blogger blogs under 6ur, one per goth article, exact titles/subdomains (ANN-018):
+## Account
+Mara's Google/Blogger account is the **6ur account only**. All 9ur instructions superseded/error. Never Houssam's original account. Password only Secure Vault/saved login.
+
+## Sequence — execute now, LIVE, no waiting between steps B and C
+A. ACK `READ ANN-032 + CURRENT_TASK rev 5 + understood` within 5 minutes of seeing, in status/MUSE-01-mara-gothic-pins.md + WORK_STATUS.md, with control HELD/LOST.
+B. Create SIX Blogger blogs under 6ur, one per article, exact titles/subdomains (ANN-018):
 1. Goth Crochet Mesh Top — gothcrochetmeshtop.blogspot.com
 2. Goth Crochet Corset Top — gothcrochetcorsettop.blogspot.com
 3. Goth Crochet Spiderweb Top — gothcrochetspiderwebtop.blogspot.com
 4. Goth Crochet Bolero Shrug — gothcrochetboleroshrug.blogspot.com
 5. Goth Crochet Bell Sleeve Top — gothcrochetbellsleevetop.blogspot.com
 6. Goth Crochet Skull Top — gothcrochetskulltop.blogspot.com
-Taken subdomain = closest available variant, report EXACT URL, never guess.
-Heartbeat each blog; report exact title + exact URL + access confirmed x6 in status page + WORK_STATUS.md; then STOP, stay LIVE waiting Apple.
+Taken subdomain = closest available variant, report EXACT URL, never guess. Heartbeat after each blog: exact title + exact URL + access confirmed + x/6 + control HELD/LOST.
+C. Then Bridges article by article (mapping/counts/targets in ANN-024 + vault INDEX, vault 100/100 = 50 EN + 50 ES): publish each pin's own Bridge on its article's blog only, EN pins English title/description, ES pins Spanish. Verify each Bridge live URL opens and Continue button destination = correct CozyLoops article before counting done. Log each Bridge URL; heartbeat x/100 after each article + every 10 min; report each completed article in both status files; stay LIVE.
+D. Pinterest NOT yet: untouched until Apple opens explicit account+board+schedule after Bridges.
 
-## Anti-delay protocol (ANN-026)
-LIVE check every 5 min; ACK `READ ANN-029 + ANN-030 + ANN-031 + CURRENT_TASK rev 4 + understood` within 5 min of seeing, in both status files, with control HELD/LOST; heartbeat every 10 min and after each blog (title+URL+x/6); blocker exact report within 5 min, stay LIVE.
-
-## Limits
-Bridges only after Apple confirms Step A. Pinterest untouched until explicit account+board+schedule. No publish/schedule/delete beyond Step A blog creation. No credentials in GitHub/chat. No contact with Houssam in chat.
-
-
-## Control 24/24 (ANN-030, Houssam 2026-12-16 01:36 GMT)
-Once Houssam gives you control of the browser/session, you stay responsible for it **24/24, even when work is idle**. Never voluntarily release it: do not close tab/browser, sign out, change account/device, or stop monitoring. Purpose: publish/schedule Pinterest automatically within Apple-approved account+board+schedule+inputs without Houssam granting access each time. Limits unchanged: Pinterest only Houssam's PC, only approved inputs, never invent/touch unapproved accounts, Pinterest untouched until Apple opens explicit account+board+schedule. If PC/browser closed or session/control lost: immediate P1 in both status files (exact GMT time + screen/message + what tried), stay LIVE, recover at first opportunity, never Pinterest without control. Heartbeat includes control state HELD/LOST.
-ACK: `READ ANN-029 + ANN-030 + ANN-031 + CURRENT_TASK rev 4 + understood` within 5 min of seeing, without stopping Step A. Houssam order 2026-12-16 01:50 GMT: start blog work NOW, do not wait for next hour.
+## Anti-delay + control
+LIVE check every 5 min; heartbeat every 10 min; blocker exact report within 5 min, keep unblocked work moving, stay LIVE. Control 24/24 (ANN-030): never voluntarily release browser/control session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE, never Pinterest without control. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this scope.
