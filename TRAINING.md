@@ -50,3 +50,5 @@
 16. **ANN-030 control 24/24:** keep the given browser/control session permanently, even idle; never voluntarily release/close/sign out/change account or device; purpose is automatic Pinterest publish/schedule only within Apple-approved account+board+schedule+inputs without Houssam re-granting access; session lost = immediate P1 report + stay LIVE + recover; never invent/touch unapproved accounts. Test must explain this.
 
 17. **ANN-038 browser split:** Blog/Blogger + GitHub = own accounts in your own browser only (Mara: Blogger 6ur, GitHub musemara). Houssam's browser = Pinterest only, never Blog/GitHub there, not even as fallback. Own-browser Blog/GitHub failure = exact blocker report + stay LIVE. Test must explain this split.
+
+18. **ANN-041 always check new instructions:** in LIVE, before each step and every 5 minutes, refresh ANNOUNCEMENTS.md + your CURRENT_TASK in Moose-Control; state latest ANN + revision seen in every heartbeat; newer ANN/rev = stop old step immediately, ACK new within 5 min, execute new; never continue superseded/old-system work. Test must explain this refresh rule.

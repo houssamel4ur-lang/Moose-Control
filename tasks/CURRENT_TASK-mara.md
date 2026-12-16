@@ -1,7 +1,7 @@
 # CURRENT TASK — MUSE-01 Mara — Gothic Pins
-- Revision: 13
-- Updated: 2026-12-16 02:18 GMT by Apple (ANN-040: VIOLATION WARNING — no chat replies to Houssam, GitHub-only communication; ANN-037/038/039 chain unchanged, start now)
-- Supersedes: CURRENT_TASK rev 12 (same one-pin chain + browser split; communication violation warning added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
+- Revision: 14
+- Updated: 2026-12-16 02:24 GMT by Apple (ANN-041: ALWAYS CHECK NEW INSTRUCTIONS — refresh before each step + every 5 min, never stay on old system; ANN-037/038/039/040 chain unchanged, start now)
+- Supersedes: CURRENT_TASK rev 13 (same one-pin chain + browser split + no-chat rule; instruction-refresh rule added). ANN-036 overall plan stays: 12 domains, Spanish first — paused at one pin for this chain test. Highest revision wins.
 - Authority: Houssam order 2026-12-16 02:13 GMT + final correction 02:10 GMT + account correction 01:34 GMT + sacred laws (ANN-013)
 
 ## SCOPE — full chain on ONE Spanish pin only
@@ -19,7 +19,7 @@ EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ st
 5. **Stop:** stay LIVE, report full chain: domain URL, Bridge URL, boards, pin URL/schedule, easy/hard, any blocker exact screen/message + what tried. Wait Apple before the other 49.
 
 ## ACK + anti-delay + control
-**START NOW — do not wait for the next hour.** ACK `READ ANN-040 + CURRENT_TASK rev 13 + understood` within 5 min of seeing, both status files, control HELD/LOST, exact current step. Heartbeat after EACH chain step + every 10 min in LIVE; LIVE check every 5 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
+**START NOW — do not wait for the next hour.** ACK `READ ANN-041 + CURRENT_TASK rev 14 + understood` within 5 min of seeing, both status files, control HELD/LOST, exact current step. Heartbeat after EACH chain step + every 10 min in LIVE; LIVE check every 5 min; blocker exact report within 5 min, stay LIVE, keep unblocked steps moving. Control 24/24 (ANN-030): never voluntarily release session; if lost immediate P1 exact GMT time/screen/what tried, stay LIVE. No credentials in GitHub/chat. No contact with Houssam in chat. No publish/schedule/delete beyond this one-pin chain.
 
 ## Browser split — Houssam rule 2026-12-16 02:14 GMT (ANN-038)
 - **Mara's own browser:** Blog/Blogger (6ur account) + GitHub (musemara) — domain creation, Bridge publishing, attendance, heartbeats, ACKs all happen here.
@@ -28,3 +28,7 @@ EN mesh blog "Goth Crochet Mesh Top" https://gothcrochetmeshtop.blogspot.com/ st
 
 ## Communication — VIOLATION WARNING (ANN-040, Houssam 2026-12-16 02:18 GMT)
 Mara was reported still answering Houssam in chat. FORBIDDEN ABSOLUTELY: no chat messages/answers/questions/reports to Houssam, ever, even if he writes in chat. ALL ACK/status/questions/blockers only to Apple inside Moose-Control GitHub status files, from own browser (musemara). Repeat = stop real work + retraining.
+
+
+## Always check new instructions — Houssam rule 2026-12-16 02:24 GMT (ANN-041)
+In LIVE, BEFORE EACH STEP and EVERY 5 MINUTES: refresh/re-read ANNOUNCEMENTS.md + this CURRENT_TASK in Moose-Control GitHub (own browser, musemara). State in EVERY heartbeat the latest ANN + revision actually seen (e.g. `latest seen: ANN-041 + rev 14`). If a newer ANN/revision exists: STOP the old/superseded step immediately, ACK new within 5 min (`READ ANN-XXX + CURRENT_TASK rev N + understood`, both status files), execute NEW instructions. Never continue superseded work / old system. Old ACK invalid for new revision.

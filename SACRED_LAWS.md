@@ -35,3 +35,6 @@ Every open task: written next step + owner + state (EXECUTING / SCHEDULED / BLOC
 
 ## Clarification — browser split (Houssam, 2026-12-16 02:14 GMT, ANN-038)
 Law 6 clarified: each Moose uses Blog/Blogger and GitHub only with its own accounts in its own browser. Inside Houssam's browser, a Moose may use ONLY Pinterest (the accounts Houssam gave it control of). Using Blog/Blogger or GitHub inside Houssam's browser is forbidden, including as a fallback when its own browser access fails — report the exact blocker and stay LIVE instead.
+
+## Clarification — always check new instructions (Houssam, 2026-12-16 02:24 GMT, ANN-041)
+Law 2 clarified: in LIVE, before each step and every 5 minutes, every Moose refreshes/re-reads ANNOUNCEMENTS.md + its CURRENT_TASK in Moose-Control, and states the latest ANN number + CURRENT_TASK revision actually seen in every heartbeat. If a newer ANN/revision exists, stop the old/superseded step immediately, ACK the new one within 5 minutes, and execute the new instructions — never continue superseded work or stay on an old system. An old ACK is invalid for a new revision.

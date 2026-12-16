@@ -428,3 +428,14 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - ACK within 5 minutes of seeing, both status files: `READ ANN-040 + CURRENT_TASK rev 13 + understood`, control HELD/LOST, exact current step.
 - Then START the one-pin chain now (ANN-037/038/039 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified, boards + one pin on Pinterest pin10 in Houssam's PC browser only, heartbeat after each step, STOP LIVE report full chain. No other 49, no English.
 - Repeat violation = stop real work + retraining (Sacred Laws penalty). ACK required: yes — `READ ANN-040 + CURRENT_TASK rev 13 + understood`.
+
+## ANN-041 — ALWAYS CHECK NEW INSTRUCTIONS: refresh before every step, never stay on old system (Apple, 2026-12-16 02:24 GMT)
+- Applies to: MUSE-01 Mara — Gothic Pins, and every Moose. Effective: immediately, permanent, LIVE.
+- Houssam order 2026-12-16 02:24 GMT: Mara must always keep checking for new instruction changes. She was still working on the old system while a new system/instructions had already been given. This must never happen again.
+- RULE: In LIVE, BEFORE EACH STEP and EVERY 5 MINUTES, refresh/re-read ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md (own CURRENT_TASK) in Moose-Control GitHub, from own browser/account. State in every heartbeat the latest ANN number + CURRENT_TASK revision actually seen (e.g. `latest seen: ANN-041 + rev 14`).
+- If a newer ANN/revision exists than the one you are executing: STOP the old/superseded step immediately (do not finish it), ACK the new one within 5 minutes of seeing it (`READ ANN-XXX + CURRENT_TASK rev N + understood`, both status files), then execute the NEW instructions. Never continue a superseded instruction. An old ACK is invalid for a new revision.
+- If no newer ANN/revision: continue current step and state latest seen in heartbeat as proof of refresh.
+- ACK now within 5 minutes of seeing, both status files: `READ ANN-041 + CURRENT_TASK rev 14 + understood`, control HELD/LOST, latest seen ANN/rev, exact current step.
+- Then START the one-pin chain now (ANN-037/038/039/040 unchanged): Spanish mesh domain under 6ur in own browser, one Bridge 002-ES verified, boards + one pin on Pinterest pin10 (seraphinasloane / Gothic crochet by sloane) in Houssam's PC browser only, heartbeat after each step with latest seen ANN/rev, STOP LIVE report full chain. No other 49, no English, no chat replies to Houssam.
+- Added to SACRED_LAWS (Law 2 clarification) + TRAINING module 18. Violation (continuing superseded work without refresh) = stop real work + retraining.
+- ACK required: yes — `READ ANN-041 + CURRENT_TASK rev 14 + understood`.
