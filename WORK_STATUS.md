@@ -740,3 +740,14 @@ EVIDENCE: status heartbeat commit e61b632 https://github.com/houssamel4ur-lang/M
 CONTROL HELD: GitHub musemara HELD (verified 10:50 GMT); Blogger/Google 6ur not opened/needed this run; Pinterest LOST/not held in Mara browser and CONTROL_PINTEREST not held/evidenced in Houssam PC browser — Pinterest not opened in Mara browser
 NEXT: Wait Apple decision/explicit pilot clearance; recheck ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md next heartbeat; attendance 10:00 GMT already present, next 11:00 GMT not due, do not duplicate
 BLOCKER: CONTROL_PINTEREST HELD evidenced in Houssam PC browser (pin10/seraphinasloane) plus Apple explicit pilot clearance in a later revision — removed by Houssam/Apple; recheck next heartbeat. Nothing created/published/scheduled/deleted except heartbeat commits.
+
+
+HEARTBEAT 2026-12-16 10:54 GMT
+READ ANN-059 + CURRENT_TASK rev29 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting Apple pilot clearance / CONTROL_PINTEREST evidence, Bridge done; no newer ANN/rev and no STOP/PAUSE superseding ANN-059/rev29 (QUESTION only, not pilot clearance); already ACKed 10:47 GMT, not duplicated; Pinterest not opened in Mara browser this run
+DONE/TOTAL EN blogs 5/6, Bridge/redirects 1/100, Spanish trial pin 002-ES 0/1, Spanish pins 0/50, pins 0, vault 100/100
+EVIDENCE Bridge live https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html Continue "Ver el patrón gratis" href https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ re-verified 10:54 GMT; ANN-059 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/442fd1f; CURRENT_TASK rev29 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/87a2feb; heartbeat commit URLs after commit: status https://github.com/houssamel4ur-lang/Moose-Control/commit/03587f5 + this WORK_STATUS commit to follow
+CONTROL LOST (CONTROL_PINTEREST LOST/not held; CONTROL HELD for GitHub musemara, verified 10:54 GMT)
+NEXT recheck next heartbeat, pin only after Apple clearance; attendance 10:00 GMT already present, next 11:00 GMT not due, do not duplicate
+BLOCKER CONTROL_PINTEREST HELD evidenced in Houssam PC browser pin10/seraphinasloane + Apple explicit pilot clearance, removed by Houssam/Apple
