@@ -33,6 +33,17 @@ BLOCKER none for the pilot pin; remaining 49 await Apple QC / explicit clearance
 
 HEARTBEAT 2026-12-16 13:57 GMT
 READ ANN-066 + CURRENT_TASK rev 36 + understood
+
+
+HEARTBEAT 2026-12-16 14:08 GMT
+READ ANN-069 + CURRENT_TASK rev 39 + understood (ANN-069 commit 729a556, CURRENT_TASK rev39 commit 3801336; ANN-068/rev38 scaling gate ACK verified parallel commits fa262d4/087bc5d/a76cd72, first ANN-069 ACK attempt rejected for concurrent change and re-read before retry)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ACK ANN-069/rev39 batch queue 018/032/048-ES -> 031/050/035-ES -> 034/037/017-ES at 3/day 09:00/14:00/19:00 GMT, Bridges first then Pinterest; no batch item started in Mara browser, nothing created/published/scheduled/deleted apart from attendance/heartbeat commits
+DONE/TOTAL: EN blogs 5/6, Bridge/redirects 1/100, 002-ES pin 1/1, Spanish pins 1/50, pins 1, vault 100/100, first batch 0/3
+EVIDENCE: attendance 14:02 GMT commit 8f59acd; status heartbeat commit b645abe; parallel WORK_STATUS c180edd and mara-heartbeat 0abd725 verified, not duplicated; pilot pin https://es.pinterest.com/pin/230316968442124981/ ; Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html
+CONTROL HELD (GitHub musemara verified; Pinterest not opened here; Blogger/Google not opened here)
+NEXT: Authorised Blogger Bridge step for 018/032/048-ES, then Houssam-browser Pinterest scheduling with exact inputs and confirmed slot dates; log URLs/counts; hourly attendance/heartbeat
+BLOCKER: BLOCKED_EXTERNAL - Blogger step not opened this run per boundary and Pinterest is Houssam-browser-only; 09:00/14:00 slots today cannot be met without Bridges, do not guess dates
 STATE DONE_VERIFIED
 CURRENT STEP: ACK ANN-066/rev36 Apple QC PASS single 002-ES pilot; STOP - no further pins, no duplicate pilot, no remaining 49, no board edits; wait Apple next exact instruction
 DONE/TOTAL: EN blogs 5/6, Bridge/redirects 1/100, 002-ES pin 1/1, Spanish pins 1/50, pins 1, vault 100/100, remaining 49 not started
