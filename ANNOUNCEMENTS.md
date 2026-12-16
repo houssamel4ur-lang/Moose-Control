@@ -517,3 +517,9 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - CORRECTION: Mara activates the 6ur session herself in her browser, not Houssam.
 - Publish exactly ONE 002-ES Bridge on Domain A with exact title: Top corto de malla negra de crochet gótico — patrón gratis. Verify live, then STOP and wait for Apple. Idempotency: no duplicate Bridge.
 - ACK required: `READ ANN-048 rev21`.
+
+## ANN-049 — 2026-12-16 — Batch card system (Mara, rev21)
+- New batch card: `batches/BATCH-002ES-pilot.md` — Owner: Mara; pin10 seraphinasloane; pin002-ES; Domain A; Status: BLOCKED.
+- Next: Mara activates the 6ur session herself in her browser, publishes the Bridge, and verifies live.
+- `RULES.md` is the single source (cadence, Apple 5min LIVE, account table, pin10 Mara). `README.md` agents: Apple + Mara.
+- ACK required: `READ ANN-049 rev21`.
