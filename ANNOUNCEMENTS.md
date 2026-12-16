@@ -523,3 +523,9 @@ Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for 
 - Next: Mara activates the 6ur session herself in her browser, publishes the Bridge, and verifies live.
 - `RULES.md` is the single source (cadence, Apple 5min LIVE, account table, pin10 Mara). `README.md` agents: Apple + Mara.
 - ACK required: `READ ANN-049 rev21`.
+
+## ANN-050 — 2026-12-16 — Resolve 6ur owner, CURRENT_TASK rev22 (Mara)
+- Mara selects/activates the 6ur session herself in her own browser (not Houssam, not Apple).
+- Report exactly one of: `AUTH_VERIFIED` Domain A, or `BLOCKED_AUTH` with the exact screen text shown.
+- Batch card unchanged: `batches/BATCH-002ES-pilot.md` (Owner: Mara).
+- ACK required: `READ ANN-050 rev22`.
