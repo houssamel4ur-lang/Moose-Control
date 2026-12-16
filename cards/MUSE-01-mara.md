@@ -1,0 +1,54 @@
+# MUSE-01 — Mara — Moose ID Card V1
+
+> **Generated view / index only — not source of truth** (`cards/TEMPLATE-moose-id-card.md`).
+> On any mismatch with a source: freshness = `CONFLICT`, **STOP** on that field, report to Apple; the source wins.
+> Privacy: slot/account refs only, already public; no passwords, full emails, secrets, tokens, cookies or session data; no new sensitive linkage. `UNKNOWN` is never assumed zero. QR deferred (private login-only if ever added).
+
+## Front (one page)
+
+| Field | Value |
+|---|---|
+| ID / Name | `MUSE-01` / Mara (ID stable, never reused) |
+| Niche | Gothic crochet pins (gothic) |
+| Lifecycle | `ACTIVE` |
+| Lead | Apple |
+| Executor | Mara (MUSE-01) |
+| Reviewer | Apple (lead review; scaling gate reviewer) |
+| Current slot | `pin10` |
+| Language / board / control | Spanish (current) / **Gothic Crochet Tops** / control **HELD** (as evidenced in source; re-verify before acting) |
+| Verified task revision | `tasks/CURRENT_TASK-mara.md` **rev39** + **ANN-069** (counts/rollout carried from rev38 / ANN-068, preserved unchanged) |
+| Permission state | Rollout permitted only as rev38/rev39 states: after ACK, first Spanish batch **018 / 032 / 048**, then report + STOP. **Scaling gate:** no scaling beyond that batch until Apple reviews batch evidence. No pin08/pin09, no English pins, no scheduling, no deletion unless a newer revision says so. |
+| Evidence | Pilot pin: https://es.pinterest.com/pin/230316968442124981/ · Board: https://es.pinterest.com/seraphinasloane/gothic-crochet-tops/ · Bridge 002-ES: https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html |
+| ACK control | Latest evidenced ACK: ANN-067 / rev37, 2026-12-16 13:59 GMT (status log). rev38 ACK: `UNKNOWN` at card generation. **rev39 ACK due within 5 min of ANN-069** (Law 12). |
+| Next step | Mara: ACK ANN-069 + rev39 within 5 min, then execute first Spanish batch 018/032/048 per rev38 rollout and report batch evidence; then STOP for Apple gate review. |
+| Owner (next step) | Mara (ACK + batch evidence); Apple (gate review) |
+| Counts | Bridges **1/100** · Spanish pins **1/50**, remaining **49** · First batch 018/032/048: evidence pending (`UNKNOWN`, not zero-assumed) · Vault **100/100** · EN blogs 5/6 (source-evidenced) |
+| Freshness | `CURRENT` @ 2026-12-16 14:03 GMT for rev38 evidence carried into rev39; ACK field pending rev39 (see ACK control). Regenerate on ACK/batch/control/count/permission events. |
+
+## Appendix A — Provenance
+
+| Field group | source_ref | observed_at (GMT) | revision |
+|---|---|---|---|
+| ID, name, niche, lifecycle, slot | `REGISTRY.md` (MUSE-01 row) | 2026-12-16 14:03 | registry as read; task rev38 |
+| Task, rollout, gate, counts, batch 018/032/048, permission | `tasks/CURRENT_TASK-mara.md` | 2026-12-16 14:03 | rev38 → preserved in rev39 |
+| Announcement / ACK duty | `ANNOUNCEMENTS.md` | 2026-12-16 14:03 | ANN-068 → ANN-069 |
+| ACK control, control HELD, pilot pin/board/Bridge evidence | `status/MUSE-01-mara-gothic-pins.md` (read-only ref; not edited by card author) | 2026-12-16 14:03 | latest entry 13:59 GMT, rev37 ACK |
+| Vault 100/100 | `tasks/CURRENT_TASK-mara.md` + status log vault refs | 2026-12-16 14:03 | rev38 |
+| Card design | `cards/TEMPLATE-moose-id-card.md` | 2026-12-16 14:04 | V1, ANN-069/rev39 |
+
+## Appendix B–K — Refs (sources authoritative)
+
+- **B. Registry:** `REGISTRY.md` MUSE-01 Mara row; `registry.json` (ref only).
+- **C. Task:** `tasks/CURRENT_TASK-mara.md` rev39; governing announcement ANN-069 in `ANNOUNCEMENTS.md`.
+- **D. Batch:** first Spanish batch **018 / 032 / 048** (rev38/rev39); pilot batch ref `batches/BATCH-002ES-pilot.md`; batch evidence file for 018/032/048: `UNKNOWN` until Mara reports it.
+- **E. Logs:** `status/MUSE-01-mara-gothic-pins.md`, `status/mara-heartbeat.md`, `WORK_STATUS.md`, `ATTENDANCE.md` (refs only).
+- **F. Domains:** Domain A `gothcrochetmeshtop.blogspot.com` (mesh/corset/spiderweb); Domain B `gothcrochetboleroshrug.blogspot.com` (bolero/bell-sleeve/skull). No new domains per rev38.
+- **G. Article:** pilot destination article https://cozyloops.site/posts/crochet-black-lace-mesh-crop-top/ (via Bridge above); batch article refs per rev38 task file.
+- **H. Vault:** `vault/MUSE-01-mara-gothic-pins/inbox/goth-100/` — evidenced **100/100**.
+- **I. Laws:** `SACRED_LAWS.md` Laws **11 / 12 / 13** apply (cite source; Law 12 = 5-min ACK).
+- **J. Scorecard:** `SCORECARD.md` / `scorecards/` — value `UNKNOWN` (not observed for this card generation).
+- **K. Incidents:** incident entries referenced in `status/MUSE-01-mara-gothic-pins.md`; open-incident state `UNKNOWN` at generation — check source before acting.
+
+## Update rule
+
+Event-driven regeneration per template §5: new revision/ANN, ACK, control change, slot/language/board/domain change, batch start/finish, count change, permission/gate change, incident, lifecycle change. Freshness states: `CURRENT / STALE / UNKNOWN / CONFLICT` — stop on mismatch.
