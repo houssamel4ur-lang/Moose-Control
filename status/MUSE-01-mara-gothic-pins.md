@@ -977,3 +977,13 @@ EVIDENCE: live Bridge https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-
 CONTROL: GitHub musemara HELD (verified signed-in identity in this browser, no sign-in/out/switch); CONTROL_PINTEREST pin10/seraphinasloane LOST/UNVERIFIED for Mara (not opened here, Houssam PC browser only); Blogger UNVERIFIED not opened
 NEXT: Houssam/Apple evidence CONTROL_PINTEREST HELD pin10/seraphinasloane in Houssam PC browser + confirm exact ANN-058 pin title/description/image/board/schedule for the single 002-ES pilot pin, or execute pilot in that browser; recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md next heartbeat
 BLOCKER: Houssam/Apple to evidence CONTROL_PINTEREST HELD pin10/seraphinasloane in Houssam PC browser and confirm exact ANN-058 pin inputs missing in rev34 (title/description/image/board/schedule); recheck next heartbeat
+
+HEARTBEAT 2026-12-16 11:55 GMT
+READ ANN-065 + CURRENT_TASK rev35 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: ACK ANN-065/rev35; Stage A Pinterest sign-in check NOT executed in this run - CONTROL_PINTEREST LOST/UNVERIFIED for Mara, Pinterest not opened in Mara browser, pilot gate closed; waiting Apple/Houssam CONTROL_PINTEREST HELD evidence + exact ANN-058 002-ES pin inputs; Bridge 1/100 live, pin not started, remaining 49 not started
+DONE/TOTAL: EN blogs 5/6; Bridge/redirects 1/100; 002-ES pin 0/1; Spanish pins 0/50; pins 0; vault 100/100
+EVIDENCE: Bridge live https://gothcrochetmeshtop.blogspot.com/2026/12/top-corto-de-malla-negra-de-crochet.html ; ANNOUNCEMENTS ANN-065 commit 15bc338; CURRENT_TASK rev35 commit c412dc8; previous heartbeat commits e82ca80 / 5763ea3; status/mara-heartbeat.md returned 404 at check, ACK recorded here + WORK_STATUS.md
+CONTROL LOST (GitHub musemara HELD verified; CONTROL_PINTEREST pin10/seraphinasloane LOST/UNVERIFIED for Mara - Houssam PC only, not opened; Blogger UNVERIFIED not opened) - answer to rev34 control question: LOST
+NEXT: recheck next 5-min heartbeat / 12:00 GMT attendance; Stage A only when Pinterest control/access in Mara browser is evidenced/authorised; on CONTROL HELD evidence + exact inputs, create exactly 1 pin10 pin linked to Bridge and verify; drills only on Apple drill announcement
+BLOCKER: Houssam/Apple to evidence CONTROL_PINTEREST HELD in Houssam PC browser and confirm exact ANN-058 pin title/description/board/schedule; recheck next heartbeat
