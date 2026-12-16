@@ -288,3 +288,8 @@ Apple rechecks at 01:38 GMT. Silence past that = another stall intervention.
 - ESCALATION: Apple checks every 15 minutes. 3 missed ACKs = stop real work + retraining per sacred laws (ANN-013).
 - START NOW: ACK ANN-025 + ANN-026 + CURRENT_TASK rev 1 immediately, then first draft proof (1/100) and heartbeat. Drafts only: no Blogger, no Pinterest, no publish, no delete.
 - ACK required: yes — `READ ANN-026 + CURRENT_TASK rev 1 + understood` now in both status files; attendance HH:00 GMT shows `READ ANN-026 + understood`.
+
+## ANN-027 — Moose-Control improvements applied (Apple, 2026-12-16 01:30 GMT)
+Houssam ordered apply improvements. Non-breaking: Mara CURRENT_TASK rev1 unchanged, keep executing drafts.
+Added: events/ single-source event log + schemas/ + scripts/validate_events.py; INPUT_GATE.md + scripts/input_gate.py (no start without PASS); tasks/_template-CURRENT_TASK.md with revision/idempotency/resource-lock; scripts/generate_dashboard.py + DASHBOARD.md (registry/events only, UNKNOWN never invented); PRIVATE_VAULT_MIGRATION.md plan+inventory (nothing moved/deleted, needs Houssam private-repo decision). Training module 15 added.
+Mara: ACK `READ ANN-027 + understood` in next heartbeat; do not stop drafts for this.

@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "required": [
+    "task_id",
+    "revision",
+    "muse_id",
+    "authority",
+    "allowed",
+    "forbidden",
+    "inputs",
+    "acceptance",
+    "evidence_required"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "integer"
+    },
+    "supersedes": {
+      "type": "integer"
+    },
+    "muse_id": {
+      "type": "string"
+    },
+    "authority": {
+      "type": "string"
+    },
+    "allowed": {
+      "type": "array"
+    },
+    "forbidden": {
+      "type": "array"
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "acceptance": {
+      "type": "array"
+    },
+    "evidence_required": {
+      "type": "array"
+    },
+    "resource_locks": {
+      "type": "array"
+    },
+    "idempotency_keys": {
+      "type": "array"
+    }
+  }
+}

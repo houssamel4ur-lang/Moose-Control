@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "event_id",
+    "ts_gmt",
+    "muse_id",
+    "type",
+    "summary"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "ts_gmt": {
+      "type": "string"
+    },
+    "muse_id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "attendance",
+        "ack",
+        "heartbeat",
+        "step_done",
+        "blocked",
+        "error",
+        "publish",
+        "schedule",
+        "verify",
+        "decision"
+      ]
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "integer"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "done": {
+      "type": "integer"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "blocker": {
+      "type": "string"
+    }
+  }
+}
