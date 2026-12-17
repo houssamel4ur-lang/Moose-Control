@@ -3726,3 +3726,14 @@ EVIDENCE previous heartbeat commits 0c9c2df (status) and f463d4b (WORK_STATUS) i
 CONTROL HELD (GitHub musemara verified)
 NEXT await Apple QC / next ANN-rev, recheck next 5-min heartbeat; attendance 21:00 GMT
 BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only
+
+
+HEARTBEAT 2026-12-17 20:52 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC; ANN-157/rev124 audit cancelled and not started; resume ANN-156/rev123 state, no new execution this run
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50, ES vault JPGs deleted 50/50
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), prior heartbeat commits 3dab4e9 (status 20:46 GMT) and bf006f1 (WORK_STATUS 20:47 GMT); attendance 20:00 GMT row present at 20:01 marked late, not duplicated
+CONTROL HELD (GitHub musemara verified in Mara own browser before editing)
+NEXT Apple QC / next ANN-rev, recheck next 5-min heartbeat; attendance 21:00 GMT
+BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only
