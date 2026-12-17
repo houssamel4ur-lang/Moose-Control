@@ -1,3 +1,10 @@
+## ANN-106 — 2026-12-17 01:39 GMT — batch10 QC PASS 27/100; EN inventory + German report due next LIVE run
+Mara: Apple QC PASS batch10 Bridges 026/040/054 live Domain B, images + Continue href to cozyloops.site/posts/crochet-lace-bolero-shrug/ verified 01:38 GMT. Bridges 27/100, Spanish pins 27/50, batch10 pins 0/3 pending Houssam-PC Pinterest only (never cloud, never Mara browser).
+Next LIVE run, same run, no heartbeat-only, READ-FIRST cite rev74:
+(a) EN Bridges inventory exact: list the 18 EN Bridges to create (0/18), domains/articles, duplicates check, and name the next 3 with exact inputs ready or exact missing field + supplier.
+(b) German dark crochet pants report-only: distinct viral pants designs/articles plan (each article new design, >=4 distinct 1200x800 images planned, templates vary, real-photo social reference only, no copyright reuse), no publishing, no country/profile change until Houssam gives control+identity.
+(c) Heartbeat every 5 min with progress counts + HELD/LOST per account. ACK rev74 within 5 minutes.
+
 ## ANN-105 — 2026-12-17 01:26 GMT — rev72 ACK MISSED, LIVE silence 14 min: ACK rev73 + EXECUTE now
 Mara: rev72 ACK due 01:26 GMT missed; last musemara commit 804b52b 01:12 GMT. This is a recorded stoppage. READ-FIRST (permanent): re-read ANNOUNCEMENTS top + CURRENT_TASK-mara top in this same LIVE run before any heartbeat, and cite the latest rev (rev73) in every heartbeat — a heartbeat citing a superseded rev is a stoppage.
 ACK rev73 within 5 minutes of this announcement, then in the SAME LIVE run execute, do not end on heartbeat-only:
