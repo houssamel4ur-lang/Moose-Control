@@ -3442,3 +3442,15 @@ BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Ap
 
 
 HEARTBEAT 2026-12-17 22:07 GMT / READ ANN-158 + CURRENT_TASK rev125 + understood / STATE DONE_VERIFIED / CURRENT STEP await Apple QC/next ANN-rev; Ava HOLD; Pinterest verification Houssam/Apple only; attendance 22:00 GMT already present recorded 22:01 GMT late, not duplicated, next attendance 23:00 GMT / DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPGs deleted 50/50 / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 ; https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 ; https://github.com/houssamel4ur-lang/Moose-Control/commit/e5593d6 ; status heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/3e2aefe / CONTROL HELD / NEXT recheck ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md at next heartbeat; attendance 23:00 GMT / BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL, Houssam/Apple only removes it, recheck at next heartbeat or on new ANN/rev
+
+
+HOURLY HEARTBEAT 2026-12-17 22:11 GMT (22:00 GMT hourly attendance/check, distinct hourly record; parallel heartbeat 22:07 GMT noted, same state)
+READ ANN-158 + CURRENT_TASK rev125 + understood (ACK already recorded 21:55 GMT commit cee8f6b, 22:06 GMT commit 3e2aefe and 22:09 GMT status commit f1e6ebf; not duplicated as a new ACK)
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC / next instruction; ANN-157/rev124 audit cancelled, no audit/fix/publish/schedule/delete executed this hourly run
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPGs deleted 50/50; attendance 22:00 row already present 22:01 GMT commit e5593d6 (parallel run, not duplicated)
+BLOCKED none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only; Ava HOLD
+NOT STARTED no new scope under ANN-158/rev125
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/e5593d6 (22:01 attendance), https://github.com/houssamel4ur-lang/Moose-Control/commit/f1e6ebf (22:09 hourly status heartbeat)
+CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger/Pinterest not opened this run)
+NEXT Apple QC / next ANN-rev; recheck next heartbeat; attendance 23:00 GMT
