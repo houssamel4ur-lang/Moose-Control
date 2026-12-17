@@ -84,3 +84,10 @@ Score rule: 6.5/10 today. 8/10 requires AT-01..AT-06 + AT-09 passing. 9/10 requi
 ## 6. Explicitly unproven (do not claim)
 
 PC auto-reopen by Mara; ACK SLA compliance; stall detection in production; duplicate prevention on live Pinterest actions; recovery after real browser loss. Each becomes proven only via its acceptance test evidence.
+
+## 7. Alignment with live rev77 rules (supersedes any conflict above)
+
+- ACK SLA is **5 minutes** (Law 12 / ANN-109), not 15. AT-01 threshold reads 5 min. LIVE heartbeat every 5 min; stall = no progress evidence for >10 min, not 60. AT-02 threshold reads <=10 min.
+- The PC auto-reopen drill does **not** cancel rev77 work: Mara's EN next batch (031/033/047) and batch-10 pins on Houssam-PC continue under ANN-109 rules. The drill is the acceptance gate for claiming PC control is proven and for scaling beyond the current batch plan.
+- Status files are the live ones: `status/MUSE-01-mara-gothic-pins.md` and `WORK_STATUS.md`. ACKs quote ANN/rev there.
+- Counts unchanged by rev78: Bridges 30/100, Spanish 27/50, English 3/18, Germany 1/1.
