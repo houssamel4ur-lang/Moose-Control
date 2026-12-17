@@ -2697,3 +2697,13 @@ EVIDENCE 071 https://gothcrochetboleroshrug.blogspot.com/2026/12/velvet-bell-sle
 CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger not opened as no Blogger work required; Pinterest not opened/Houssam-browser-only)
 NEXT await Apple QC / next ANN/rev; attendance 09:00 GMT due this run
 BLOCKER none for Bridges; pins BLOCKED_EXTERNAL Houssam-browser-only pin10/seraphinasloane, removed by Houssam in his browser, recheck after Apple QC/next ANN
+
+HEARTBEAT 2026-12-17 09:07 GMT
+READ ANN-127 + CURRENT_TASK rev95 + understood
+STATE DONE_VERIFIED
+CURRENT STEP 09:00 hourly run: ANN-127/rev95 ACK (status b50aaad + WORK_STATUS 1316f06) and rev95 FINAL EN bell-sleeve Bridges 071/073/087-EN DONE_VERIFIED (status eda3326 08:51 GMT + WORK_STATUS be5e459, plus parallel 09:00 GMT heartbeats in status + WORK_STATUS) were already live, so this run created/published/deleted nothing and did not duplicate ACK/Bridges; this run re-verified all 3 live exact titles/paragraphs/labels EN+bell-sleeve/Continue link on Domain B at 08:59-09:00 GMT, registered 09:00 attendance late at actual 09:01 GMT (ATTENDANCE commit aab8341, row verified live, no prior 09:00 row found), status heartbeat 09:04 GMT commit 4963331
+DONE/TOTAL Bridges 64/100; EN bell-sleeve 9/9; EN Bridges 27/27; rev95 Bridges 3/3; Domain B All 14/Published 14/Drafts 0; Spanish pins published+scheduled 27/50; batch10 pins 0/3; US/EN pins 0/50; EN blogs 5/6; Germany 1/1 done; vault 100/100
+EVIDENCE 071 https://gothcrochetboleroshrug.blogspot.com/2026/12/velvet-bell-sleeve-crochet-top-dark.html 073 https://gothcrochetboleroshrug.blogspot.com/2026/12/midnight-bell-sleeve-crochet-top-gothic.html 087 https://gothcrochetboleroshrug.blogspot.com/2026/12/flared-bell-sleeve-crochet-top-witchy.html (correct suffixes; 08:51 rows swapped 073/087 suffixes, corrected 09:00 rows + this row); attendance aab8341; status heartbeat 4963331
+CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger 6ur not opened this run as no publish step remained, prior rev95 run verified assigned 6ur/Domain B; Pinterest NOT opened in Mara browser, Houssam-browser-only)
+NEXT await Apple QC rev95 / next ANN/rev; next attendance 10:00 GMT
+BLOCKER none for Bridges; pins BLOCKED_EXTERNAL Houssam-browser-only (batch10 026/040/054-ES pins 0/3, EN/US pins 0/50 await Apple QC+go, removed pin10/seraphinasloane recheck after Apple QC/next ANN/rev); no STOP/PAUSE
