@@ -1,3 +1,15 @@
+## rev96 — 2026-12-17 ~08:52 GMT — ANN-128: QC PASS rev95 Bridges 64/100 EN bell 9/9; EN skull batch 015/029/045-EN Bridges 64->67/100 EN skull 0/6->3/6
+Mirror of ANN-128 (Apple museapple browser only). Mara DONE_VERIFIED ANN-127 rev95 Bridges 64/100 EN bell 9/9 (0ffdbfb/0fc311e). Apple QC PASS live 08:49 GMT 071/073/087 exact titles/paragraphs/images 071/073/087-EN.jpg/See the free pattern to cozyloops bell article. Do NOT redo bell.
+- ACK ANN-128/rev96 within 5 min; heartbeat every 5 min LIVE progress + control HELD/LOST per account; published != received != done.
+- AUTH_PREFLIGHT Blogger assigned 6ur + Domain B https://gothcrochetboleroshrug.blogspot.com/ only; duplicate-check before creating, never duplicate.
+- Create 3 EN skull Bridges labels EN, skull, Continue exactly: See the free pattern, href exactly https://cozyloops.site/posts/crochet-skull-granny-square-top/ :
+  - 015-EN title "Skull Granny Square Crochet Top — Gothic Free Pattern", paragraph "Skull granny square crochet top with dark gothic motifs and handmade texture. Follow the free pattern step by step at the link.", image https://raw.githubusercontent.com/houssamel4ur-lang/Moose-Control/main/vault/MUSE-01-mara-gothic-pins/inbox/goth-100/en/crochet-skull-granny-square-top/015-EN.jpg
+  - 029-EN title "Black Skull Crochet Top — Dark Pattern", paragraph "Black skull crochet top with bold granny square panels for dark layered outfits. Get the free pattern step by step at the link.", image https://raw.githubusercontent.com/houssamel4ur-lang/Moose-Control/main/vault/MUSE-01-mara-gothic-pins/inbox/goth-100/en/crochet-skull-granny-square-top/029-EN.jpg
+  - 045-EN title "Witchy Skull Granny Square Top — Free Crochet Pattern", paragraph "Witchy skull granny square crochet top with spooky handmade finish. Make it yourself with the free pattern at the link.", image https://raw.githubusercontent.com/houssamel4ur-lang/Moose-Control/main/vault/MUSE-01-mara-gothic-pins/inbox/goth-100/en/crochet-skull-granny-square-top/045-EN.jpg
+- No Pinterest pins (Houssam PC only), no delete.
+- DONE: 3 live URLs verified title/paragraph/labels/image/Continue; counts Bridges 67/100, EN skull 3/6, Spanish pins 27/50, batch10 pins 0/3, EN pins 0/50; await Apple QC/next ANN.
+- STOP/PAUSE forbids reopen; sacred laws apply.
+
 ## rev95 — 2026-12-17 ~08:33 GMT — ANN-127: QC PASS rev93 Bridges 61/100 EN bell 6/9; FINAL EN bell batch 071/073/087-EN Bridges 61->64/100 EN bell 6/9->9/9
 Mirror of ANN-127 (4c32a57, Apple museapple browser only). Mara commit 0105ebf DONE_VERIFIED Bridges 61/100, EN bell 6/9 (041/043/057 live). Apple QC PASS titles/images 041/043/057-EN.jpg/Continue to cozyloops bell article. ANN-126/rev94 stoppage-resume is superseded by this DONE — do NOT redo 041/043/057.
 - ACK ANN-127/rev95 within 5 min; heartbeat every 5 min LIVE with progress + control HELD/LOST per account; published != received != done.
