@@ -689,3 +689,11 @@ rev54 references ANN-084 (commit 7d1f8a7); ANN-084 governs verbatim. Mara ACK AN
 - Houssam: Mara told him GitHub disconnected/cut on her. ORDER Mara: session-first check EVERY available browser/profile you control for an existing signed-in musemara GitHub session; verify exact account shown; if GitHub tab disconnected/finished, reopen/recover it in your own browser/tab group; read latest ANN/CURRENT_TASK delta; ACK IMMEDIATELY with browser/profile checked, account shown, HELD/LOST/RECOVERING, silence cause and recovery evidence.
 - Also verify Blogger 6ur in your browser and Pinterest control ONLY on Houssam PC: seraphinasloane/oliviaquenby/avabenitt HELD/LOST/UNKNOWN; auto-reopen same profile/group if missing; never ask Houssam to log in before session-first evidence.
 - Then continue: Bridges 034/036/050-ES to 100/100; EN pins oliviaquenby exact ANN-149/150 to 50/50; vault metadata log, then delete 50 used Spanish JPGs only, verify vault50. 15-min compact heartbeat, max3 active, token economy delta only.
+
+
+## rev122 - 2026-12-17 19:38 GMT - ANN-155 Mara INCIDENT SOLUTION cloud/crochekschool DO NOT USE (Apple, museapple browser only)
+- ACK ANN-155/rev122 immediately; control HELD/LOST/UNKNOWN seraphinasloane/oliviaquenby/avabenitt.
+- Wrong cloud/crochekschool Pinterest task: DO NOT use/sign in/retry; no credentials; nothing created/scheduled/deleted there. Pinterest Houssam-PC only.
+- Session-first verify/recover exact oliviaquenby control in Houssam PC browser/tab group; auto-reopen if LOST, report immediately; no login ask before session-first proof.
+- Verify scheduled queue42 exact list + 073/087 scheduled/published/absent with pin IDs/URLs/slots before any retry; no duplicates/blind retry.
+- Then schedule only truly missing final-batch pins, exact ANN-149/150 inputs, 3/day, own Bridge each, to EN 50/50 queue50; report exact evidence for Apple QC. Bridges 100/100 QC PASS, ES pins 50/50 unchanged. 15-min heartbeat, immediate blocker/control-loss report, no delete/scaling/chat to Houssam.
