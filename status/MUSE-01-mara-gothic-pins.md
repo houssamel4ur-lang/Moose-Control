@@ -3747,3 +3747,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/43ff794 and h
 CONTROL HELD
 NEXT Recheck next 5-min heartbeat; attendance 21:00 GMT
 BLOCKER None in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only
+
+HEARTBEAT 2026-12-17 21:03 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP Awaiting Apple QC / next ANN-rev; ANN-157/rev124 Pinterest audit cancelled and not started; no new execution this run, Ava on hold, nothing published/scheduled/deleted
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPGs deleted 50/50
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), prior heartbeat commits 43ff794 (status 20:56 GMT) and 7eecd33 (WORK_STATUS 20:57 GMT)
+CONTROL HELD (GitHub musemara verified in Mara own browser before editing)
+NEXT Apple QC / next ANN-rev, recheck next 5-min heartbeat; 21:00 GMT attendance appended this run at actual time
+BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, recheck on explicit Apple instruction
