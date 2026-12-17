@@ -3609,3 +3609,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/e31b1d2 and h
 CONTROL HELD
 NEXT Parallel owner continues EN pins to 50/50 queue50; this run rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next heartbeat; register attendance at/after 20:00 GMT at actual time
 BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only pin10/seraphinasloane); removed by Houssam-browser parallel run or Apple instruction with complete inputs; recheck on new ANN/rev or parallel status update
+
+HEARTBEAT 2026-12-17 19:24 GMT
+READ ANN-154 + CURRENT_TASK rev121 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Mara 19:18 GMT scheduled heartbeat: ANN-154/rev121 already ACKed 19:12 GMT and parallel-owner heartbeats recorded 19:15 GMT (status) and 19:17 GMT (WORK_STATUS); no heartbeat for 19:18-19:25 GMT found before this entry; EN-pin step remains owned by the parallel Mara run, so this run creates/publishes/schedules/deletes nothing and does not open Pinterest
+DONE/TOTAL EN pins 36/50 queue36; Spanish pins 50/50; Bridges 97/100 (19:02 GMT entries; a 19:04 GMT attendance line claimed Bridges 100/100 - discrepancy UNKNOWN, not independently verified on Pinterest in this browser); EN blogs 5/6 as stated in ANN-154/rev121
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/42642f3 and https://github.com/houssamel4ur-lang/Moose-Control/commit/be988fc and attendance https://github.com/houssamel4ur-lang/Moose-Control/commit/c18dec3
+CONTROL HELD
+NEXT Parallel owner continues EN pins to 50/50 queue50 and reports verified pin IDs; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at the next heartbeat; attendance 20:00 GMT not due yet
+BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only); removed by the Houssam-browser parallel run or an Apple instruction with complete inputs; recheck on a new ANN/rev or parallel status update
