@@ -3273,3 +3273,13 @@ EVIDENCE: ANN-156 commit 092ffc5, CURRENT_TASK rev123 commit 41fd243, prior stat
 CONTROL HELD (GitHub musemara verified in Mara own browser)
 NEXT: explicit user authorisation decision on deletion step, Apple QC, recheck next heartbeat, attendance next 21:00 GMT
 BLOCKER: deletion step pending explicit user authorisation; Pinterest verification Houssam/Apple only
+
+UPDATE 2026-12-17 20:22 GMT — ANN-156/rev123 ES vault deletion DONE
+READ ANN-156 + CURRENT_TASK rev123 + understood
+Deleted exactly 50 ES vault JPGs under vault/MUSE-01-mara-gothic-pins/inbox/goth-100/es/ only (6 subfolders: 6+7+11+10+9+7=50; deletion preview listed 50 files, all *-ES.jpg). EN vault folder and INDEX.md kept untouched, verified live after deletion: goth-100 now shows only en + INDEX.md.
+EVIDENCE: deletion commit 5a7c37a (Mara ANN-156 rev123 delete 50 ES vault JPGs 20:18 GMT); ANN-156 commit 092ffc5; CURRENT_TASK rev123 commit 41fd243; status ACK commit 475e9a5; WORK_STATUS ACK commit 32895cd; status deletion-evidence commit e421239
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50, ES vault JPGs deleted 50/50
+STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_EXTERNAL Houssam-browser-only; no Pinterest/Blogger opened
+CONTROL HELD (GitHub musemara verified in Mara own browser)
+NEXT: Apple QC, recheck next heartbeat, attendance next 21:00 GMT
+BLOCKER: none for Mara-browser work; Pinterest verification Houssam/Apple only
