@@ -3621,3 +3621,13 @@ NEXT Parallel owner continues EN pins to 50/50 queue50 and reports verified pin 
 BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only); removed by the Houssam-browser parallel run or an Apple instruction with complete inputs; recheck on a new ANN/rev or parallel status update
 
 - HEARTBEAT 2026-12-17 19:26 GMT ACK ANN-154 rev121 (latest) EN pins 42/50 queue42 IDs 013 4130645412715936896, 027 4130649798012156992, 041 4130654161363997376, 043 4130658425157760000, 057 4130662800556469248, 071 4130667506498448384; final batch EXECUTING.
+
+HEARTBEAT 2026-12-17 19:31 GMT
+READ ANN-154 + CURRENT_TASK rev121 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Mara 19:23 GMT scheduled heartbeat (actual run from about 19:28 GMT): no ANN/rev beyond ANN-154/rev121 found; parallel Mara owner recorded EN pins 42/50 queue42 at 19:26 GMT, superseding 36/50 queue36 in the 19:24/19:25 GMT heartbeats; EN-pin step remains parallel-owned, so this run creates/publishes/schedules/deletes nothing and does not open Blogger/Pinterest
+DONE/TOTAL EN pins 42/50 queue42 (latest parallel 19:26 GMT entries); Spanish pins 50/50; Bridges 97/100 (19:02 GMT entries; a 19:04 GMT attendance line claimed Bridges 100/100 - discrepancy UNKNOWN, not independently verified on Pinterest in this browser); EN blogs 5/6 as stated in ANN-154/rev121
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/7af6d8d and https://github.com/houssamel4ur-lang/Moose-Control/commit/7649c00; attendance 19:00 GMT row already present, recorded late at 19:11 GMT, https://github.com/houssamel4ur-lang/Moose-Control/commit/c18dec3
+CONTROL HELD
+NEXT Parallel owner continues EN pins to 50/50 queue50 and reports verified pin IDs; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at the next heartbeat; attendance 20:00 GMT not due yet
+BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only pin10/seraphinasloane); removed by the Houssam-browser parallel run or an Apple instruction with complete inputs; recheck on a new ANN/rev or parallel status update
