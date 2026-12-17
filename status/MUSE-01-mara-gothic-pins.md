@@ -3643,3 +3643,5 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/aa406a4 and 
 CONTROL HELD
 NEXT: Houssam-browser owner verifies 073/087-EN outcome and correct oliviaquenby session before any retry; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next heartbeat, attendance 20:00 GMT
 BLOCKER: Pinterest final EN batch BLOCKED_EXTERNAL Houssam-browser-only, wrong account crochekschool shown not oliviaquenby; removed by Houssam-browser owner verifying 073/087 and restoring correct session; recheck at next heartbeat / 20:00 GMT attendance
+
+- DONE_VERIFIED 2026-12-17 19:52 GMT ACK ANN-154 rev121 (latest) EN pins 50/50 queue50 final IDs 073 4130674216511866688, 087 4130687972821565184, 015 4130692586455299008, 029 4130699892632235008, 045 4130704473985716992, 059 4130709201068114304, 075 4130714074445116352, 089 4130719069861880640. Spanish50/50 Bridges100/100. NEXT ANN-148 vault ES deletion + Apple QC. Attendance 20:00 when due actual.
