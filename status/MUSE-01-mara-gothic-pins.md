@@ -3130,3 +3130,13 @@ EVIDENCE 059 https://gothcrochetboleroshrug.blogspot.com/2026/12/dark-skull-gran
 CONTROL HELD (GitHub musemara + Blogger assigned 6ur/Domain B in Mara own browser; Pinterest NOT opened)
 NEXT Apple QC / correction ANN for 073+087 image inputs; next attendance 10:00 GMT
 BLOCKER UNKNOWN exact replacement images: rev97 image files 073-EN.jpg and 087-EN.jpg do NOT exist in vault folder crochet-skull-granny-square-top (present: 015/029/045/059/075/089-EN.jpg only, GitHub 404 verified for 073); no guessing/replacement made; pins BLOCKED_EXTERNAL Houssam-browser-only; no STOP/PAUSE
+
+HEARTBEAT 2026-12-17 09:36 GMT
+READ ANN-129 + CURRENT_TASK rev97 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP no new ANN/rev beyond ANN-129/rev97; prior parallel heartbeat 09:32 GMT status / 09:33 GMT WORK_STATUS already recorded rev97 outcome, so no duplicate publish/pin step this run; 059 verified exact, 073+087 live with BROKEN images, replacements UNKNOWN pending Apple QC/correction, no guessing/replacement/deletion/repurpose
+DONE/TOTAL Bridges 68/100 verified-exact (70/100 published); EN bell 9/9; EN skull 4/6 verified-exact (6/6 published); rev97 Bridges 1/3 verified-exact, 3/3 published; Domain B 20/20/0; Spanish pins 27/50; batch10 pins 0/3; EN pins 0/50; EN blogs 5/6; vault 100/100; attendance 09:00 GMT recorded 09:01 late aab8341, next 10:00 GMT
+EVIDENCE ANN-129 https://github.com/houssamel4ur-lang/Moose-Control/commit/471bc80 ; CURRENT_TASK rev97 https://github.com/houssamel4ur-lang/Moose-Control/commit/23eb387 ; prior status https://github.com/houssamel4ur-lang/Moose-Control/commit/54bf866 ; prior WORK_STATUS https://github.com/houssamel4ur-lang/Moose-Control/commit/5bb0591 ; 059 https://gothcrochetboleroshrug.blogspot.com/2026/12/dark-skull-granny-square-top-free.html
+CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger/Pinterest NOT opened this run)
+NEXT await Apple QC / correction ANN for 073+087 exact image inputs; recheck ANNOUNCEMENTS/CURRENT_TASK next 5-min run; next attendance 10:00 GMT
+BLOCKER UNKNOWN exact replacement images: vault crochet-skull-granny-square-top lacks 073-EN.jpg and 087-EN.jpg, Apple QC/correction removes it, recheck next run; pins BLOCKED_EXTERNAL Houssam-browser-only pin10/seraphinasloane
