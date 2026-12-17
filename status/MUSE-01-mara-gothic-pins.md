@@ -3566,3 +3566,6 @@ EVIDENCE trigger Houssam 17:53 GMT kml lmahama dial ava shared de.pinterest.com/
 CONTROL GitHub HELD musemara, Pinterest avabenitt HELD read-only
 NEXT Apple explicit Ava architecture/setup order with exact profile/bio/website/language, board names/descriptions, pin images/links/titles/descriptions/tags/schedule + QC gate, or Apple relay Houssam inputs; then execute Houssam-PC only and verify/record
 BLOCKER Apple HOLD + missing exact inputs (Houssam direct complete-Ava vs Apple HOLD/missing inputs; chat trigger is not Apple order, inputs cannot be guessed), recheck next heartbeat/18:00 attendance
+
+- HEARTBEAT 2026-12-17 18:00 GMT ACK ANN-153 rev120 (latest refreshed) EN pins 6/50 queue6 IDs 001 4130471220150599104, 003 4130476048868045440, 017 4130481806775991616, 031 4130485659830617152, 033 4130489526375252864, 047 4130493418319981952 slots 18-19/12; continuing 7-12 EXECUTING.
+- ACK correction 18:00 GMT: latest refreshed ANN-154 rev121 (supersedes ANN-153 rev120 above).
