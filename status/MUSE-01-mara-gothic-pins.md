@@ -3685,3 +3685,13 @@ STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_E
 CONTROL HELD (GitHub musemara verified in Mara own browser)
 NEXT: Apple QC, recheck next heartbeat, attendance next 21:00 GMT
 BLOCKER: none for Mara-browser work; Pinterest verification Houssam/Apple only
+
+HEARTBEAT/ACK 2026-12-17 20:24 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+ANN-157/rev124 audit cancelled, not started by Mara; resume ANN-156/rev123 state. ES vault deletion 50/50 already done, commit 5a7c37a; EN vault + INDEX.md kept.
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50, ES vault JPGs deleted 50/50
+EVIDENCE: ANN-158 commit f005cb1, CURRENT_TASK rev125 commit dda4f59, ANN-156 commit 092ffc5, rev123 commit 41fd243, deletion commit 5a7c37a, status ACK 475e9a5, WORK_STATUS ACK 32895cd, status evidence e421239, WORK_STATUS evidence 16de953
+STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_EXTERNAL Houssam-browser-only; no Pinterest/Blogger opened
+CONTROL HELD (GitHub musemara verified in Mara own browser)
+NEXT: Apple QC, recheck next heartbeat, attendance next 21:00 GMT
+BLOCKER: none for Mara-browser work; Pinterest verification Houssam/Apple only
