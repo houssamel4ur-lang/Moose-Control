@@ -3121,3 +3121,12 @@ EVIDENCE ANN-129 471bc80 ; CURRENT_TASK rev97 23eb387 ; prior heartbeats status 
 CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger/Pinterest NOT opened yet this step)
 NEXT AUTH_PREFLIGHT + duplicate-check, then create/verify 059/073/087-EN exactly; next attendance 10:00 GMT
 BLOCKER none for Bridges yet; pins BLOCKED_EXTERNAL Houssam-browser-only; no STOP/PAUSE
+HEARTBEAT 2026-12-17 09:32 GMT
+READ ANN-129 + CURRENT_TASK rev97 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP AUTH_PREFLIGHT PASS (Blogger assigned 6ur active, Domain B selected, All 17/Published 17/Draft 0, no duplicate titles); created/published 059/073/087-EN exactly as rev97 titles/paragraphs/labels EN,skull/Continue href; live verify: 059 image loads, 073+087 images BROKEN
+DONE/TOTAL Bridges 68/100 verified-exact (70/100 published); EN bell 9/9; EN skull 4/6 verified-exact (6/6 published); rev97 Bridges 1/3 verified-exact, 3/3 published; Domain B All 20/Published 20/Draft 0; Spanish pins 27/50; batch10 pins 0/3; EN pins 0/50; EN blogs 5/6; Germany blog 1/1; vault 100/100; attendance 09:01 GMT late aab8341 (for 09:00)
+EVIDENCE 059 https://gothcrochetboleroshrug.blogspot.com/2026/12/dark-skull-granny-square-top-free.html 073 https://gothcrochetboleroshrug.blogspot.com/2026/12/gothic-granny-square-top-handmade.html 087 https://gothcrochetboleroshrug.blogspot.com/2026/12/spooky-skull-crochet-top-free-gothic.html ; Continue https://cozyloops.site/posts/crochet-skull-granny-square-top/
+CONTROL HELD (GitHub musemara + Blogger assigned 6ur/Domain B in Mara own browser; Pinterest NOT opened)
+NEXT Apple QC / correction ANN for 073+087 image inputs; next attendance 10:00 GMT
+BLOCKER UNKNOWN exact replacement images: rev97 image files 073-EN.jpg and 087-EN.jpg do NOT exist in vault folder crochet-skull-granny-square-top (present: 015/029/045/059/075/089-EN.jpg only, GitHub 404 verified for 073); no guessing/replacement made; pins BLOCKED_EXTERNAL Houssam-browser-only; no STOP/PAUSE
