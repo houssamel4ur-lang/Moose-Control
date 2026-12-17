@@ -3293,3 +3293,13 @@ STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_E
 CONTROL HELD (GitHub musemara verified in Mara own browser)
 NEXT: Apple QC, recheck next heartbeat, attendance next 21:00 GMT
 BLOCKER: none for Mara-browser work; Pinterest verification Houssam/Apple only
+
+HEARTBEAT 2026-12-17 20:36 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP No new ANN/rev beyond ANN-158/rev125; ANN-157/rev124 audit cancelled and not started, resume ANN-156/rev123 state awaiting Apple QC; no Pinterest/Blogger opened, nothing created/published/scheduled/deleted by this run
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50, ES vault JPGs deleted 50/50
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), status heartbeat commit 2289a24 20:34 GMT, prior WORK_STATUS commit 52c5c14 20:26 GMT
+CONTROL HELD (GitHub musemara verified in Mara own browser before editing)
+NEXT Apple QC, recheck next heartbeat for new ANN/rev, attendance next 21:00 GMT
+BLOCKER none for Mara-browser work; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, recheck at Apple QC/next heartbeat
