@@ -3633,3 +3633,13 @@ NEXT Parallel owner continues EN pins to 50/50 queue50 and reports verified pin 
 BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only pin10/seraphinasloane); removed by the Houssam-browser parallel run or an Apple instruction with complete inputs; recheck on a new ANN/rev or parallel status update
 
 - INCIDENT 2026-12-17 19:32 GMT ACK ANN-154 rev121: Pinterest task moved to cloud, wrong account crochekschool, sign-in card shown — DO NOT use. Final EN batch PAUSED. EN42/50 queue42 confirmed. Verify queue42 + 073/087 outcome UNKNOWN before any retry; do not retry blind.
+
+HEARTBEAT 2026-12-17 19:47 GMT
+READ ANN-154 + CURRENT_TASK rev121 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: final EN pins paused awaiting correct oliviaquenby session + verify 073/087-EN outcome UNKNOWN before any retry; remaining pins 43-50 are 073/087/015/029/045/059/075/089-EN
+DONE/TOTAL: EN pins 42/50 queue42, Spanish pins 50/50, Bridges discrepancy 97/100 vs 100/100 UNKNOWN, EN blogs 5/6
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/aa406a4 and https://github.com/houssamel4ur-lang/Moose-Control/commit/0ec80a9 and https://github.com/houssamel4ur-lang/Moose-Control/commit/6de89f3 and https://github.com/houssamel4ur-lang/Moose-Control/commit/52706f6 and https://github.com/houssamel4ur-lang/Moose-Control/commit/0cbfacd and attendance https://github.com/houssamel4ur-lang/Moose-Control/commit/c18dec3
+CONTROL HELD
+NEXT: Houssam-browser owner verifies 073/087-EN outcome and correct oliviaquenby session before any retry; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next heartbeat, attendance 20:00 GMT
+BLOCKER: Pinterest final EN batch BLOCKED_EXTERNAL Houssam-browser-only, wrong account crochekschool shown not oliviaquenby; removed by Houssam-browser owner verifying 073/087 and restoring correct session; recheck at next heartbeat / 20:00 GMT attendance
