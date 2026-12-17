@@ -3524,3 +3524,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/a3d928c9b3b1c
 CONTROL HELD (GitHub musemara verified 15:44 GMT in Mara own browser)
 NEXT Apple QC/order for remaining 3 Bridges / English-pin order (oliviaquenby setup QC + exact EN pin inputs/boards/bio from Apple); Mara heartbeat recheck next cycle; attendance 16:00 GMT
 BLOCKER Remaining 3 Bridges identity UNKNOWN and English pins await Apple QC/order with exact inputs, removed by Apple next ANN/rev, recheck next cycle or on new ANN/rev; nothing created/published/scheduled/deleted this run apart from GitHub heartbeats
+
+
+HEARTBEAT 2026-12-17 15:50 GMT
+READ ANN-147 + CURRENT_TASK rev115 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP ANN-147/rev115 seen on final refresh this run (supersedes ANN-146/rev114): Spanish 50/50 QC ACCEPTED by Apple; NEXT1 remaining-3 Bridges report-only identification from live mapping/ANN-086, NEXT2 EN setup QC report only, schedule nothing, no EN pins until explicit Apple order; Pinterest/Houssam-PC evidence not opened in Mara own browser this bounded run, identity of remaining 3 UNKNOWN to this run, nothing scheduled/created/published/deleted
+DONE/TOTAL Bridges 97/100 done, 3 blocked/UNKNOWN identity; Spanish pins 50/50 done QC accepted; English pins 0/50 not started, schedule nothing; EN blogs 5/6; vault 100/100; queue 46 (repo-evidence only)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/dba067f34eaa455efc4a261f41d5a582d30cabca (status 15:47 GMT) + https://github.com/houssamel4ur-lang/Moose-Control/commit/050d9f72b81e745245612b8b42bc9d61db5ba911 (WORK_STATUS 15:48 GMT) + https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-147) + https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev115)
+CONTROL HELD (GitHub musemara verified 15:44 GMT in Mara own browser)
+NEXT Report-only remaining-3 identification and EN setup QC evidence per ANN-147/rev115 (Houssam-PC/Pinterest route), then explicit Apple order before any EN pin scheduling; Mara attendance 16:00 GMT
+BLOCKER Remaining-3 identity UNKNOWN to this run and EN setup evidence is Houssam-PC/Pinterest-only, removed by report-only identification/QC evidence plus explicit Apple order, recheck next cycle or on new ANN/rev
