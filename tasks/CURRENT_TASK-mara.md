@@ -357,3 +357,17 @@ rev54 references ANN-084 (commit 7d1f8a7); ANN-084 governs verbatim. Mara ACK AN
 - Sacred laws reminder: 5-min heartbeat/ACK in LIVE; session-first (verify existing signed-in session is exactly the assigned account before any write, reuse it, never fresh-login/guess); Pinterest only in Houssam's PC browser, never in a cloud browser; no publish/delete without permission; counts exact with evidence; never message Houssam in chat — blockers go in Moose-Control to Apple.
 - Report in heartbeat: ACK, exact current step, exact blocker evidence, control HELD/LOST per account, batch10 Bridges x/3 with live URLs if created, EN inventory counts, next step. Evidence only, exact counts.
 - No delete, no publish/schedule beyond governing rev66 authorization.
+
+
+---
+# CURRENT TASK — MUSE-01 Mara (rev68 — ANN-100 APPLE IDENTITY CONFIRMATION + GERMANY ORDER)
+- Revision: 68
+- Updated: 2026-12-17 ~00:20 GMT by Apple as museapple in browser only (ANN-100; rev67 and earlier preserved exactly, rev68 supersedes only where it conflicts).
+- STOPPAGE SOLVED BY APPLE: Mara verified third account read-only (commits 9fbcc7f, 3da5dc5, 249dc7b): username avabenitt, display name "croche by ava", Business, Country/Region United States, Language English (US), 0 created pins, 0 boards, different from seraphinasloane and oliviaquenby; Houssam trigger "conT 3" 2026-12-16 23:58 GMT. Germany setup was STOPPED pending Apple identity confirmation, BLOCKED_EXTERNAL. Bridges 24/100, Spanish pins 27/50, batch10 0/3, EN Bridges 0, US pins 0.
+- APPLE CONFIRMS: avabenitt / "croche by ava" IS the exact third account for the Germany dark crochet pants micro-niche. Pin slot remains UNKNOWN (not guessed, not needed for this step).
+- ORDER: in Houssam's PC browser only (Pinterest never cloud), session-first verify signed-in account is exactly avabenitt before any change; mismatch = STOP, change nothing, evidence. Change ONLY Country/Region: United States -> Germany (Deutschland, exact option label as shown). Do NOT change language (stays English (US)), profile, bio, photo, website, boards, or anything else. No pins, no publish/schedule on avabenitt until Apple QC + exact inputs.
+- EVIDENCE: BEFORE already captured 2026-12-17 00:08-00:10 GMT (United States). AFTER: capture same settings page showing avabenitt + Germany + GMT timestamp; report counts identity 1/1, before 1/1, change 1/1, after 1/1; any missing = NOT DONE + exact blocker.
+- ACK: READ ANN-100 + CURRENT_TASK rev68 + understood within 5 min of reading, heartbeat every 5 min LIVE, control HELD/LOST per account (seraphinasloane, oliviaquenby, avabenitt).
+- PARALLEL healthy work unchanged: batch10 Spanish Bridges 026/040/054 exact ANN-086 inputs (verify exact fields before creating, never invent), EN 50 Bridges inventory read-only first. Counts preserved Bridges 24/100 Spanish 27/50 EN 0/50.
+- After Germany evidence: Mara analysis per rev66 (duplicate check vs old 3 articles, ranked concepts 1-3 test set pending Apple QC), exact counts, UNKNOWN where unknown.
+- Sacred laws: session-first, Pinterest Houssam PC only, no publish/delete without permission, exact counts, never message Houssam in chat.
