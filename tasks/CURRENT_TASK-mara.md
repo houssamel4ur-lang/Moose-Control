@@ -1,3 +1,6 @@
+## rev74 — 2026-12-17 01:39 GMT — ANN-106: batch10 QC PASS, EN + German due
+Mirror of ANN-106. ACK rev74 within 5 min, READ-FIRST cite rev74. Bridges 27/100, Spanish 27/50, batch10 Bridges 3/3 QC PASS, batch10 pins 0/3 Houssam-PC only, EN Bridges 0/18, EN pins 0/50, Germany 1/1. Next LIVE run same run: EN 18 inventory + next 3 exact inputs/missing field; German dark crochet pants report-only distinct designs. Heartbeat 5 min progress + HELD/LOST. No heartbeat-only.
+
 ## rev73 — 2026-12-17 01:26 GMT — ANN-105: rev72 ACK missed, execute now
 Mirror of ANN-105. ACK rev73 within 5 min. READ-FIRST every run, cite rev73. Same LIVE run: batch10 Bridges 026/040/054 create/publish with live URLs (24/100 -> 27/100) or exact missing field + supplier; AND EN Bridges inventory 0/18 with next 3; AND German dark crochet pants report-only. Heartbeat 5 min with progress counts + HELD/LOST. No heartbeat-only run. Counts: Bridges 24/100, Spanish 27/50, batch10 0/3, EN Bridges 0/18, EN pins 0/50, Germany 1/1 QC PASS.
 
