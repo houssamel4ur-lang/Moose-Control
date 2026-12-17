@@ -3665,3 +3665,13 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/4d1d049 (ANN
 CONTROL HELD: GitHub musemara verified from account menu in Mara own browser before edits, only musemara used, no credentials/codes entered; Blogger/Google NOT opened; Pinterest NOT opened; nothing published/scheduled/deleted/spent by this run
 NEXT: Apple QC of recorded EN 50/50 + Spanish 50/50 + Bridges 100/100 and next ANN/revision with exact inputs; ANN-148 vault ES deletion only under explicit instruction with complete inputs
 BLOCKER: Pinterest access/verification BLOCKED_EXTERNAL in Mara browser, Apple/Houssam in Houssam PC/browser can clear/confirm; no other blocker for GitHub reporting
+
+HEARTBEAT/ACK 2026-12-17 20:12 GMT
+READ ANN-156 + CURRENT_TASK rev123 + understood
+STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_EXTERNAL Houssam-browser-only
+CURRENT STEP: ACK ANN-156/rev123 first; deletion step BLOCKED pending explicit user authorisation after safety check, not attempted in this run; no Pinterest/Blogger opened
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50
+EVIDENCE: ANN-156 commit 092ffc5, CURRENT_TASK rev123 commit 41fd243, prior status heartbeat 20:03 GMT commit 120d45b, prior WORK_STATUS heartbeat labelled 20:05 GMT commit 9ada172
+CONTROL HELD (GitHub musemara verified in Mara own browser)
+NEXT: explicit user authorisation decision on deletion step, Apple QC, recheck next heartbeat, attendance next 21:00 GMT
+BLOCKER: deletion step pending explicit user authorisation; Pinterest verification Houssam/Apple only
