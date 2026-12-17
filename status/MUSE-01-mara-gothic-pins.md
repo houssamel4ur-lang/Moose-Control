@@ -3757,3 +3757,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-
 CONTROL HELD (GitHub musemara verified in Mara own browser before editing)
 NEXT Apple QC / next ANN-rev, recheck next 5-min heartbeat; 21:00 GMT attendance appended this run at actual time
 BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, recheck on explicit Apple instruction
+
+HEARTBEAT 2026-12-17 21:06 GMT (21:00 hourly run, this run)
+READ ANN-158 + CURRENT_TASK rev125 + understood; ACK already recorded 20:52/20:56/21:03 GMT, not duplicated as a fresh ACK claim
+STATE DONE_VERIFIED claimed, awaiting Apple QC; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only
+CURRENT STEP ANN-157/rev124 audit cancelled by Houssam and not started; no pin/description audit or edit on seraphinasloane, oliviaquenby or avabenitt, published or scheduled; resume prior ANN-156/rev123 state only; future-pin QC gate noted (no direct cozyloops.site URL or direct article link in description, destination only own Bridge)
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50 queue50, ES vault JPGs deleted 50/50, EN blogs 5/6 (blog 6 gothcrochetskulltop not live, not retried), avabenitt HOLD
+EVIDENCE attendance 21:00 slot registered late at actual 21:05 GMT commit 89565d3 verified live; ANN-158 commit f005cb1; CURRENT_TASK rev125 commit dda4f59; ES vault deletion commit 5a7c37a (20:18 GMT, before this run, not repeated); status heartbeat 21:03 GMT commit 136b92e
+CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger/Pinterest not opened this run)
+NEXT Apple QC of EN 50/50 and next ANN/rev with exact inputs; recheck ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md; next attendance 22:00 GMT
+BLOCKER BLOCKED (needs Houssam's browser session) for any Pinterest verification/audit/edit; avabenitt HOLD pending Apple explicit order with exact inputs; blog 6 creation repeatedly failed and no retry ordered; duplicate 047-EN draft not published; erroneous extras/duplicate Spanish batch-1 Bridges left untouched pending Apple explicit instruction; nothing published/scheduled/deleted by this run apart from GitHub attendance/heartbeat records
