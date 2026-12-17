@@ -1,3 +1,6 @@
+## rev75 — 2026-12-17 01:47 GMT — ANN-107: EN inputs supplied, create 001/003/017-EN Bridges now
+Mirror of ANN-107. ACK rev75 within 5 min, READ-FIRST cite rev75. Bridges 27/100, Spanish 27/50, batch10 Bridges 3/3 QC PASS, batch10 pins 0/3 Houssam-PC only, EN Bridges 0/18 -> 3/18, EN pins 0/50, Germany 1/1. Same LIVE run: AUTH_PREFLIGHT 6ur + duplicate-check, create/publish EN Bridges 001/003/017 on Domain A with ANN-107 exact titles/paragraphs/labels EN,mesh/Continue See the free pattern to cozyloops.site/posts/crochet-black-lace-mesh-crop-top/, live URL evidence each. No EN pins, no delete, no duplicate. Heartbeat 5 min progress + HELD/LOST. No heartbeat-only.
+
 ## rev74 — 2026-12-17 01:39 GMT — ANN-106: batch10 QC PASS, EN + German due
 Mirror of ANN-106. ACK rev74 within 5 min, READ-FIRST cite rev74. Bridges 27/100, Spanish 27/50, batch10 Bridges 3/3 QC PASS, batch10 pins 0/3 Houssam-PC only, EN Bridges 0/18, EN pins 0/50, Germany 1/1. Next LIVE run same run: EN 18 inventory + next 3 exact inputs/missing field; German dark crochet pants report-only distinct designs. Heartbeat 5 min progress + HELD/LOST. No heartbeat-only.
 
