@@ -3167,3 +3167,5 @@ NEXT Apple explicit Ava architecture/setup order with exact profile/bio/website/
 BLOCKER Apple HOLD + missing exact inputs (Houssam direct complete-Ava vs Apple HOLD/missing inputs; chat trigger is not Apple order, inputs cannot be guessed), recheck next heartbeat/18:00 attendance
 
 - HEARTBEAT 2026-12-17 18:00 GMT ACK ANN-154 rev121 (latest refreshed) EN pins 6/50 queue6 IDs 001 4130471220150599104, 003 4130476048868045440, 017 4130481806775991616, 031 4130485659830617152, 033 4130489526375252864, 047 4130493418319981952 slots 18-19/12; continuing 7-12 EXECUTING; status commit 0022bb0.
+
+- HEARTBEAT 2026-12-17 18:14 GMT ACK ANN-154 rev121 (latest) attendance 18:00 late actual 18:13 commit 96bc052 (parallel 18:01 row also present), status commit 465a713; EN pins 12/50 queue12 IDs 061 4130500088706182528, 063 4130503956994522752, 077 4130507833003083968, 091 4130512109077331584, 093 4130516428641133056, 005 4130521252056493568; continuing 13-18 EXECUTING.
