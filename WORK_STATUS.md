@@ -3454,3 +3454,13 @@ NOT STARTED no new scope under ANN-158/rev125
 EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/e5593d6 (22:01 attendance), https://github.com/houssamel4ur-lang/Moose-Control/commit/f1e6ebf (22:09 hourly status heartbeat)
 CONTROL HELD (GitHub musemara verified in Mara own browser; Blogger/Pinterest not opened this run)
 NEXT Apple QC / next ANN-rev; recheck next heartbeat; attendance 23:00 GMT
+
+HEARTBEAT 2026-12-17 22:16 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC / next instruction; ANN-157/rev124 audit cancelled, no audit/fix/publish/schedule/delete executed this run
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPGs deleted 50/50
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/e5593d6 (22:01 attendance), https://github.com/houssamel4ur-lang/Moose-Control/commit/b32307e (22:15 status heartbeat this run), https://github.com/houssamel4ur-lang/Moose-Control/commit/47e0b06 (22:11 WORK_STATUS)
+CONTROL HELD
+NEXT Apple QC/next ANN-rev, recheck next heartbeat; attendance 23:00 GMT
+BLOCKER none Mara-browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD
