@@ -3231,3 +3231,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/6de89f3 (stat
 CONTROL HELD
 NEXT Parallel owner verifies queue42 + 073/087 outcome in Houssam's browser before any retry and does not use crochekschool; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at the next heartbeat; attendance 20:00 GMT not due yet
 BLOCKER Pinterest pin steps BLOCKED_EXTERNAL in this browser (Houssam-browser-only pin10/seraphinasloane) and final EN batch paused pending verification of queue42 + 073/087 outcome; removed by the Houssam-browser parallel run or an Apple instruction with complete inputs; recheck on a new ANN/rev or parallel status update
+
+HEARTBEAT 2026-12-17 19:50 GMT
+READ ANN-154 + CURRENT_TASK rev121 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: final EN pins paused awaiting correct oliviaquenby session + verify 073/087-EN outcome UNKNOWN before any retry; remaining pins 43-50 are 073/087/015/029/045/059/075/089-EN
+DONE/TOTAL: EN pins 42/50 queue42, Spanish pins 50/50, Bridges discrepancy 97/100 vs 100/100 UNKNOWN, EN blogs 5/6
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/aa406a4 and https://github.com/houssamel4ur-lang/Moose-Control/commit/0ec80a9 and https://github.com/houssamel4ur-lang/Moose-Control/commit/a0973ee (status heartbeat 19:47 GMT this run) and https://github.com/houssamel4ur-lang/Moose-Control/commit/52706f6 and https://github.com/houssamel4ur-lang/Moose-Control/commit/0cbfacd and attendance https://github.com/houssamel4ur-lang/Moose-Control/commit/c18dec3
+CONTROL HELD
+NEXT: Houssam-browser owner verifies 073/087-EN outcome and correct oliviaquenby session before any retry; Mara rechecks ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next heartbeat, attendance 20:00 GMT
+BLOCKER: Pinterest final EN batch BLOCKED_EXTERNAL Houssam-browser-only, wrong account crochekschool shown not oliviaquenby; removed by Houssam-browser owner verifying 073/087 and restoring correct session; recheck at next heartbeat / 20:00 GMT attendance
