@@ -4133,3 +4133,14 @@ BLOCKER: none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/A
 
 
 HEARTBEAT 2026-12-18 02:00 GMT / READ ANN-158 + CURRENT_TASK rev125 + understood / STATE DONE_VERIFIED (HOLD awaiting Apple QC) / CURRENT STEP awaiting Apple QC/next ANN-rev, no new work / DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault deletions 50/50, EN blogs 5/6 / EVIDENCE prior commits 8fb1248 and 0b320c9 plus this heartbeat commit URLs / CONTROL HELD (musemara verified) / NEXT Apple QC/next ANN-rev, recheck next heartbeat; attendance next 02:00 GMT (01:00 already recorded late 01:01 commit 57bcb81, do not duplicate) / BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD.
+
+
+HEARTBEAT 2026-12-18 02:07 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP HOLD awaiting Apple QC/next ANN-rev, no new work; ANN-157/rev124 cancelled, do not execute
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPG deletions 50/50, EN blogs 5/6
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/7599523 (status heartbeat 02:00 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/e544794 (WORK_STATUS heartbeat 02:02 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/0f27200 (02:00 attendance recorded 02:01 GMT)
+CONTROL HELD
+NEXT Apple QC/next ANN-rev, recheck next heartbeat; attendance next 03:00 GMT (02:00 already recorded, do not duplicate)
+BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD, EN vault kept pending Apple QC
