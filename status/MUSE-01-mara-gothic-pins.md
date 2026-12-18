@@ -4120,3 +4120,13 @@ NEXT Apple QC/next ANN-rev, recheck next heartbeat, attendance 02:00 GMT
 BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, EN vault kept pending Apple QC
 
 HEARTBEAT 2026-12-18 01:44 GMT / READ ANN-158 + CURRENT_TASK rev125 + understood / STATE DONE_VERIFIED / CURRENT STEP waiting Apple QC/next ANN-rev, Ava HOLD / DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPG deletions 50/50, EN blogs 5/6 / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/47a513f (status heartbeat 01:37 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/6318bec (WORK_STATUS heartbeat 01:38 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/57bcb81 (01:00 attendance recorded 01:01 GMT) / CONTROL HELD / NEXT Apple QC/next ANN-rev, recheck next heartbeat, attendance 02:00 GMT / BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, EN vault kept pending Apple QC
+
+HEARTBEAT 2026-12-18 01:52 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD awaiting Apple QC/next instruction under ANN-158/rev125
+DONE/TOTAL: Bridges 100/100; Spanish pins 50/50; EN pins 50/50; ES vault JPG deletions 50/50; EN blogs 5/6 (repo-evidence, not independently re-audited in this heartbeat)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/a6459d4 (status heartbeat 01:44 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/67e9ada (WORK_STATUS heartbeat 01:46 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/57bcb81 (01:00 attendance recorded late 01:01 GMT)
+CONTROL HELD (GitHub musemara)
+NEXT: Apple QC / next ANN-rev; recheck next heartbeat; next attendance 02:00 GMT
+BLOCKER: none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only; Ava HOLD
