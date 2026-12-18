@@ -4827,3 +4827,12 @@ EVIDENCE: status heartbeat 18:05 GMT https://github.com/houssamel4ur-lang/Moose-
 CONTROL HELD (GitHub musemara verified)
 NEXT: Apple QC/next ANN-rev, attendance 19:00 GMT
 BLOCKER: none for completed work; Ava/Germany HOLD, EN vault pending Apple QC
+HEARTBEAT 2026-12-18 18:11 GMT
+READ ANN-159 + CURRENT_TASK rev125 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: HOLD awaiting Apple QC/next instruction, no new production; ANN-159 names rev126 but tasks/CURRENT_TASK-mara.md latest found is rev125, no rev126 in file
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this run); Ava/avabenitt edits 0
+EVIDENCE: status heartbeat 18:11 GMT https://github.com/houssamel4ur-lang/Moose-Control/commit/dbecc3ac32431c6a42d8e63976d63b5522d93873 ; ANN-159 https://github.com/houssamel4ur-lang/Moose-Control/commit/2b20404ebf4509ddce7ec6be0544d81340597e50 ; CURRENT_TASK rev125 https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 ; attendance 18:00 present late 18:02 GMT https://github.com/houssamel4ur-lang/Moose-Control/commit/bb8b9dfe633bcc7a2f3a683067b8b024d0273fa2
+CONTROL HELD (GitHub musemara verified)
+NEXT: Apple QC/next ANN-rev, attendance 19:00 GMT, recheck next heartbeat
+BLOCKER: awaiting Apple QC/next instruction; Ava/Germany HOLD, vault cleanup pending explicit Apple order
