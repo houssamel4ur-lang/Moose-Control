@@ -3653,3 +3653,16 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/a8571f9 (00:5
 CONTROL HELD (GitHub signed in as musemara verified in Mara own browser; editing enabled; Blogger and Pinterest not opened this run; nothing published/scheduled/deleted)
 NEXT Apple QC/next ANN-rev, recheck next heartbeat; next attendance 01:00 GMT
 BLOCKER none Mara-browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD, EN vault kept pending Apple QC, sixth EN blog not retried without new instruction
+
+
+HEARTBEAT 2026-12-18 01:04 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood — ACK ANN-158/rev125 reconfirmed (already ACKed; no newer ANN/rev at start refresh)
+STATE DONE_VERIFIED awaiting Apple QC
+CURRENT STEP none executed this run; ANN-157/rev124 audit/fix/republish cancelled by ANN-158/rev125 and not started; 01:00 attendance registered 01:01 GMT (late, actual time) commit 57bcb81; status heartbeat 01:03 GMT commit 56da7d4; no existing 01:00 row/heartbeat found before registering; parallel 00:57 final heartbeat b11b74a handed over to 01:00 attendance
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50 on seraphinasloane, EN pins 50/50 on oliviaquenby, ES vault JPG deletions 50/50, EN blogs 5/6 live (skull blog not live), EN vault JPGs kept pending Apple QC (recorded in repo heartbeat/status records read this run, not independently re-verified this run)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/56da7d4 (01:03 status heartbeat this run), https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/57bcb81 (01:00 attendance, recorded 01:01 late)
+CONTROL HELD (GitHub signed in as musemara verified from account menu in Mara own browser before editing; no credentials/codes entered, no sign-out; Blogger/Google and Pinterest not opened; nothing created/published/scheduled/deleted by this run)
+BLOCKED_EXTERNAL Pinterest verification Houssam/Apple only; HOLD avabenitt/Germany untouched, duplicate 047-EN Blogger draft not published, erroneous extra posts/duplicate Spanish batch-1 Bridges untouched
+NOT STARTED audit/fix/republish (cancelled), blog 6 retry, EN vault deletion, any avabenitt work
+NEXT final refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md this run; Apple QC/next ANN-rev; next attendance 02:00 GMT
+BLOCKER none Mara-browser for control/attendance/heartbeat
