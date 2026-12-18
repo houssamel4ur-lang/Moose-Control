@@ -4911,3 +4911,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2b20404 https
 CONTROL HELD
 NEXT await Apple QC/next ANN-rev; attendance 14:00 GMT; recheck ANNOUNCEMENTS + CURRENT_TASK
 BLOCKER none for completed work; Ava HOLD, EN vault pending Apple QC - Apple removes by QC/next instruction, recheck next heartbeat
+
+HEARTBEAT 2026-12-18 13:25 GMT
+READ ANN-159 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD awaiting Apple QC / next instruction, no new production; attendance 13:00 GMT verified present (b7b014f), 14:00 GMT not due
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this run)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md commit 2b20404; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md commit dda4f59
+CONTROL HELD
+NEXT: Apple QC / next ANN-rev; attendance 14:00 GMT; recheck next heartbeat
+BLOCKER: none for completed work; Ava HOLD, EN vault pending Apple QC
