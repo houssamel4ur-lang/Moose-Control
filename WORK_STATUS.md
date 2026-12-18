@@ -3666,3 +3666,14 @@ BLOCKED_EXTERNAL Pinterest verification Houssam/Apple only; HOLD avabenitt/Germa
 NOT STARTED audit/fix/republish (cancelled), blog 6 retry, EN vault deletion, any avabenitt work
 NEXT final refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md this run; Apple QC/next ANN-rev; next attendance 02:00 GMT
 BLOCKER none Mara-browser for control/attendance/heartbeat
+
+
+HEARTBEAT 2026-12-18 01:14 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC/next instruction (Bridges/pins complete)
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPG deletions 50/50, EN blogs 5/6
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-158, commit https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1), https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev125, commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59), https://github.com/houssamel4ur-lang/Moose-Control/commit/a824385 (01:12 status heartbeat this run)
+CONTROL HELD (musemara verified)
+NEXT Apple QC/next ANN-rev, recheck next heartbeat, attendance 02:00 GMT
+BLOCKER none in Mara's browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD, EN vault kept pending Apple QC
