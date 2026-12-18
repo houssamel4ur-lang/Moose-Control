@@ -3677,3 +3677,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (musemara verified)
 NEXT Apple QC/next ANN-rev, recheck next heartbeat, attendance 02:00 GMT
 BLOCKER none in Mara's browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD, EN vault kept pending Apple QC
+
+HEARTBEAT 2026-12-18 01:21 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP awaiting Apple QC/next instruction (ANN-158/rev125; ANN-157/rev124 audit cancelled)
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, ES vault JPG deletions 50/50, EN blogs 5/6
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-158), https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 (CURRENT_TASK rev125), https://github.com/houssamel4ur-lang/Moose-Control/commit/f452659 (status heartbeat 01:20 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/30cddea (WORK_STATUS heartbeat 01:14 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/57bcb81 (01:00 attendance recorded 01:01 GMT)
+CONTROL HELD (GitHub musemara verified in Mara's own browser)
+NEXT Apple QC/next ANN-rev; attendance 02:00 GMT; recheck next heartbeat
+BLOCKER none in Mara's browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, Ava HOLD, EN vault kept pending Apple QC
