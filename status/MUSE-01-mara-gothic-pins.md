@@ -4973,3 +4973,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD
 NEXT Apple QC/next ANN-rev; recheck next heartbeat; attendance 15:00 GMT
 BLOCKER none for completed work; Ava HOLD pending Apple order, EN vault kept pending Apple QC; Apple removes by QC/next instruction, recheck next heartbeat
+
+HEARTBEAT 2026-12-18 14:27 GMT
+READ ANN-159 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP HOLD awaiting Apple QC/next instruction; no new pins/Bridges/deletions; Ava HOLD; EN vault kept pending Apple QC
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this heartbeat)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md prior heartbeat commits ee9a612 / 4996097 attendance aa0872e
+CONTROL HELD
+NEXT Apple QC/next ANN-rev; recheck next heartbeat; attendance 15:00 GMT
+BLOCKER none for completed work; Ava HOLD + EN vault retention pending Apple
