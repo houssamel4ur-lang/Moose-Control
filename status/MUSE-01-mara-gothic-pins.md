@@ -4204,3 +4204,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f005cb1 (ANN-
 CONTROL HELD (GitHub musemara verified)
 NEXT Apple QC/next ANN-rev, recheck next heartbeat; attendance next 04:00 GMT (03:00 already recorded late 03:01 GMT, do not duplicate)
 BLOCKER none in Mara browser; Pinterest verification BLOCKED_EXTERNAL Houssam/Apple only, recheck next heartbeat; Ava HOLD, EN vault kept pending Apple QC
+
+HEARTBEAT 2026-12-18 03:11 GMT
+READ ANN-158 + CURRENT_TASK rev125 + understood
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD awaiting Apple QC / next ANN-rev (Bridges/pins complete per repo record)
+DONE/TOTAL: Bridges 100/100; Spanish pins 50/50; EN pins 50/50; ES vault JPG deletions 50/50; EN blogs 5/6 (repo-recorded, not independently re-audited this run)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-158, commit f005cb1), https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev125, commit dda4f59), https://github.com/houssamel4ur-lang/Moose-Control/commit/e075e69 (status heartbeat 03:02 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/8e180d6 (WORK_STATUS heartbeat 03:03 GMT), https://github.com/houssamel4ur-lang/Moose-Control/commit/9471fbd (03:00 attendance recorded late 03:01 GMT)
+CONTROL HELD
+NEXT: Apple QC / next ANN-rev; recheck next heartbeat; attendance 04:00 GMT
+BLOCKER: none in Mara browser; Pinterest verification BLOCKED_EXTERNAL (Houssam/Apple only), Ava account HOLD pending Apple order
