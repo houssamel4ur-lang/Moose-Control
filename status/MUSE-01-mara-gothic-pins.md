@@ -4872,3 +4872,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2b20404 https
 CONTROL HELD
 NEXT Apple QC/next ANN-rev; attendance 13:00 GMT
 BLOCKER none for completed work in Mara's browser; Ava HOLD, EN vault pending Apple QC; Blogger/Google/Pinterest not opened, nothing created/published/scheduled/deleted this run
+
+## Heartbeat — 2026-12-18 13:02 GMT (13:00 hourly check, MUSE-01 Mara — Gothic Pins)
+- READ latest ANN-159 (2026-12-18 09:30 GMT, heartbeat + control confirmation, rev125 unchanged) + understood; tasks/CURRENT_TASK-mara.md rev125 (ANN-158) re-read; ATTENDANCE.md, this status file, WORK_STATUS.md and repo root/tasks/agents/reports/alerts/vault/status areas enumerated — no newer Mara instruction, STOP/PAUSE or changed inputs found. Latest commit before this run: aa09414 (Mara 12:54 GMT heartbeat).
+- Attendance: 2026-12-18 13:00 GMT row registered (one row, no parallel duplicate), commit b7b014f, READ ANN-159 (rev125 unchanged) + understood.
+- ACK: ANN-159/rev125 already ACKed 2026-12-18 09:31 GMT (status) / 09:32 GMT (WORK_STATUS) and re-confirmed 12:54 GMT; no new ANN/rev this run, so no new ACK owed.
+- State: DONE_VERIFIED_HOLD_AWAITING_APPLE_QC. Exact current step: rev125 hold/verify only + ANN-159 heartbeat/control confirmation. No new production authorised; no publish/schedule/delete/external edit done this run; Blogger/Pinterest not opened.
+- Exact counts (repo-recorded, not externally re-audited this run): EN blogs live 5/6 (gothcrochetskulltop not live, not retried without Apple order); ES Bridges 100/100; EN Bridges 100/100; vault goth-100 100/100 retained, 0 deleted; ES pins 50/50 scheduled; EN pins 50/50 scheduled; avabenitt ON HOLD, 0 actions. Duplicate draft "DUPLICATE DRAFT DO NOT PUBLISH — 047-EN" untouched.
+- Evidence: ANNOUNCEMENTS.md latest ANN-159 commit 2b20404; CURRENT_TASK-mara.md rev125; ATTENDANCE.md commit b7b014f; prior heartbeat aa09414. Control: HELD — GitHub signed in as musemara in Mara's browser, writes succeeding.
+- Blocker: none for attendance/heartbeat. Production BLOCKED_EXTERNAL — awaiting Apple QC/next explicit instruction with exact inputs (blog 6, any pin/post/delete/vault step, avabenitt). Only Apple can clear it.
+- Next step: await Apple QC/next instruction; continue hourly attendance + heartbeat; ACK any new ANN/rev immediately and follow only the new instruction.
