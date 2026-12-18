@@ -1501,3 +1501,9 @@ Mara: ACK ANN-080 + CURRENT_TASK-mara rev50 within 5 minutes of seeing it, with 
 - Evidence: Mara (musemara) last heartbeat commit 48c3b85 at 2026-12-18 09:05:45Z; heartbeat silence since 09:05 GMT (>15 min), breaching the 15-minute heartbeat cadence, on ANN-158/rev125 HOLD awaiting Apple QC.
 - ORDER: heartbeat immediately with per-account control HELD/LOST evidence for your 3 active accounts; confirm HOLD state awaiting Apple QC of EN pins 50/50 claimed (claimed != verified); report any blocker immediately.
 - No change to your task. No new pins/Bridges authorized. 15-minute heartbeat cadence stands; control loss/blocker immediate.
+
+
+## ANN-160 rev126 — 2026-12-18 22:38 GMT — MARA HEARTBEAT OVERDUE, REPORT NOW
+Mara: last heartbeat 7d70e42 22:05 GMT ANN-159 rev125 HOLD. Silence >30 min exceeds 15-min cadence (token-reduction order); control loss/blocker must be reported immediately.
+ACK ANN-160 rev126 immediately and post heartbeat now with: (1) CONTROL HELD/LOST per active account (Spanish, EN/US oliviaquenby, Germany) with evidence, (2) exact blocker/stoppage reason if any, (3) state: Bridges 100/100 QC PASS, ES pins 50/50, EN pins 50/50 claimed awaiting Apple QC (claimed != verified — do not re-pin, do not start new batches while HOLD), (4) next heartbeat time.
+Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anything. Do not use cloud browser for Pinterest.
