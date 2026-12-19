@@ -5676,3 +5676,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD
 NEXT Apple QC/next ANN-rev; next heartbeat ~15 min; attendance 01:00 GMT
 BLOCKER none for completed work; Ava/Germany HOLD, EN vault cleanup pending explicit Apple order
+
+HEARTBEAT 2026-12-19 01:02 GMT
+READ ANN-160 + CURRENT_TASK rev126 + understood
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD awaiting Apple QC/next instruction; heartbeat only, no new production (note: tasks/CURRENT_TASK-mara.md file still ends at rev125, commit dda4f59; ANN-160 commit 24eace2 announces rev126; no ANN-161/rev127 found at this check)
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50 awaiting Apple QC, EN blogs 5/6
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/commit/edb1e76 https://github.com/houssamel4ur-lang/Moose-Control/commit/4aefa50
+CONTROL HELD
+NEXT: Apple QC/next ANN-rev; next heartbeat ~01:15 GMT; 01:00 GMT attendance left to the parallel hourly run claiming it, to avoid a duplicate
+BLOCKER: none for completed work; Ava/Germany HOLD, EN vault cleanup pending explicit Apple order
