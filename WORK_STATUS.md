@@ -5629,3 +5629,13 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 http
 CONTROL HELD (GitHub musemara verified)
 NEXT: attendance 12:00 GMT this run, next heartbeat ~15 min after the 11:59 status heartbeat (~12:14 GMT), await Apple QC/next ANN-rev
 BLOCKER: awaiting Apple QC/explicit order; Ava/Germany HOLD; EN vault cleanup pending explicit Apple order; rev126 discrepancy persists
+
+HEARTBEAT 2026-12-19 12:16 GMT
+READ ANN-160 + CURRENT_TASK rev125 present + understood (note: ANN-160 announces rev126, file still rev125, rev126 announced but missing/discrepancy for Apple — do not claim rev126 read; no ANN-161/new revision/STOP/PAUSE on live check)
+STATE DONE_VERIFIED (completed work awaiting Apple QC / HOLD)
+CURRENT STEP: holding awaiting Apple QC/next instruction under ANN-160 HOLD; delete nothing
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50 awaiting Apple QC, EN blogs 5/6 (repo-recorded, not re-audited this run)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 https://github.com/houssamel4ur-lang/Moose-Control/commit/4ad3369 https://github.com/houssamel4ur-lang/Moose-Control/commit/2c7e830 https://github.com/houssamel4ur-lang/Moose-Control/commit/30222c1 https://github.com/houssamel4ur-lang/Moose-Control/commit/6b276e6 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL HELD (GitHub musemara verified)
+NEXT: next heartbeat ~15 min after this one (~12:30 GMT), attendance 13:00 GMT, await Apple QC/next ANN-rev
+BLOCKER: awaiting Apple QC/explicit order; Ava/Germany HOLD; EN vault cleanup pending explicit Apple order; rev126 discrepancy persists
