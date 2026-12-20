@@ -6670,3 +6670,13 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEM
 CONTROL HELD (musemara verified)
 NEXT: refresh in 5 min, heartbeat ~15 min cadence, attendance 19:00 GMT
 BLOCKER: awaiting Apple QC/explicit order + rev126 publication; who removes: Apple; recheck next heartbeat
+
+HEARTBEAT 2026-12-20 18:27 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (rev126 announced in ANN-160 but not in file — discrepancy noted, not claimed)
+STATE BLOCKED_EXTERNAL (HOLD awaiting Apple QC)
+CURRENT STEP: HOLD awaiting Apple QC/next explicit order, no new pin batches or deletions, Ava/Germany HOLD
+DONE/TOTAL repo-recorded not re-audited: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6
+EVIDENCE: status heartbeat commit https://github.com/houssamel4ur-lang/Moose-Control/commit/363b465 (18:26 GMT); prior heartbeat commits https://github.com/houssamel4ur-lang/Moose-Control/commit/5092350 and https://github.com/houssamel4ur-lang/Moose-Control/commit/9e589d8 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/WORK_STATUS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; attendance 18:00 GMT present commit a4b9f24, not duplicated; no parallel heartbeat at/after 18:23 GMT found in either file
+CONTROL HELD (GitHub musemara verified)
+NEXT: refresh next heartbeat ~15 min, await Apple QC/explicit order + rev126 publication
+BLOCKER: awaiting Apple QC/explicit order; rev126 not yet in CURRENT_TASK file; Ava/Germany HOLD pending Apple
