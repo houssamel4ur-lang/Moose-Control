@@ -6844,3 +6844,13 @@ EVIDENCE last heartbeat commits e84acc7 https://github.com/houssamel4ur-lang/Moo
 CONTROL HELD (musemara verified)
 NEXT heartbeat ~10:25 GMT (15 min after this one), attendance 11:00 GMT, await Apple QC/order
 BLOCKER awaiting Apple QC/explicit order + rev126 publication; Ava/Germany HOLD
+
+HEARTBEAT 2026-12-20 10:25 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (note rev126 announced in ANN-160 not yet in file / discrepancy for Apple)
+STATE DONE_VERIFIED awaiting Apple QC/HOLD
+CURRENT STEP awaiting Apple QC, HOLD, delete nothing, Ava/Germany HOLD, rev126 discrepancy (ANN-160 announces rev126, file still rev125)
+DONE/TOTAL Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited)
+EVIDENCE previous heartbeat commits a7fa708 https://github.com/houssamel4ur-lang/Moose-Control/commit/a7fa708 + f1e23e6 https://github.com/houssamel4ur-lang/Moose-Control/commit/f1e23e6, https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md, https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL HELD (musemara verified)
+NEXT await Apple QC/explicit order + rev126 publication, next heartbeat ~10:40 GMT (15 min after this one), attendance 11:00 GMT
+BLOCKER awaiting Apple QC/explicit order + rev126 publication; Ava/Germany HOLD
