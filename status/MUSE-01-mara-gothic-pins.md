@@ -6957,3 +6957,12 @@ EVIDENCE: head before https://github.com/houssamel4ur-lang/Moose-Control/commit/
 CONTROL HELD (musemara verified)
 NEXT: refresh in 5 min, next heartbeat ~13:27 GMT, attendance 14:00 GMT; await Apple QC/explicit order + rev126 publication
 BLOCKER: awaiting Apple QC/explicit order + rev126 in CURRENT_TASK file; who removes: Apple; recheck next 5-min refresh
+HEARTBEAT 2026-12-20 13:31 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (rev126 announced in ANN-160 but not present in CURRENT_TASK-mara.md file - discrepancy, not claimed)
+STATE DONE_VERIFIED
+CURRENT STEP: HOLD awaiting Apple QC/next explicit order; Ava/Germany HOLD; delete nothing
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited)
+EVIDENCE: latest head before https://github.com/houssamel4ur-lang/Moose-Control/commit/46c98e9 ; ANN-160 https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 ; CURRENT_TASK rev125 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; ATTENDANCE 13:00 GMT present https://github.com/houssamel4ur-lang/Moose-Control/commit/d5220cd ; status https://github.com/houssamel4ur-lang/Moose-Control/blob/main/status/MUSE-01-mara-gothic-pins.md ; WORK_STATUS https://github.com/houssamel4ur-lang/Moose-Control/blob/main/WORK_STATUS.md
+CONTROL HELD (musemara verified signed in)
+NEXT: next heartbeat ~13:46 GMT (~15 min after this one); attendance 14:00 GMT; await Apple QC/explicit order
+BLOCKER: awaiting Apple QC/explicit order + rev126 publication discrepancy; who clears: Apple; recheck next heartbeat
