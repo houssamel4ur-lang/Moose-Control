@@ -6563,3 +6563,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (musemara verified)
 NEXT await Apple QC/explicit order + rev126 publication, next heartbeat ~15 min, next attendance 16:00 GMT
 BLOCKER awaiting Apple QC/order
+
+
+HEARTBEAT 2026-12-20 15:46 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (rev126 announced in ANN-160 but not present in tasks/CURRENT_TASK-mara.md file, discrepancy; no understood claimed for missing rev126)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: HOLD awaiting Apple QC / next explicit Apple order; Ava/Germany HOLD; delete nothing
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this run)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ANN-160 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md rev125 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59 ; status heartbeat this run https://github.com/houssamel4ur-lang/Moose-Control/commit/c06dee5 ; attendance 15:00 slot present 15:01 GMT late commit b446afb, not duplicated; no ANN-161, no rev126 in file, no parallel heartbeat at/after 15:41 GMT
+CONTROL HELD (GitHub signed in as musemara verified in Mara own browser; Blogger/Google/Pinterest not opened this run)
+NEXT: next heartbeat ~16:01 GMT (~15 min after this one), next attendance 16:00 GMT, await Apple QC/order, recheck ANNOUNCEMENTS/CURRENT_TASK
+BLOCKER: awaiting Apple QC/explicit order; rev126 announced in ANN-160 but file still rev125; Ava/Germany HOLD — who removes: Apple; recheck next heartbeat
