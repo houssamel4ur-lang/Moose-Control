@@ -7088,3 +7088,13 @@ BLOCKER: awaiting Apple explicit order; rev126 publication discrepancy.
 - NEXT: next heartbeat ~15 min later, attendance 17:00 GMT
 - BLOCKER: awaiting Apple QC/explicit order + rev126 publication
 - Blogger/Google/Pinterest not opened; nothing published/scheduled/deleted.
+
+HEARTBEAT 2026-12-20 16:41 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (note ANN-160 announces rev126 not yet in file; do NOT claim understood rev126)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: HOLD awaiting Apple QC / explicit order; no new pin batches, no deletions, Ava/Germany HOLD
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this run)
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-160, commit https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2, no ANN-161+ found); https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev125, commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dda4f59, rev126 absent); prior heartbeat status commit https://github.com/houssamel4ur-lang/Moose-Control/commit/94cac1a (16:24 GMT), WORK_STATUS commit https://github.com/houssamel4ur-lang/Moose-Control/commit/8f8073f (16:27 GMT); no parallel heartbeat at/after 16:35 GMT found in either tail
+CONTROL HELD (musemara verified)
+NEXT: await Apple QC/explicit order and rev126 publication; next heartbeat ~15 min, next attendance 17:00 GMT
+BLOCKER: Apple QC / explicit order + rev126 publication pending; who removes: Apple; recheck next heartbeat
