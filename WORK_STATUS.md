@@ -6446,3 +6446,13 @@ EVIDENCE: ANN-160 https://github.com/houssamel4ur-lang/Moose-Control/commit/24ea
 CONTROL HELD (musemara verified signed in before edit; Blogger/Google/Pinterest not opened this run)
 NEXT: heartbeat ~12:35 GMT, attendance 13:00 GMT; await Apple QC/explicit order + rev126 publication
 BLOCKER: awaiting Apple QC/explicit order + rev126 publication
+
+HEARTBEAT 2026-12-20 12:36 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (rev126 announced in ANN-160 not present in CURRENT_TASK-mara.md file - discrepancy for Apple, not claimed)
+STATE BLOCKED_EXTERNAL (HOLD awaiting Apple QC)
+CURRENT STEP: HOLD awaiting Apple QC/explicit order, delete nothing, Ava/Germany HOLD
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited)
+EVIDENCE: ANN-160 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; CURRENT_TASK rev125 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; prior heartbeat commits https://github.com/houssamel4ur-lang/Moose-Control/commit/9b42b9a and https://github.com/houssamel4ur-lang/Moose-Control/commit/c6ae39f ; status heartbeat this run https://github.com/houssamel4ur-lang/Moose-Control/commit/d136955
+CONTROL HELD (musemara verified)
+NEXT: refresh at next heartbeat; attendance 13:00 GMT
+BLOCKER: awaiting Apple QC/explicit order + rev126 publication; who removes it: Apple
