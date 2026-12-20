@@ -6725,3 +6725,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 ; htt
 CONTROL HELD (musemara verified)
 NEXT heartbeat ~20:10 GMT, attendance 20:00 GMT
 BLOCKER awaiting Apple QC/explicit order + rev126 publication
+ACK 2026-12-20 19:59 GMT READ ANN-161 + CURRENT_TASK rev127 + understood (rev127 present in CURRENT_TASK-mara.md file)
+NEW INSTRUCTION: avabenitt Germany launch — 21 vault images, 3 DE articles, 21 pins max 3/day over 7 days, first schedule tonight; old EN work frozen, delete nothing.
+VAULT VERIFIED: 21 images ava-de-001.png to ava-de-021.png present in vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/week-01 (commit 35887aa).
+CONTROL: avabenitt control UNKNOWN — not checked in this bounded run (Pinterest opening prohibited this run); no claim made.
+STATE BLOCKED (execution this run) / CURRENT STEP: ACK only, no pins/articles created, published, scheduled or deleted in this run.
+BLOCKER exact: this bounded 5-minute heartbeat run prohibits opening Pinterest/Blogger/Google, so the avabenitt login/control check, board verification and scheduling cannot be executed here; exact per-pin German titles/descriptions, exact board name and exact schedule slots are also not specified in ANN-161/rev127. A full launch run with Pinterest access is required before any pin is scheduled.
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/70e0f55 ; https://github.com/houssamel4ur-lang/Moose-Control/commit/ecee5fa ; https://github.com/houssamel4ur-lang/Moose-Control/commit/35887aa ; status ACK https://github.com/houssamel4ur-lang/Moose-Control/commit/bcd077c ; heartbeat commits https://github.com/houssamel4ur-lang/Moose-Control/commit/283b221 and https://github.com/houssamel4ur-lang/Moose-Control/commit/a5e0d52
+CONTROL HELD (musemara verified)
+NEXT heartbeat ~20:10 GMT, attendance 20:00 GMT; full avabenitt launch run needed.
