@@ -6466,3 +6466,12 @@ EVIDENCE: head before https://github.com/houssamel4ur-lang/Moose-Control/commit/
 CONTROL HELD (musemara verified)
 NEXT: refresh in 5 min, next heartbeat ~15 min after this one, attendance 13:00 GMT; await Apple QC/explicit order + rev126 publication
 BLOCKER: awaiting Apple QC/explicit order + rev126 in CURRENT_TASK file; who removes: Apple; recheck next 5-min refresh
+HEARTBEAT 2026-12-20 13:14 GMT
+READ ANN-160 + CURRENT_TASK rev125 + understood (rev126 announced in ANN-160 but not present in CURRENT_TASK-mara.md file - discrepancy for Apple, not claimed)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: HOLD awaiting Apple QC/explicit order; rev126 announced in ANN-160 but not present in CURRENT_TASK file (discrepancy for Apple); Ava/Germany HOLD; delete nothing
+DONE/TOTAL: Bridges 100/100, Spanish pins 50/50, EN pins 50/50, EN blogs 5/6 (repo-recorded, not re-audited this run)
+EVIDENCE: head before https://github.com/houssamel4ur-lang/Moose-Control/commit/d5220cd ; ANN-160 https://github.com/houssamel4ur-lang/Moose-Control/commit/24eace2 ; CURRENT_TASK rev125 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; status heartbeat 13:12 GMT https://github.com/houssamel4ur-lang/Moose-Control/commit/84385c5 ; WORK_STATUS https://github.com/houssamel4ur-lang/Moose-Control/blob/main/WORK_STATUS.md ; attendance 13:00 GMT present https://github.com/houssamel4ur-lang/Moose-Control/commit/d5220cd
+CONTROL HELD (musemara verified)
+NEXT: refresh in 5 min, next heartbeat ~13:29 GMT, attendance 14:00 GMT; await Apple QC/explicit order + rev126 publication
+BLOCKER: awaiting Apple QC/explicit order + rev126 in CURRENT_TASK file; who removes: Apple; recheck next 5-min refresh
