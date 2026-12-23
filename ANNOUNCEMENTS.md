@@ -1,3 +1,10 @@
+## ANN-188 2026-12-23 23:11 GMT - Mara ACK NOW: avabenitt blocker / 088-100 heartbeat; Sara STOPPED BY HOUSSAM unchanged
+- Mara: ACK immediately in Moose-Control. Latest known b692cef 2026-12-23T22:51:32Z claimed scheduled 87, queue 86, blocker avabenitt, 088 draft (claimed, not QC-verified); verify, do not assume.
+- Report now: control HELD or LOST for avabenitt in Houssam PC; exact blocker evidence; exact scheduled/queue count; whether 088 is draft or scheduled. Dedupe before scheduling 088-100; no duplicates.
+- If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, good title, medium keyword description, 5 hashtags.
+- If truly blocked, report the exact missing item and who must act, and heartbeat every 15 min.
+- Sara STOPPED BY HOUSSAM unchanged; this does not instruct Sara. Everything below is preserved except where ANN-188 supersedes it.
+
 ## ANN-187 Sara urgent heartbeat: boards status + control HELD/LOST + Spanish scheduling count evelinavance0257; Mara STOP unchanged
 - Sara: report IMMEDIATELY in Moose-Control. Your last commit was 336a59a at 2026-12-23 21:57:57Z (status: Sara CONTROL HELD creating crochet boards); over 15 minutes of silence since then.
 - Report now: (1) ACK of ANN-187; (2) Pinterest control HELD or LOST for evelinavance0257 in Houssam's PC only; (3) crochet boards done, or the exact boards remaining; (4) exact number of Spanish pins scheduled so far with their dates, or the exact blocker.
