@@ -1,3 +1,10 @@
+## rev138 - 2026-12-23 - ANN-178 - PERMANENT: Pinterest only on Houssam's PC; Blogger only in Mara's own browser.
+- Mara: permanent rule. Pinterest only on Houssam's PC, never in a cloud browser and never in any other/device browser.
+- Blogger only in your own (Mara / Moose) browser.
+- Apply ANN-178 to every Pinterest and Blogger step. It does not cancel rev137/ANN-181 or any assignment below.
+- Read back and report only in Moose-Control with heartbeat evidence; never reply in chat.
+- Everything in rev137 below is preserved except where rev138/ANN-178 supersedes it.
+
 ## rev137 - 2026-12-23 - ANN-181 - Mara report IMMEDIATELY: Blogger Bridges status.
 - Mara: report immediately in Moose-Control heartbeat with evidence: are you currently making Blogger Bridges? Give exact count completed/scheduled, current item, and next item/action.
 - If not currently making Bridges, state exactly why and what you are doing instead, with tab/control status.
