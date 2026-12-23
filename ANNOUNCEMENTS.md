@@ -1,3 +1,10 @@
+## ANN-183 2026-12-23 17:56 GMT - Mara URGENT heartbeat NOW: Bridges claimed 100/100 17:34; report scheduling 022-100 exact
+- Mara: report NOW in Moose-Control heartbeat. Bridges claimed 100/100 at 17:34 GMT; verify and read back that claim with evidence.
+- Report scheduling 022-100: exact scheduled count, exact scheduled dates/times, CONTROL HELD or CONTROL LOST, and exact next item.
+- Continue scheduling at exactly 3/day with duplicate guard: never duplicate a pin/Bridge; read back count, dates/times and next item before reporting.
+- Never reply in chat. Report only in Moose-Control.
+- Everything below is preserved except where ANN-183 / CURRENT_TASK-mara rev140 supersedes it.
+
 ## ANN-180 2026-12-23 - Sara: vestidos boards are WRONG, do not use; exact 4 Spanish crochet boards only, then Bridges/schedule
 - Sara: the vestidos boards are wrong. Do NOT use them.
 - Use exactly these 4 Spanish crochet boards only: Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas.
