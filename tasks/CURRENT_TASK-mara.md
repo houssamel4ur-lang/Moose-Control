@@ -1,3 +1,10 @@
+## rev136 - 2026-12-23 - ANN-177 - Agent MUSE-01 Mara. Pinterest scheduling horizon limit 30 days.
+- Pinterest scheduling horizon limit is 30 days.
+- If Mara reaches the 30-day scheduling limit and pins remain unscheduled, do NOT stop and do NOT drop any pins.
+- Distribute the remaining pins over the following days beyond the limit as scheduling slots open, keeping exactly 3 pins/day, until every remaining pin is scheduled.
+- Report the scheduled dates for the remaining pins (exact dates, counts, and next item) in Moose-Control.
+- Everything in rev135 below is preserved except where rev136/ANN-177 supersedes stopping at the 30-day limit.
+
 ## rev135 - 2026-12-23 - ANN-176 - Agent MUSE-01 Mara. Houssam sent OK; continue NOW.
 
 - This rev135 / ANN-176 supersedes any old hold/waiting interpretation (including CONTROL HELD / waiting-for-OK). Do not wait for another OK. Old orders do not stop her.
