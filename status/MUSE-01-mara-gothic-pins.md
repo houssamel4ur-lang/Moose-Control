@@ -8123,3 +8123,14 @@ EVIDENCE head commit 447db37 https://github.com/houssamel4ur-lang/Moose-Control/
 CONTROL LOST (avabenitt; GitHub musemara HELD)
 NEXT Houssam restore avabenitt, verify scheduled queue before resuming, no duplicates, reuse board Häkelhose Gothic Ideen, hat draft untouched
 BLOCKER avabenitt session lost 21 Dec 19:32 GMT flip to Houssam_El_Ouardy, who clears: Houssam restores session, recheck next heartbeat
+
+
+RESTART 2026-12-23 14:40 GMT
+READ ANN-167 + CURRENT_TASK rev133 + understood
+STATE: BLOCKED_EXTERNAL
+CURRENT STEP: restart reconciliation after owner stop-all 2026-12-22 19:59 GMT to restart 2026-12-23 14:38 GMT (kml kolchi); attendance/heartbeats absent during stop by owner order, never backdated; no attendance written for 14:00 GMT slot inside restart minute, next attendance 15:00 GMT by hourly job. Latest repo instruction ANN-167/rev133 (2026-12-22 20:09 GMT FULL STOP, newer than ANN-165/rev131) noted; restart per owner 2026-12-23 14:38 GMT.
+DONE/TOTAL: DE Bridges 21/21, board Häkelhose Gothic Ideen 1/1, DE pins 0/21 verified (001-007 UNKNOWN 0-7, no pin IDs), EN QC 0/50 queued after Ava; Spanish vault deletion metadata log still owed.
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/94214db https://github.com/houssamel4ur-lang/Moose-Control/commit/fe05b67 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL: GitHub musemara HELD, Pinterest avabenitt LOST/not presented at restart (lost since 2026-12-21 19:32 GMT)
+NEXT: per latest ANN/rev and owner restart, queue/created check in Houssam browser when avabenitt session restored before any scheduling, no duplicates, hat draft untouched
+BLOCKER: avabenitt session + fresh schedule for passed Ava 22-28 Dec slots (ANN-167/rev133 provides no fresh schedule; it is the full-stop instruction)
