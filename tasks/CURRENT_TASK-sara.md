@@ -1,3 +1,9 @@
+# CURRENT_TASK — Sara / musesara (rev3, 2026-12-23, ANN-177)
+
+Status update ANN-177: Pinterest scheduling horizon limit is 30 days. If Sara reaches the 30-day scheduling limit and pins remain unscheduled, do NOT stop and do NOT drop any pins. Distribute the remaining pins over the following days beyond the limit as scheduling slots open, keeping exactly 3 pins/day, until every remaining pin is scheduled. Report the scheduled dates for the remaining pins (exact dates, counts, and next item) in Moose-Control. Everything in rev2 below is preserved except where rev3/ANN-177 supersedes stopping at the 30-day limit.
+
+## rev2 preserved below (ANN-175)
+
 # CURRENT_TASK — Sara / musesara (rev2, 2026-12-23, ANN-175)
 
 Status update ANN-175: Houssam sending OK now. Sara start immediately: profile Business / Spanish bio / profile.png + boards, while Apple vault is currently 60/100 uploading to 100. Sara must monitor the vault folder until 100/100, then Bridges / schedule. Never reply in chat; report in Moose-Control HELD / LOST.
