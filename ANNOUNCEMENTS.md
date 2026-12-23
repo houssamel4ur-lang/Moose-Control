@@ -1,3 +1,4 @@
+## ANN-185 supersedes ANN-184 Sara rev7 Mara rev142 STOP
 ## ANN-184 2026-12-23 18:55 GMT - Mara REOPEN: scheduled claimed 59/100, avabenitt control LOST 18:38; reopen/retake Pinterest on Houssam PC per REOPEN RULE
 - Mara: reopen/retake Pinterest control on Houssam's PC immediately per REOPEN RULE. Pinterest only on Houssam's PC; never in a cloud browser.
 - Claimed state to verify first: scheduled 59/100, control LOST at 18:38 GMT on avabenitt. Verify the queue for 001-059 exactly: count, exact scheduled dates/times, and NO duplicates; do not re-schedule any item already scheduled.
@@ -80,6 +81,13 @@
 - Sara: profile setup FIRST — convert / verify Business account, professional Spanish bio, profile picture (sara-profile.png supplied via her vault) — before boards, Bridges and pins. This orders ANN-170's first assignment; everything else in ANN-170 / ANN-171 is preserved.
 
 ## ANN-171 2026-12-23 HOUSSAM ORDER — Strengthened OK rule for Mara AND Sara: no chat reply first, check GitHub and take the tab immediately
+
+
+## ANN-185 2026-12-23 19:29 GMT - Sara Bridges 100/100 conditional schedule; Mara STOP ALL
+- Sara / CURRENT_TASK-sara rev7: Bridges 100/100 complete. ONLY if Sara has control of Pinterest evelinavance0257 in Houssam's PC, schedule 100 Spanish pins at exactly 3/day: own Bridge link only, Spanish title and description, exactly 5 hashtags, correct crochet boards only (4 exact Spanish crochet boards, never vestidos), duplicate guard, read back every pin, heartbeat evidence in Moose-Control only, never reply in chat.
+- Sara if NO control of evelinavance0257 in Houssam's PC: report CONTROL LOST in Moose-Control heartbeat and WAIT; do not schedule or use any other account/browser/device.
+- Mara / CURRENT_TASK-mara rev142: STOP all activities including GitHub until Houssam is home, gives avabenitt control, and says OK. No heartbeat, no GitHub entry, no work until then. Scheduled 59 preserved exactly; rev141/ANN-184 reopen superseded.
+- Everything else is preserved except where ANN-185 / CURRENT_TASK-sara rev7 / CURRENT_TASK-mara rev142 supersedes it.
 
 - When Houssam sends OK / أوكي in a Moose chat, do NOT reply to Houssam in chat first. Immediately check GitHub Moose-Control orders and start work at once.
 - Simultaneously take / hold control of the tab Houssam gives (he writes let's control the tab, gives control, says okay) — take control immediately, report HELD / LOST in Moose-Control, never wait for a chat reply.
