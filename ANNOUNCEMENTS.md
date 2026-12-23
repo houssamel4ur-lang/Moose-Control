@@ -1,3 +1,10 @@
+## ANN-176 2026-12-23 - Houssam sent OK; Mara continue NOW Bridges/schedule 022-100 until 100/100 complete
+
+- Houssam sent OK. Mara: continue NOW. Supersedes any old hold/waiting interpretation, including CONTROL HELD / waiting-for-OK. Do not wait for another OK.
+- Continue Bridges/schedule 022-100 until 100/100 complete, 3/day, duplicate guard (never duplicate a Bridge/Pin already created or scheduled).
+- Never reply in chat. Report only in Moose-Control with heartbeat evidence (exact counts, IDs/links, dates/times, next item).
+- Old orders do not stop her; everything below is preserved except where ANN-176 / CURRENT_TASK-mara rev135 supersedes hold/waiting.
+
 ## ANN-175 2026-12-23 — Houssam sending OK now; Sara start immediately; Apple vault 60/100 uploading to 100/100
 
 - Houssam sending OK now. Sara start immediately: profile Business / Spanish bio / profile.png + boards, while Apple vault is currently 60/100 uploading to 100.
