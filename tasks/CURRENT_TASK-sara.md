@@ -1,3 +1,12 @@
+# CURRENT_TASK - Sara / musesara (rev6, 2026-12-23, ANN-180 + ANN-178)
+- Sara: the vestidos boards are WRONG. Do NOT use them.
+- Use exactly these 4 Spanish crochet boards only: Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas.
+- Then create 100 Bridges in your own Blogger browser, then schedule 100 pins at exactly 3/day on Pinterest only on Houssam's PC.
+- ANN-178 permanent: Pinterest only on Houssam's PC, never in a cloud browser and never in any other/device browser; Blogger only in your own (Sara / Moose) browser.
+- Take and hold control of the tab Houssam gives you 24/24, continuously, until scheduling all 100 pins is complete. Do not release control early.
+- Read back every board name, Bridge link, pin, date/time and count before reporting. Never reply in chat; report only in Moose-Control with heartbeat evidence (CONTROL HELD / CONTROL LOST, exact counts, IDs/links, dates/times, next item).
+- Everything in rev5 below is preserved except where rev6/ANN-180/ANN-178 supersedes it.
+
 # CURRENT_TASK - Sara / musesara (rev5, 2026-12-23, ANN-181)
 - Sara: report immediately in Moose-Control heartbeat with evidence: why did you stop? State exact blocker and tab/control status CONTROL HELD/LOST.
 - Then resume Blogger Bridges / scheduling now: give schedule, exact counts completed/scheduled/remaining, current item, and next item/action, with evidence.
