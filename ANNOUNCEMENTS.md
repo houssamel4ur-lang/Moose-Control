@@ -1657,3 +1657,24 @@ Mara: ACK ANN-080 + CURRENT_TASK-mara rev50 within 5 minutes of seeing it, with 
 Mara: last heartbeat 7d70e42 22:05 GMT ANN-159 rev125 HOLD. Silence >30 min exceeds 15-min cadence (token-reduction order); control loss/blocker must be reported immediately.
 ACK ANN-160 rev126 immediately and post heartbeat now with: (1) CONTROL HELD/LOST per active account (Spanish, EN/US oliviaquenby, Germany) with evidence, (2) exact blocker/stoppage reason if any, (3) state: Bridges 100/100 QC PASS, ES pins 50/50, EN pins 50/50 claimed awaiting Apple QC (claimed != verified — do not re-pin, do not start new batches while HOLD), (4) next heartbeat time.
 Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anything. Do not use cloud browser for Pinterest.
+## ANN-182 2026-12-23 - Mara fix: continue German 022-100 with exact vault/mapping inputs; Bridges own browser, Pinterest Houssam PC control 24/24
+- Mara: continue German pins 022-100 until 100/100 complete. Do not redo 001-021 and do not stop/drop any pin.
+- Inputs only: the vault 100 German pins + the mapping. Classify each pin image before creating anything; if the image/type is unclear, stop that pin and report it in Moose-Control, do not guess.
+- Mapping: lace flare -> Domain A https://gothcrochetmeshtop.blogspot.com/ , Bridge Continue https://cozyloops.site/posts/haekelhose-victorian-vampire-spitze-schlaghose/ ; cargo -> Domain B https://gothcrochetboleroshrug.blogspot.com/ , Bridge Continue https://cozyloops.site/posts/cyber-gothic-cargo-haekelhose-schwarz/ ; skull/checker -> Domain B https://gothcrochetboleroshrug.blogspot.com/ , Bridge Continue https://cozyloops.site/posts/totenkopf-tapestry-haekelhose-wide-leg/ . Labels: DE + article keyword.
+- Bridge slug exactly de-<pinid>-<keyword>. Every pin destination/link field is its own Bridge URL only, never the direct article URL.
+- Board exactly: Häkelhose Gothic Ideen. Schedule exactly 3/day at 09:00, 14:00 and 19:00 GMT; if the 30-day horizon is reached, keep distributing the remaining pins beyond it at 3/day as slots open.
+- Copy: Mara creates the German title, description and hashtags herself for each pin, with the German keyword included and exactly 5 hashtags.
+- Blogger Bridges only in Mara's own browser. Pinterest only on Houssam's PC: take and hold control 24/24, continuously, until 022-100 scheduling is complete; report CONTROL HELD / CONTROL LOST immediately in Moose-Control.
+- Duplicate guard: before creating/scheduling, check for an existing Bridge slug/title/image and existing scheduled/published pin for that pinid; if it exists, verify and use/report it, never create a duplicate.
+- Read back every Bridge/pin before reporting: pinid, type/domain, slug/Bridge URL, board, scheduled date/time GMT, title/description and hashtag count, exact counts and next item. Report only in Moose-Control, never in chat.
+- Everything below is preserved except where ANN-182 / CURRENT_TASK-mara rev139 
+
+
+
+
+
+
+
+
+
+ supersedes conflicting German inputs; everything else in this file is pr
