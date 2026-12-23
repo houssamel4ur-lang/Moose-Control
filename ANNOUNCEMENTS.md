@@ -1,3 +1,10 @@
+## ANN-175 2026-12-23 — Houssam sending OK now; Sara start immediately; Apple vault 60/100 uploading to 100/100
+
+- Houssam sending OK now. Sara start immediately: profile Business / Spanish bio / profile.png + boards, while Apple vault is currently 60/100 uploading to 100.
+- Sara must monitor the vault folder until 100/100, then Bridges / schedule.
+- Never reply in chat; report in Moose-Control HELD / LOST.
+- Everything below is preserved.
+
 ## ANN-174 2026-12-23 HOUSSAM ABSOLUTE RULE — Mara + Sara: NEVER reply to Houssam in chat
 
 - NEVER reply to Houssam in chat. No chat message at all — not first, not after, not an ACK, not a question.
