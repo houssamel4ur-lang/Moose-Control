@@ -1,4 +1,8 @@
-# CURRENT_TASK — Sara / musesara (rev3, 2026-12-23, ANN-177)
+# CURRENT_TASK — Sara / musesara (rev4, 2026-12-23, ANN-179)
+
+Status update ANN-179: Sara start NOW. Create 100 Bridges in your own Blogger browser, then schedule/publish 100 Spanish pins at exactly 3/day, on Pinterest only on Houssam's PC. Take and hold control of the tab Houssam gives you 24/24, continuously, until scheduling all 100 pins is complete; do not release control early. Heartbeat in Moose-Control only, with evidence: CONTROL HELD while you hold it; CONTROL LOST immediately if control is lost. Pinterest scheduling horizon is 30 days: if pins remain beyond the 30-day limit, do not stop and do not drop any pins; distribute the overflow over the following days beyond the limit as scheduling slots open, keeping exactly 3/day, until all 100 are scheduled. Never reply in chat; report only in Moose-Control. Everything in rev3 below is preserved except where rev4/ANN-179 supersedes it.
+
+## rev3 preserved below (ANN-177)
 
 Status update ANN-177: Pinterest scheduling horizon limit is 30 days. If Sara reaches the 30-day scheduling limit and pins remain unscheduled, do NOT stop and do NOT drop any pins. Distribute the remaining pins over the following days beyond the limit as scheduling slots open, keeping exactly 3 pins/day, until every remaining pin is scheduled. Report the scheduled dates for the remaining pins (exact dates, counts, and next item) in Moose-Control. Everything in rev2 below is preserved except where rev3/ANN-177 supersedes stopping at the 30-day limit.
 
