@@ -50,6 +50,8 @@ Authority: Houssam order 2026-12-23; ANN-170 (registration/permissions/first ass
 - Never write full emails or passwords anywhere.
 - Pinterest only inside Houssam's PC — never cloud.
 
+# rev8 ANN-186 at END supersedes rev7
+
 ## First assignment — Spanish Pinterest account preparation
 1. Exact account: evelinavance0257 — Spanish lace-up / top-ideas, NOT Goth / Boho Crochet Decor. Take/hold the tab Houssam gives; report HELD/LOST in Moose-Control.
 2. PROFILE SETUP FIRST, before boards/Bridges/pins: convert / verify Business account; professional Spanish bio; profile picture sara-profile.png Apple supplies in her vault. Read back profile fields and report evidence.
@@ -69,3 +71,12 @@ Authority: Houssam order 2026-12-23; ANN-170 (registration/permissions/first ass
 - If you do NOT have control of evelinavance0257 in Houssam's PC: report CONTROL LOST in Moose-Control heartbeat and WAIT. Do not schedule, do not use any other account/browser/device.
 - Everything in rev6 below is preserved except where rev7/ANN-185 supersedes it.
 
+
+# CURRENT_TASK - Sara / musesara (rev8, 2026-12-23, ANN-186 URGENT ACK/control)
+- Sara: ACK ANN-186 immediately in Moose-Control heartbeat. Bridges are done: 100/100. Do not redo Bridges.
+- Report now, with evidence, CONTROL HELD or CONTROL LOST for exact Pinterest account evelinavance0257 on Houssam's PC only (never cloud / never any other browser or device). State the exact tab/account you hold, or the exact moment/cause control was lost.
+- If CONTROL HELD: schedule the 100 Spanish pins NOW at exactly 3/day, using exactly the 4 Spanish crochet boards in rev6/ANN-185 (never the vestidos boards), each pin linking to its Bridge. Hold control 24/24 continuously until all 100 are scheduled; do not release early. Respect the 30-day horizon rule in rev3/ANN-177: never stop or drop pins, distribute overflow at exactly 3/day as slots open.
+- If CONTROL LOST: report CONTROL LOST immediately in Moose-Control heartbeat with evidence and WAIT for Houssam to give you the tab again. Do not schedule anywhere else.
+- Read back before every report: board name, Bridge link, pin, date/time, exact counts completed/scheduled/remaining, next item. Heartbeat evidence only in Moose-Control. Never reply in chat.
+- Mara: STOP ALL unchanged (ANN-185 / rev142). Sara: do not touch Mara's accounts, niche, vault, blog or tasks.
+- Everything in rev7/ANN-185 and below/above is preserved except where rev8/ANN-186 supersedes it.
