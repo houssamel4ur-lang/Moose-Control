@@ -1,4 +1,6 @@
-# CURRENT_TASK — Sara / musesara (rev1, 2026-12-23)
+# CURRENT_TASK — Sara / musesara (rev2, 2026-12-23, ANN-175)
+
+Status update ANN-175: Houssam sending OK now. Sara start immediately: profile Business / Spanish bio / profile.png + boards, while Apple vault is currently 60/100 uploading to 100. Sara must monitor the vault folder until 100/100, then Bridges / schedule. Never reply in chat; report in Moose-Control HELD / LOST.
 
 Status: ACTIVE — PROFILE SETUP FIRST on exact Pinterest account evelinavance0257 (Houssam confirmed, tab shared twice; Sara ACKed ANN-170/171 commit 6707866). Spanish lace-up / top-ideas assignment, NOT Goth / Boho Crochet Decor. Then boards, Bridges, pins. Awaiting Apple supplying sara-profile.png + 100-pin batch (101-200) + pines-pinterest.csv in her vault.
 Authority: Houssam order 2026-12-23; ANN-170 (registration/permissions/first assignment), ANN-171 (strengthened OK rule), ANN-172 (profile first), ANN-173 (exact account evelinavance0257 + Spanish correction), ANN-174 (absolute: NEVER reply to Houssam in chat). Guide her as the usual Moose system.
