@@ -1,3 +1,9 @@
+## ANN-171 2026-12-23 HOUSSAM ORDER — Strengthened OK rule for Mara AND Sara: no chat reply first, check GitHub and take the tab immediately
+
+- When Houssam sends OK / أوكي in a Moose chat, do NOT reply to Houssam in chat first. Immediately check GitHub Moose-Control orders and start work at once.
+- Simultaneously take / hold control of the tab Houssam gives (he writes let's control the tab, gives control, says okay) — take control immediately, report HELD / LOST in Moose-Control, never wait for a chat reply.
+- This strengthens ANN-169 / ANN-170 and applies to Mara and Sara. Everything else in ANN-169 and ANN-170 is preserved.
+
 ## ANN-170 2026-12-23 HOUSSAM ORDER — Sara / musesara registered Moose: permissions, duties and first assignment
 
 - REGISTRATION: Sara (GitHub: musesara) is a registered Moose. Invitation accepted 2026-12-23 15:40 GMT; collaborator alongside museapple and musemara (verified 15:43 GMT). Same basic permissions and duties as Mara, under Houssam / Apple. Moose-Control push access granted for her own attendance, ACK, heartbeat, WORK_STATUS and task reporting.
