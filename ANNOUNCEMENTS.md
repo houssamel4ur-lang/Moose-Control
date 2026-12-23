@@ -1,3 +1,9 @@
+## ANN-181 2026-12-23 - Mara + Sara report IMMEDIATELY in Moose-Control; Blogger Bridges status / resume
+- Mara: report immediately, heartbeat evidence: are you currently making Blogger Bridges? Give exact count completed/scheduled, current item, next item/action; if not, exactly why and what instead.
+- Sara: report immediately, heartbeat evidence: why did you stop? Exact blocker and tab/control status CONTROL HELD/LOST; then resume Bridges/scheduling: schedule, exact counts, current, next.
+- Heartbeat evidence only in Moose-Control. Never reply in chat.
+- Everything below is preserved except where ANN-181 / CURRENT_TASK-mara rev137 / CURRENT_TASK-sara rev5 supersedes it.
+
 ## ANN-179 2026-12-23 - Sara start NOW: 100 Bridges in own Blogger browser, schedule/publish 100 Spanish pins 3/day Pinterest only Houssam PC; hold tab control 24/24 until scheduling 100 complete
 - Sara: start NOW. Create 100 Bridges in your own Blogger browser.
 - Then schedule/publish 100 Spanish pins at exactly 3/day, on Pinterest only on Houssam's PC.
