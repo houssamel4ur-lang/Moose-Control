@@ -1,4 +1,4 @@
-# rev7 ANN-185 at END supersedes rev6
+# rev8 ANN-186 at END supersedes rev7
 # CURRENT_TASK - Sara / musesara (rev6, 2026-12-23, ANN-180 + ANN-178)
 - Sara: the vestidos boards are WRONG. Do NOT use them.
 - Use exactly these 4 Spanish crochet boards only: Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas.
