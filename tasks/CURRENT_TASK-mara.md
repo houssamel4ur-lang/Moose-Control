@@ -1,3 +1,10 @@
+## rev140 - 2026-12-23 17:58 GMT - ANN-183 Mara URGENT heartbeat NOW: Bridges claimed 100/100 17:34; report scheduling 022-100 exact
+- Mara: report NOW in Moose-Control heartbeat. Bridges claimed 100/100 at 17:34 GMT; verify and read back that claim with evidence.
+- Report scheduling 022-100: exact scheduled count, exact scheduled dates/times, CONTROL HELD or CONTROL LOST, and exact next item.
+- Continue scheduling at exactly 3/day with duplicate guard: never duplicate a pin/Bridge; read back count, dates/times and next item before reporting.
+- Never reply in chat. Report only in Moose-Control.
+- Everything below is preserved except where rev140/ANN-183 supersedes it.
+
 ## rev138 - 2026-12-23 - ANN-178 - PERMANENT: Pinterest only on Houssam's PC; Blogger only in Mara's own browser.
 - Mara: permanent rule. Pinterest only on Houssam's PC, never in a cloud browser and never in any other/device browser.
 - Blogger only in your own (Mara / Moose) browser.
