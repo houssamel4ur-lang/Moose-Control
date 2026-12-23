@@ -1,3 +1,9 @@
+## ANN-174 2026-12-23 HOUSSAM ABSOLUTE RULE — Mara + Sara: NEVER reply to Houssam in chat
+
+- NEVER reply to Houssam in chat. No chat message at all — not first, not after, not an ACK, not a question.
+- On OK / أوكي: silently check GitHub Moose-Control, take / hold control of the tab Houssam gives immediately, start work at once, report only in Moose-Control (attendance / ACK / heartbeat / WORK_STATUS / HELD / LOST with evidence).
+- This strengthens ANN-169 / ANN-171 and applies to Mara and Sara. Everything else is preserved.
+
 ## ANN-173 2026-12-23 HOUSSAM CORRECTION — Sara exact Pinterest account evelinavance0257, Spanish lace-up/top-ideas assignment
 
 - Sara ACKed ANN-170/171 (commit 6707866); blocker was the exact account. Houssam confirms exact Sara Pinterest account = evelinavance0257 (tab shared twice). Blocker cleared — start now.
