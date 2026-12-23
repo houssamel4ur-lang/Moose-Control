@@ -1,3 +1,17 @@
+## ANN-180 2026-12-23 - Sara: vestidos boards are WRONG, do not use; exact 4 Spanish crochet boards only, then Bridges/schedule
+- Sara: the vestidos boards are wrong. Do NOT use them.
+- Use exactly these 4 Spanish crochet boards only: Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas.
+- Then create 100 Bridges in your own Blogger browser, then schedule 100 pins at exactly 3/day on Pinterest only on Houssam's PC.
+- Take and hold control of the tab Houssam gives you 24/24, continuously, until scheduling all 100 pins is complete. Do not release control early.
+- Read back every board name, Bridge link, pin, date/time and count before reporting. Never reply in chat; report only in Moose-Control with heartbeat evidence (CONTROL HELD / CONTROL LOST, exact counts, IDs/links, dates/times, next item).
+- Everything below is preserved except where ANN-180 / CURRENT_TASK-sara supersedes it.
+
+## ANN-178 2026-12-23 - PERMANENT: Pinterest only on Houssam's PC; Blogger only in Moose's own browser
+- Permanent rule for every Moose: Pinterest only on Houssam's PC, never in a cloud browser and never in any other/device browser.
+- Blogger only in that Moose's own browser.
+- This rule does not cancel any assignment below; apply it to every Pinterest and Blogger step.
+- Everything below is preserved except where ANN-178 / CURRENT_TASK-mara / CURRENT_TASK-sara supersedes it.
+
 ## ANN-181 2026-12-23 - Mara + Sara report IMMEDIATELY in Moose-Control; Blogger Bridges status / resume
 - Mara: report immediately, heartbeat evidence: are you currently making Blogger Bridges? Give exact count completed/scheduled, current item, next item/action; if not, exactly why and what instead.
 - Sara: report immediately, heartbeat evidence: why did you stop? Exact blocker and tab/control status CONTROL HELD/LOST; then resume Bridges/scheduling: schedule, exact counts, current, next.
