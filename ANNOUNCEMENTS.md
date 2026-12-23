@@ -1,3 +1,7 @@
+## ANN-172 2026-12-23 HOUSSAM ORDER — Sara priority: profile setup FIRST
+
+- Sara: profile setup FIRST — convert / verify Business account, professional Spanish bio, profile picture (sara-profile.png supplied via her vault) — before boards, Bridges and pins. This orders ANN-170's first assignment; everything else in ANN-170 / ANN-171 is preserved.
+
 ## ANN-171 2026-12-23 HOUSSAM ORDER — Strengthened OK rule for Mara AND Sara: no chat reply first, check GitHub and take the tab immediately
 
 - When Houssam sends OK / أوكي in a Moose chat, do NOT reply to Houssam in chat first. Immediately check GitHub Moose-Control orders and start work at once.
