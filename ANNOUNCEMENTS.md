@@ -1,3 +1,10 @@
+## ANN-173 2026-12-23 HOUSSAM CORRECTION — Sara exact Pinterest account evelinavance0257, Spanish lace-up/top-ideas assignment
+
+- Sara ACKed ANN-170/171 (commit 6707866); blocker was the exact account. Houssam confirms exact Sara Pinterest account = evelinavance0257 (tab shared twice). Blocker cleared — start now.
+- CORRECTION: Sara's account is SPANISH lace-up / top-ideas, NOT Goth / Boho Crochet Decor. ANN-170's Spanish assignment stands as corrected here; Mara and her accounts/niche/tasks are preserved untouched.
+- PRIORITY PROFILE FIRST (ANN-172): Business account, professional Spanish bio, profile picture sara-profile.png Apple supplies in her vault — before boards, Bridges and pins.
+- THEN: 4 Spanish boards (Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas), ACK exact 100 Spanish pins 101-200 + pines-pinterest.csv Apple supplies in her vault, create 100 own Blogger Bridges first, schedule 3/day only in Houssam's PC, Spanish title, medium keyword description, exactly 5 Spanish hashtags, own Bridge only in link field, read back all fields, report IDs/dates + HELD/LOST immediately.
+
 ## ANN-172 2026-12-23 HOUSSAM ORDER — Sara priority: profile setup FIRST
 
 - Sara: profile setup FIRST — convert / verify Business account, professional Spanish bio, profile picture (sara-profile.png supplied via her vault) — before boards, Bridges and pins. This orders ANN-170's first assignment; everything else in ANN-170 / ANN-171 is preserved.
