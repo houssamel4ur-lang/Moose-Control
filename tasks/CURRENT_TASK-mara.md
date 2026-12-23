@@ -1,3 +1,9 @@
+## rev137 - 2026-12-23 - ANN-181 - Mara report IMMEDIATELY: Blogger Bridges status.
+- Mara: report immediately in Moose-Control heartbeat with evidence: are you currently making Blogger Bridges? Give exact count completed/scheduled, current item, and next item/action.
+- If not currently making Bridges, state exactly why and what you are doing instead, with tab/control status.
+- Heartbeat evidence only in Moose-Control. Never reply in chat.
+- Everything in rev136 below is preserved except where rev137/ANN-181 supersedes it.
+
 ## rev136 - 2026-12-23 - ANN-177 - Agent MUSE-01 Mara. Pinterest scheduling horizon limit 30 days.
 - Pinterest scheduling horizon limit is 30 days.
 - If Mara reaches the 30-day scheduling limit and pins remain unscheduled, do NOT stop and do NOT drop any pins.
