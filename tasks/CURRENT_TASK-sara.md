@@ -1,3 +1,4 @@
+# rev7 ANN-185 at END supersedes rev6
 # CURRENT_TASK - Sara / musesara (rev6, 2026-12-23, ANN-180 + ANN-178)
 - Sara: the vestidos boards are WRONG. Do NOT use them.
 - Use exactly these 4 Spanish crochet boards only: Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas.
@@ -61,3 +62,10 @@ Authority: Houssam order 2026-12-23; ANN-170 (registration/permissions/first ass
 5. Create 100 own Blogger Bridges first (pin image/title, Continue to the correct article, never direct cozyloops.site in a pin).
 6. Then schedule all 100 at 3/day only in Houssam's PC: Spanish title, medium keyword description, exactly 5 Spanish hashtags, own Bridge only in the link field, good title.
 7. Read back all fields; report IDs/dates + HELD/LOST immediately.
+# CURRENT_TASK - Sara / musesara (rev7, 2026-12-23, ANN-185)
+- Sara: Bridges 100/100 complete. Next: ONLY if you have control of Pinterest account evelinavance0257 in Houssam's PC, schedule 100 Spanish pins at exactly 3/day.
+- Each pin: your own Bridge link only; Spanish title and description; exactly 5 hashtags; correct crochet board only (the 4 exact Spanish crochet boards in rev6 below; never vestidos boards); duplicate guard before scheduling.
+- Read back every pin (board, Bridge link, title, date/time, count) and report heartbeat evidence in Moose-Control only. Never reply in chat.
+- If you do NOT have control of evelinavance0257 in Houssam's PC: report CONTROL LOST in Moose-Control heartbeat and WAIT. Do not schedule, do not use any other account/browser/device.
+- Everything in rev6 below is preserved except where rev7/ANN-185 supersedes it.
+
