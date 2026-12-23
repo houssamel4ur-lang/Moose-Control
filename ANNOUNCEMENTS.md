@@ -1,3 +1,4 @@
+## ANN-186 supersedes ANN-185 Sara rev8 Mara STOP unchanged
 ## ANN-185 supersedes ANN-184 Sara rev7 Mara rev142 STOP
 ## ANN-184 2026-12-23 18:55 GMT - Mara REOPEN: scheduled claimed 59/100, avabenitt control LOST 18:38; reopen/retake Pinterest on Houssam PC per REOPEN RULE
 - Mara: reopen/retake Pinterest control on Houssam's PC immediately per REOPEN RULE. Pinterest only on Houssam's PC; never in a cloud browser.
@@ -1700,3 +1701,12 @@ Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anyth
 
 
  supersedes conflicting German inputs; everything else in this file is pr
+## ANN-186 2026-12-23 19:55 GMT - Sara URGENT ACK/control: Bridges 100/100; report HELD/LOST evelinavance0257 on Houssam PC; if HELD schedule 100 Spanish 3/day NOW, if LOST report and WAIT; Mara STOP ALL unchanged
+- Sara: ACK ANN-186 immediately in Moose-Control heartbeat. Bridges are done: 100/100. Do not redo Bridges.
+- Report now, with evidence, CONTROL HELD or CONTROL LOST for exact Pinterest account evelinavance0257 on Houssam's PC only (never cloud / never any other browser or device). State the exact tab/account you hold, or the exact moment/cause control was lost.
+- If CONTROL HELD: schedule the 100 Spanish pins NOW at exactly 3/day, using exactly the 4 Spanish crochet boards in CURRENT_TASK-sara rev6/ANN-185 (never the vestidos boards), each pin linking to its Bridge. Hold control 24/24 continuously until all 100 are scheduled; do not release early. Respect the 30-day horizon rule in ANN-177: never stop or drop pins, distribute overflow at exactly 3/day as slots open.
+- If CONTROL LOST: report CONTROL LOST immediately in Moose-Control heartbeat with evidence and WAIT for Houssam to give you the tab again. Do not schedule anywhere else.
+- Read back before every report: board name, Bridge link, pin, date/time, exact counts completed/scheduled/remaining, next item. Heartbeat evidence only in Moose-Control. Never reply in chat.
+- Mara: STOP ALL unchanged (ANN-185 / CURRENT_TASK-mara rev142). Sara: do not touch Mara's accounts, niche, vault, blog or tasks.
+- CURRENT_TASK-sara rev8 is the governing Sara task. Everything below is preserved except where ANN-186 / CURRENT_TASK-sara rev8 supersedes it.
+
