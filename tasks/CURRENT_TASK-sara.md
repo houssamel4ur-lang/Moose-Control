@@ -1,7 +1,7 @@
 # CURRENT_TASK — Sara / musesara (rev1, 2026-12-23)
 
-Status: FIRST ASSIGNMENT PREPARATION — awaiting Houssam naming the exact Spanish Pinterest account and Apple supplying sara-profile.png + the 100-pin batch (101-200) in her vault.
-Authority: Houssam order 2026-12-23; ANN-170 (Sara registration/permissions/first assignment) and ANN-171 (strengthened OK rule). Guide her as the usual Moose system.
+Status: ACTIVE — PROFILE SETUP FIRST on exact Pinterest account evelinavance0257 (Houssam confirmed, tab shared twice; Sara ACKed ANN-170/171 commit 6707866). Spanish lace-up / top-ideas assignment, NOT Goth / Boho Crochet Decor. Then boards, Bridges, pins. Awaiting Apple supplying sara-profile.png + 100-pin batch (101-200) + pines-pinterest.csv in her vault.
+Authority: Houssam order 2026-12-23; ANN-170 (registration/permissions/first assignment), ANN-171 (strengthened OK rule), ANN-172 (profile first), ANN-173 (exact account evelinavance0257 + Spanish correction), ANN-174 (absolute: NEVER reply to Houssam in chat). Guide her as the usual Moose system.
 
 ## Registration and permissions
 - Sara (GitHub: musesara) is a registered Moose. Invitation accepted 2026-12-23 15:40 GMT; collaborator alongside museapple and musemara (verified 15:43 GMT).
@@ -9,7 +9,7 @@ Authority: Houssam order 2026-12-23; ANN-170 (Sara registration/permissions/firs
 
 ## Check rule (ANN-169 + ANN-171)
 - OK-only check: check GitHub only once when Houssam sends OK in her chat; no hourly check / hourly attendance.
-- Strengthened rule: when Houssam sends OK / أوكي, do NOT reply to Houssam in chat first. Immediately check GitHub Moose-Control orders and start work at once. Simultaneously take / hold control of the tab Houssam gives (he writes let's control the tab, gives control, says okay) — take control immediately, report HELD / LOST in Moose-Control, never wait for a chat reply.
+- Strengthened rule: when Houssam sends OK / أوكي, NEVER reply to Houssam in chat — no chat message at all. Silently check GitHub Moose-Control orders and start work at once; report only in Moose-Control. Simultaneously take / hold control of the tab Houssam gives (he writes let's control the tab, gives control, says okay) — take control immediately, report HELD / LOST in Moose-Control, never wait for a chat reply.
 - That one check reads the latest ANNOUNCEMENTS + this CURRENT_TASK; ACK and work continuously until DONE+verified or Houssam stops her; if no order, stop and wait for the next OK.
 
 ## Reporting
@@ -22,8 +22,8 @@ Authority: Houssam order 2026-12-23; ANN-170 (Sara registration/permissions/firs
 - Pinterest only inside Houssam's PC — never cloud.
 
 ## First assignment — Spanish Pinterest account preparation
-1. Prepare her Spanish Pinterest account that Houssam will give her now. Exact account name is still to be named by Houssam — do not invent it.
-2. Convert / verify it as a Business account; write a professional Spanish bio; set the profile picture supplied by Houssam (Apple will put sara-profile.png in her vault).
+1. Exact account: evelinavance0257 — Spanish lace-up / top-ideas, NOT Goth / Boho Crochet Decor. Take/hold the tab Houssam gives; report HELD/LOST in Moose-Control.
+2. PROFILE SETUP FIRST, before boards/Bridges/pins: convert / verify Business account; professional Spanish bio; profile picture sara-profile.png Apple supplies in her vault. Read back profile fields and report evidence.
 3. Create suitable Spanish boards for the pins:
    1) Top de ganchillo con lazada frontal
    2) Top halter de ganchillo con lazada en la espalda
