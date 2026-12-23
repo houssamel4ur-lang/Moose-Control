@@ -1,3 +1,10 @@
+## ANN-184 2026-12-23 18:55 GMT - Mara REOPEN: scheduled claimed 59/100, avabenitt control LOST 18:38; reopen/retake Pinterest on Houssam PC per REOPEN RULE
+- Mara: reopen/retake Pinterest control on Houssam's PC immediately per REOPEN RULE. Pinterest only on Houssam's PC; never in a cloud browser.
+- Claimed state to verify first: scheduled 59/100, control LOST at 18:38 GMT on avabenitt. Verify the queue for 001-059 exactly: count, exact scheduled dates/times, and NO duplicates; do not re-schedule any item already scheduled.
+- Then continue scheduling 060-100 at exactly 3/day with duplicate guard: never duplicate a pin/Bridge; read back count, dates/times and next item before reporting.
+- Heartbeat in Moose-Control only: CONTROL HELD while you hold Houssam-PC Pinterest control, CONTROL LOST immediately if control is lost, with exact dates/times, exact scheduled count, next item, and any blocker. Never reply in chat.
+- Everything below is preserved except where ANN-184 / CURRENT_TASK-mara rev141 supersedes it.
+
 ## ANN-183 2026-12-23 17:56 GMT - Mara URGENT heartbeat NOW: Bridges claimed 100/100 17:34; report scheduling 022-100 exact
 - Mara: report NOW in Moose-Control heartbeat. Bridges claimed 100/100 at 17:34 GMT; verify and read back that claim with evidence.
 - Report scheduling 022-100: exact scheduled count, exact scheduled dates/times, CONTROL HELD or CONTROL LOST, and exact next item.
