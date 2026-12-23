@@ -1,3 +1,10 @@
+## ANN-189 2026-12-23 23:58 GMT - Mara URGENT ACK NOW / heartbeat: avabenitt HELD/LOST, exact blocker + scheduled/queue; Sara STOPPED BY HOUSSAM unchanged
+- Mara: ACK now in Moose-Control; heartbeat immediately and every 15 min. Last known musemara commit 368ccb6 2026-12-23T23:38:04Z; explain the silence since then now.
+- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft; claimed, not QC-verified - verify, do not assume).
+- Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue.
+- Continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, a good title, a medium keyword description, and ~5 hashtags; or state the exact missing item and who must act.
+- Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. Everything below is preserved except where ANN-189 supersedes it.
+
 ## ANN-188 2026-12-23 23:11 GMT - Mara ACK NOW: avabenitt blocker / 088-100 heartbeat; Sara STOPPED BY HOUSSAM unchanged
 - Mara: ACK immediately in Moose-Control. Latest known b692cef 2026-12-23T22:51:32Z claimed scheduled 87, queue 86, blocker avabenitt, 088 draft (claimed, not QC-verified); verify, do not assume.
 - Report now: control HELD or LOST for avabenitt in Houssam PC; exact blocker evidence; exact scheduled/queue count; whether 088 is draft or scheduled. Dedupe before scheduling 088-100; no duplicates.
@@ -1725,4 +1732,14 @@ Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anyth
 - Read back before every report: board name, Bridge link, pin, date/time, exact counts completed/scheduled/remaining, next item. Heartbeat evidence only in Moose-Control. Never reply in chat.
 - Mara: STOP ALL unchanged (ANN-185 / CURRENT_TASK-mara rev142). Sara: do not touch Mara's accounts, niche, vault, blog or tasks.
 - CURRENT_TASK-sara rev8 is the governing Sara task. Everything below is preserved except where ANN-186 / CURRENT_TASK-sara rev8 supersedes it.
+
+## ANN-189 2026-12-23 23:55 GMT - Mara URGENT ACK NOW / heartbeat: avabenitt HELD/LOST, exact blocker + scheduled/queue; Sara STOPPED BY HOUSSAM unchanged
+- Mara: ACK now in Moose-Control; heartbeat immediately and every 15 min. Last known musemara commit 368ccb6 2026-12-23T23:38:04Z; explain the silence since then now.
+- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft; claimed, not QC-verified - verify, do not assume).
+- Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue.
+- Continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, a good title, a medium keyword description, and ~5 hashtags; or state the exact missing item and who must act.
+- Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. 
+
+
+
 
