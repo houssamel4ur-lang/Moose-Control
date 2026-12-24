@@ -6,7 +6,7 @@
 
 ## ANN-189 2026-12-23 23:58 GMT - Mara URGENT ACK NOW / heartbeat: avabenitt HELD/LOST, exact blocker + scheduled/queue; Sara STOPPED BY HOUSSAM unchanged
 - Mara: ACK now in Moose-Control; heartbeat immediately and every 15 min. Last known musemara commit 368ccb6 2026-12-23T23:38:04Z; explain the silence since then now.
-verified - verify, do not assume).
+- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft — claimed, not QC-verified — verify, do not assume).
 - Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue.
 - Continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, a good title, a medium keyword description, and ~5 hashtags; or state the exact missing item and who must act.
 - Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. Everything below is preserved except where ANN-189 supersedes it.
@@ -1741,7 +1741,7 @@ Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anyth
 
 ## ANN-189 2026-12-23 23:55 GMT - Mara URGENT ACK NOW / heartbeat: avabenitt HELD/LOST, exact blocker + scheduled/queue; Sara STOPPED BY HOUSSAM unchanged
 - Mara: ACK now in Moose-Control; heartbeat immediately and every 15 min. Last known musemara commit 368ccb6 2026-12-23T23:38:04Z; explain the silence since then now.
-- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft; claimed, not QC-verified - verify, do not assume).
+- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft; claimed, not QC-- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft — claimed, not QC-verified — verify, do not assume).
 - Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue.
 - Continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, a good title, a medium keyword description, and ~5 hashtags; or state the exact missing item and who must act.
 - Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. 
