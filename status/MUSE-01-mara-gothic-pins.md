@@ -8824,3 +8824,12 @@ BLOCKER avabenitt Pinterest control lost (browser flipped to crochet school/Hous
 
 
 
+HEARTBEAT 2026-12-24 14:55 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Ava pin 088 draft unscheduled, not resumed; counts frozen; no Pinterest retry
+DONE/TOTAL Ava pins 87/100; bridges 1/100; Blogger posts 0
+EVIDENCE Refresh 14:52-14:54 GMT verified identity musemara, ANN-195 (commit dede2e6), CURRENT_TASK rev143, repo head e852b13; previous heartbeats 14:38 GMT commit 33bcd92 and 14:41 GMT commit e852b13; no new pin/board/account evidence
+CONTROL LOST (avabenitt)
+NEXT Wait for Apple/Houssam to restore/authorise avabenitt control or issue a later instruction; next heartbeat ≤15m; do not retry Pinterest
+BLOCKER avabenitt Pinterest control lost (browser flipped to crochet school/Houssam_El_Ouardy on 2026-12-23 ~22:50 GMT); clearing condition: Houssam presents avabenitt tab/OK or Apple issues superseding instruction
