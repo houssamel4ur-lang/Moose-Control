@@ -9119,3 +9119,12 @@ EVIDENCE prior head https://github.com/houssamel4ur-lang/Moose-Control/commit/c4
 CONTROL LOST
 NEXT verify queue 86 then schedule 088 from its draft, then 089-100 at 3/day 09:00/14:00/19:00 GMT, once avabenitt control is presented and Houssam says OK
 BLOCKER avabenitt control lost; clearing needs Houssam presenting the avabenitt tab and saying OK, or Apple issuing a superseding revision; recheck every 5 minutes in GitHub only
+HEARTBEAT 2026-12-24 23:41 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold awaiting avabenitt control restoration; avabenitt scheduling 088-100 not started/resumed
+DONE/TOTAL 87/100 claimed not QC-verified; remaining 088-100; scheduled-count discrepancy carried: 87/100 claimed vs scheduled 59/100 claimed in tails
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-195 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6) https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev143 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad); previous heartbeat 23:22 GMT status commit 52423f3 / WORK_STATUS commit 83ced3d; attendance 23:01 GMT late commit 8f87921 present, next attendance 00:00 GMT not due
+CONTROL LOST (avabenitt; GitHub musemara held)
+NEXT Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction, then queue verify/dedupe (reload if partial) before scheduling 088 from its draft then 089-100
+BLOCKER avabenitt control lost; clearing: Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
