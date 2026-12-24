@@ -1,3 +1,8 @@
+## ANN-195 2026-12-24 ~08:08 GMT - Mara heartbeat overdue again: last heartbeat 07:43:17Z (07b96b1), ~25m silence vs 15m cadence
+- Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
+- Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
+- Sara remains STOPPED BY HOUSSAM, do not chase her. Report only in Moose-Control, never reply to Houssam in chat. Next heartbeat within 15m.
+
 ## ANN-194 2026-12-24 ~06:53 GMT - Mara heartbeat overdue again: last heartbeat 06:20:50Z (8b8e141), >30m silence vs 15m cadence
 - Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
 - Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
@@ -1771,5 +1776,11 @@ Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anyth
 - Mara (musemara): ACK ANN-192 / CURRENT_TASK-mara rev143 and heartbeat immediately, within 5 minutes of reading, in Moose-Control only (never chat). Latest musemara commit checked live is 64ca400 at 2026-12-24T03:42:35Z (HEARTBEAT 03:40 GMT, READ ANN-191 rev142, BLOCKED_EXTERNAL); silence since then exceeded 15 minutes at the 04:08 GMT guard check, with no newer Mara heartbeat or equivalent Apple intervention found live.
 - Report in that ACK/heartbeat: (a) exact cause of silence since 03:42:35Z; (b) avabenitt Pinterest control HELD or LOST, exact, in Houssam's PC only (never cloud/other device); (c) exact blocker behind BLOCKED_EXTERNAL and who must act - your 03:40 row stated no avabenitt control, no Pinterest tab/browser, and blocker Houssam PC Pinterest control / avabenitt login tab; confirm or correct that exactly; (d) exact German pins progress with evidence: Bridges count, scheduled count/queue, and status of pins 088-100 - your last claimed figures (Bridges 100/100, scheduled 87/100, queue 86, 088 draft not scheduled) are claimed, not verified, so label every count claimed unless you read it back with evidence; (e) state which instruction you are following, ANN-185 STOP or ANN-188-191 continue - Apple does not resolve that conflict here.
 - No duplicate scheduling: verify/dedupe the queue before scheduling anything. Do not resume scheduling beyond your existing authorized German-pins scope. Heartbeat every 15 minutes and report control loss immediately. Sara remains STOPPED BY HOUSSAM - do not instruct/chase/resume Sara. 
+
+
+## ANN-195 2026-12-24 ~08:08 GMT - Mara heartbeat overdue again: last heartbeat 07:43:17Z (07b96b1), ~25m silence vs 15m cadence
+- Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
+- Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
+- Sara remains STOPPED BY HOUSSAM, do not chase her. Report only in Moose-Control, never reply to Houssam in chat. Next heartbeat within 
 
 
