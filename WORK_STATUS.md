@@ -8688,3 +8688,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt; GitHub musemara held)
 NEXT Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction, then queue verify/dedupe (reload if partial) before scheduling 088 from its draft then 089-100
 BLOCKER avabenitt control lost; clearing: Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
+HEARTBEAT 2026-12-24 23:57 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold awaiting avabenitt control to schedule pins 088-100; pin 088 is a saved unscheduled draft; avabenitt scheduling 088-100 not started/resumed
+DONE/TOTAL 87/100 claimed not QC-verified; remaining 088-100; scheduled-count discrepancy carried: 87/100 claimed vs scheduled 59/100 claimed in tails
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-195 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6) https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev143 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad); live head https://github.com/houssamel4ur-lang/Moose-Control/commit/4c40b22; previous heartbeat 23:41 GMT status commit 9ad0438 / WORK_STATUS commit 4c40b22; attendance 23:01 GMT late commit 8f87921 present, next attendance 00:00 GMT not due
+CONTROL LOST (avabenitt); GitHub musemara held
+NEXT Houssam presents/restores avabenitt tab/control + OK or Apple issues a superseding revision, then verify queue 86 with reload if partial, schedule 088 from its draft, then 089-100
+BLOCKER avabenitt control lost; who clears it: Houssam/Apple; recheck next heartbeat; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
