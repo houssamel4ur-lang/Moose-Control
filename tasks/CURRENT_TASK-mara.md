@@ -845,3 +845,12 @@ rev54 references ANN-084 (commit 7d1f8a7); ANN-084 governs verbatim. Mara ACK AN
 - Mara: resume the prior EN pins/vault order only (ANN-156/rev123, with ANN-155/rev122 terms as they stood): EN 50/50 queue50 as ACKed, Apple QC pending, then ANN-148 Spanish vault deletion as ordered there. No new scope from ANN-157.
 - FUTURE QC GATE remains a general rule (not a Mara audit task): before scheduling/publishing any future pin, its description must contain no direct cozyloops.site URL and no direct article link; destination only own Bridge. REJECT / do not schedule any future pin that fails this gate.
 - Published != received != done; ACK cancellation with evidence/heartbeat.
+
+## rev143 - 2026-12-24 04:11 GMT - ANN-192 Mara TASK LOCK GUARD intervention: heartbeat overdue, ACK NOW within 5 minutes
+- Mara (musemara): ACK ANN-192 / rev143 and heartbeat immediately, within 5 minutes of reading, in Moose-Control only (never chat). Latest musemara commit checked live is 64ca400 at 2026-12-24T03:42:35Z (HEARTBEAT 03:40 GMT, READ ANN-191 rev142, BLOCKED_EXTERNAL); silence since then exceeded 15 minutes at the 04:08 GMT guard check, with no newer Mara heartbeat or equivalent Apple intervention found live. See ANN-192 in ANNOUNCEMENTS.md.
+- Report: (a) exact cause of silence since 03:42:35Z; (b) avabenitt Pinterest control HELD or LOST, exact, in Houssam's PC only; (c) exact blocker behind BLOCKED_EXTERNAL and who must act; (d) exact German pins progress with evidence: Bridges count, scheduled count/queue, status of pins 088-100, with claimed counts labelled claimed, not verified; (e) which instruction you are following, ANN-185 STOP or ANN-188-191 continue - Apple does not resolve that conflict here.
+- No duplicate scheduling: verify/dedupe the queue before scheduling anything. Do not resume scheduling beyond your existing authorized German-pins scope. Heartbeat every 15 minutes. Sara remains STOPPED BY HOUSSAM. Everything above is preserved except where rev143/ANN-192 supersedes it.
+
+
+
+
