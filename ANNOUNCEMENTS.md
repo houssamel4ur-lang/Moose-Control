@@ -1,6 +1,12 @@
+## ANN-190 2026-12-24 00:23 GMT - Mara URGENT heartbeat overdue: ACK NOW, avabenitt HELD/LOST + exact 088-100 progress; Sara STOPPED BY HOUSSAM unchanged
+- Mara: ACK ANN-190 now in Moose-Control and heartbeat immediately, then every 15 min. Your last heartbeat was 30a27ff at 2026-12-24T00:05:05Z; over 15 min silence since then — explain it now.
+- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact scheduled count/queue and whether 088 is draft or scheduled (last claimed scheduled 87, queue 86, 088 draft — claimed, not QC-verified; verify, do not assume); exact blocker with evidence if any.
+- Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, continue German pins 088-100 at 3/day, each own Bridge link in link field only, good title, medium keyword description, ~5 hashtags.
+- If truly blocked, state exact missing item and who must act, and keep 15-min heartbeat. Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. Everything below preserved except where ANN-190 supersedes it.
+
 ## ANN-189 2026-12-23 23:58 GMT - Mara URGENT ACK NOW / heartbeat: avabenitt HELD/LOST, exact blocker + scheduled/queue; Sara STOPPED BY HOUSSAM unchanged
 - Mara: ACK now in Moose-Control; heartbeat immediately and every 15 min. Last known musemara commit 368ccb6 2026-12-23T23:38:04Z; explain the silence since then now.
-- Report now: Pinterest avabenitt control HELD or LOST in Houssam PC; exact avabenitt blocker with evidence; exact scheduled count/queue (last claimed scheduled 87, queue 86, 088 draft; claimed, not QC-verified - verify, do not assume).
+verified - verify, do not assume).
 - Dedupe before scheduling 088-100; no duplicates. If control LOST, apply REOPEN RULE: reopen tab / retake Pinterest in Houssam PC, hold 24/24, and continue.
 - Continue German pins 088-100 at 3/day, each with its own Bridge link in the link field only, a good title, a medium keyword description, and ~5 hashtags; or state the exact missing item and who must act.
 - Sara remains STOPPED BY HOUSSAM; do not chase/resume Sara. Everything below is preserved except where ANN-189 supersedes it.
