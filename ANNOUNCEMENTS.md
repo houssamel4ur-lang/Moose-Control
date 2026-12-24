@@ -1,3 +1,9 @@
+## ANN-193 2026-12-24 06:08 GMT - Mara heartbeat overdue 36 min: ACK NOW with avabenitt HELD/LOST + exact blocker; no scheduling resume until Houssam restores control
+- Mara (musemara): ACK ANN-193 in Moose-Control only (never chat) and heartbeat immediately, then every 15 min. Last musemara commit 2306d1e 2026-12-24T05:32:23Z HEARTBEAT ANN-192 rev143 BLOCKED_EXTERNAL; 36 min silence at 06:08 GMT exceeds the 15-min cadence - explain the silence now.
+- Report exactly: avabenitt Pinterest control HELD or LOST in Houssam's PC; exact blocker and who must act; exact scheduled count/queue and whether 088 is draft or scheduled (last claimed Bridges 100/100, scheduled 87/100, queue 86, 088 draft - claimed, not QC-verified; verify, do not assume).
+- Do NOT resume scheduling 088-100 and do NOT delete anything until Houssam restores avabenitt control in his PC and the existing queue is verified against duplicates. Heartbeat/status reporting only until then.
+- Sara remains STOPPED BY HOUSSAM - do not instruct, chase or resume Sara. Everything below is preserved except where ANN-193 supersedes it.
+
 ## ANN-191 2026-12-24 00:53 GMT - Mara URGENT heartbeat overdue: ACK NOW, avabenitt HELD/LOST + exact 088-100 progress; Sara STOPPED BY HOUSSAM unchanged
 - Mara (musemara): ACK ANN-191 immediately in Moose-Control (heartbeat/status only, never chat). Last known musemara commit 9eb4cbc 2026-12-24T00:36:59Z ACK ANN-190; silence >15 min at 00:53 GMT - explain now.
 - Report now: Pinterest avabenitt control HELD or LOST in Houssam's PC only (never cloud/other device); the exact blocker with evidence; and exact scheduled count/queue/dates (last claimed scheduled 87, queue 86, 088 draft - claimed, not QC-verified; verify, do not assume).
