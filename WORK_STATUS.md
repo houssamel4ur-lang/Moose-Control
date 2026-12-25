@@ -9055,3 +9055,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt); GitHub musemara HELD
 NEXT recheck/refresh ANNOUNCEMENTS.md and tasks/CURRENT_TASK-mara.md; wait for Houssam to present/restore avabenitt tab/control + OK or Apple superseding instruction in ANNOUNCEMENTS.md, then queue verify/dedupe (reload if partial) before scheduling 088 from draft then 089-100
 BLOCKER avabenitt control lost, no clearance under ANN-195; cleared by Houssam restoring/presenting avabenitt tab/control + OK or Apple superseding instruction; recheck next 15-min check
+
+HEARTBEAT 2026-12-25 17:04 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only while blocked, no scheduling resume until avabenitt control restored and queue verified
+DONE/TOTAL counts frozen/conflicting/unverified, remaining 088-100 not scheduled
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6 https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad https://github.com/houssamel4ur-lang/Moose-Control/commit/678a813 https://github.com/houssamel4ur-lang/Moose-Control/commit/c29596f
+CONTROL LOST
+NEXT heartbeat within 15m, attendance 18:00 GMT
+BLOCKER avabenitt control lost, clears when Houssam restores avabenitt tab/control in his PC and queue verified, or Apple supersedes rev143
