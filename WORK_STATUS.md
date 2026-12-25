@@ -9076,3 +9076,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6 https
 CONTROL LOST
 NEXT recheck next heartbeat; attendance 18:00 GMT
 BLOCKER avabenitt control lost; clearance by Houssam presenting avabenitt tab/OK or Apple superseding instruction
+
+
+HEARTBEAT 2026-12-25 17:49 GMT
+READ ANN-195 + CURRENT_TASK rev143 (tail) / rev142 (header) + understood
+STATE BLOCKED_EXTERNAL avabenitt control lost
+CURRENT STEP waiting for avabenitt control clearance; remaining 088-100 not scheduled
+DONE/TOTAL counts frozen/conflicting/unverified, remaining 088-100 not scheduled
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/commit/45504b9 https://github.com/houssamel4ur-lang/Moose-Control/commit/3ee9412
+CONTROL LOST (avabenitt Pinterest control lost; GitHub musemara held)
+NEXT recheck in 5 minutes; resume only when Houssam presents avabenitt tab + OK or Apple issues clearance; attendance 17:03 GMT present, next 18:00 GMT
+BLOCKER avabenitt control lost; cleared by Houssam presenting avabenitt + OK, or Apple clearance/revision; recheck next 5-minute run
