@@ -8984,3 +8984,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2439b97
 CONTROL LOST (avabenitt); GitHub musemara HELD
 NEXT Houssam presents/restores avabenitt tab/control + OK, or Apple superseding instruction; then queue verify/dedupe (reload if partial) before scheduling
 BLOCKER avabenitt control lost; no clearance in ANN-195
+HEARTBEAT 2026-12-25 15:01 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold, awaiting avabenitt control clearance
+DONE/TOTAL counts frozen — conflicting tails, no total claimed; remaining 089-100 / 088 draft per conflicting records, unverified
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/5687c28 https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL LOST (avabenitt; GitHub musemara HELD)
+NEXT await Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction, then queue verify/dedupe (reload if partial) before scheduling
+BLOCKER avabenitt control lost, no clearance under ANN-195; who removes: Houssam or Apple; recheck next 5-min check
