@@ -9529,3 +9529,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6 https
 CONTROL LOST
 NEXT heartbeat within 15m, attendance 18:00 GMT
 BLOCKER avabenitt control lost, clears when Houssam restores avabenitt tab/control in his PC and queue verified, or Apple supersedes rev143
+
+
+HEARTBEAT 2026-12-25 17:30 GMT
+READ ANN-195 rev143
+STATE BLOCKED_EXTERNAL avabenitt control lost
+CURRENT STEP waiting for avabenitt control clearance; remaining 088-100 not scheduled
+DONE/TOTAL counts frozen/conflicting/unverified, remaining 088-100 not scheduled
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6 https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad https://github.com/houssamel4ur-lang/Moose-Control/commit/678a813
+CONTROL LOST
+NEXT recheck next heartbeat; attendance 18:00 GMT
+BLOCKER avabenitt control lost; clearance by Houssam presenting avabenitt tab/OK or Apple superseding instruction
