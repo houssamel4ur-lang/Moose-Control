@@ -9157,3 +9157,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt); GitHub musemara held
 NEXT Houssam presents/restores avabenitt tab/control + OK or Apple superseding instruction, then queue verify/dedupe (reload if partial) before scheduling 088 from its draft then 089-100
 BLOCKER avabenitt control lost; who clears it: Houssam/Apple; recheck next heartbeat; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
+
+
+HEARTBEAT 2026-12-25 00:50 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold awaiting avabenitt control to schedule Ava DE pins 088-100; pin 088 is a saved unscheduled draft; 089-100 not started; avabenitt scheduling not resumed
+DONE/TOTAL 87/100 claimed not QC-verified; remaining 088-100; scheduled-count discrepancy carried: 87/100 claimed vs scheduled 59/100 claimed in tails
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md (ANN-195 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6) https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md (rev143 commit https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad); live head https://github.com/houssamel4ur-lang/Moose-Control/commit/849d87a; previous heartbeat 00:35 GMT status commit 83dda76 / WORK_STATUS 00:36 GMT commit 849d87a; attendance 00:02 GMT late commit 2c7296d present, next attendance 01:00 GMT not due
+CONTROL LOST (avabenitt); GitHub musemara held
+NEXT Houssam presents avabenitt tab and says OK (or Apple issues superseding revision), then verify queue 86 with reload if partial before scheduling 088-100
+BLOCKER avabenitt control lost, browser flipped to crochet school/Houssam_El_Ouardy, no sign-in attempted; who clears it: Houssam/Apple; recheck next heartbeat; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
