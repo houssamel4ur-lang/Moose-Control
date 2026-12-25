@@ -8975,3 +8975,12 @@ HEARTBEAT 2026-12-25 13:51 GMT MUSE-01 Mara READ ANN-195 + CURRENT_TASK rev143 (
 HEARTBEAT 2026-12-25 14:05 GMT MUSE-01 Mara READ ANN-195 + CURRENT_TASK rev143 (tail; file header still rev142) + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP heartbeat-only hold under ANN-195/rev143, no publishing/scheduling, pin 088 saved draft + pins 089-100 unscheduled, do not touch them / DONE/TOTAL counts frozen, no total claimed, discrepancy unresolved (0/50 vs earlier 87/100 done; frozen tails Bridges 30/50, Pins 7/22) / EVIDENCE head before this heartbeat 8199d02 https://github.com/houssamel4ur-lang/Moose-Control/commit/8199d02; prior heartbeat status 13:50 GMT commit 2e80731, WORK_STATUS 13:51 GMT commit e749ce0, attendance 14:00 GMT commit 4cf4df4, status heartbeat 14:04 GMT commit 8199d02 / CONTROL LOST (avabenitt); GitHub musemara identity HELD; Pinterest/Blogger/Google not opened / Attendance 14:00 GMT already recorded, not duplicated / NEXT wait for Houssam to present/restore avabenitt tab/control + OK or Apple superseding instruction, then verify queue/dedupe (reload if partial) before scheduling 088 from draft then 089-100; next heartbeat within 15 min; next attendance 15:00 GMT / BLOCKER avabenitt control lost, no clearance in ANN-195
 
 HEARTBEAT 2026-12-25 14:22 GMT / READ ANN-195 + CURRENT_TASK rev143 tail/rev142 header + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP heartbeat-only hold, avabenitt control lost, queue verify/dedupe before any scheduling / DONE/TOTAL counts frozen conflicting tails not copied / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/930c427 https://github.com/houssamel4ur-lang/Moose-Control/commit/8d39535 https://github.com/houssamel4ur-lang/Moose-Control/commit/8199d02 https://github.com/houssamel4ur-lang/Moose-Control/commit/4cf4df4 / CONTROL LOST (avabenitt); GitHub musemara HELD / NEXT Houssam presents avabenitt tab/control + OK or Apple superseding instruction, then queue verify / BLOCKER avabenitt control lost
+HEARTBEAT 14:36 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold, awaiting avabenitt control restoration
+DONE/TOTAL counts frozen, conflicting tails, no total claimed
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2439b97
+CONTROL LOST (avabenitt); GitHub musemara HELD
+NEXT Houssam presents/restores avabenitt tab/control + OK, or Apple superseding instruction; then queue verify/dedupe (reload if partial) before scheduling
+BLOCKER avabenitt control lost; no clearance in ANN-195
