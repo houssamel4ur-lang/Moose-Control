@@ -9507,3 +9507,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt); GitHub musemara HELD
 NEXT recheck/refresh ANNOUNCEMENTS.md and tasks/CURRENT_TASK-mara.md; wait for Houssam to present/restore avabenitt tab/control + OK or Apple superseding instruction in ANNOUNCEMENTS.md, then queue verify/dedupe (reload if partial) before scheduling 088 from draft then 089-100
 BLOCKER avabenitt control lost, no clearance under ANN-195; cleared by Houssam restoring/presenting avabenitt tab/control in his PC + OK or Apple superseding instruction; recheck next 5-min check
+
+
+HEARTBEAT 2026-12-25 16:46 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold, awaiting avabenitt control restoration/clearance
+DONE/TOTAL counts frozen/conflicting/unverified - no count copied as fact; remaining 088-100 unscheduled per tails
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/commit/dede2e6 https://github.com/houssamel4ur-lang/Moose-Control/commit/021acad https://github.com/houssamel4ur-lang/Moose-Control/commit/4ee5643 https://github.com/houssamel4ur-lang/Moose-Control/commit/4bd5947
+CONTROL LOST (avabenitt); GitHub musemara HELD
+NEXT recheck/refresh ANNOUNCEMENTS.md and tasks/CURRENT_TASK-mara.md; wait for Houssam to restore/present avabenitt tab/control + OK or Apple superseding instruction in ANNOUNCEMENTS.md, then queue verify/dedupe (reload if partial) before 088 draft then 089-100
+BLOCKER avabenitt control lost, no clearance under ANN-195; cleared by Houssam restoring/presenting avabenitt tab/control + OK or Apple superseding instruction; recheck next 15-min check
