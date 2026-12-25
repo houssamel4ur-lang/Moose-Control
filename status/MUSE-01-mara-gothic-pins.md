@@ -9168,3 +9168,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt); GitHub musemara held
 NEXT Houssam presents avabenitt tab and says OK (or Apple issues superseding revision), then verify queue 86 with reload if partial before scheduling 088-100
 BLOCKER avabenitt control lost, browser flipped to crochet school/Houssam_El_Ouardy, no sign-in attempted; who clears it: Houssam/Apple; recheck next heartbeat; discrepancies carried: ANN-195 newer than ANN-192 referenced by rev143, CURRENT_TASK header rev142 / tail rev143, scheduled-count discrepancy above
+
+
+HEARTBEAT 2026-12-25 01:09 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Ava DE gothic pants pins 088-100 scheduling; pin 088 saved draft unscheduled, 089-100 not started
+DONE/TOTAL 87/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f81e870 (previous heartbeat head; ANN-195 commit dede2e6, rev143 commit 021acad)
+CONTROL LOST
+NEXT Wait for Houssam to present the avabenitt tab and say OK, or Apple to issue a new revision; then verify scheduled queue (86, reload if partial), schedule 088 from its draft, then 089-100 at 3/day 09:00/14:00/19:00 GMT
+BLOCKER avabenitt control lost: browser flipped to crochet school/Houssam_El_Ouardy in a cloud session 2026-12-23 about 22:50 GMT; removed only by Houssam presenting avabenitt control + OK, or Apple issuing a superseding revision; recheck every 5 minutes
