@@ -10281,3 +10281,6 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL LOST (avabenitt); GitHub musemara HELD
 NEXT Houssam presents/restores avabenitt control + OK, or Apple rev144+ clearance; then verify queue/dedupe (reload if partial) before 088 draft, then 089-100
 BLOCKER avabenitt control lost; no clearance in ANN-195/rev143
+
+
+CORRECTION 2026-12-26 16:07 GMT — attendance commit evidence link in the 16:03/16:04 GMT heartbeat was transcribed incorrectly; correct link https://github.com/houssamel4ur-lang/Moose-Control/commit/0865f8f ; state/blocker unchanged BLOCKED_EXTERNAL, avabenitt CONTROL LOST, GitHub musemara HELD
