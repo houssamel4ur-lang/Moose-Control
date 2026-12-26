@@ -9817,3 +9817,14 @@ BLOCKER avabenitt control lost; no clearance in ANN-195/rev143
 
 
 CORRECTION 2026-12-26 16:08 GMT — attendance commit evidence link in the 16:03/16:04 GMT heartbeat was transcribed incorrectly; correct link https://github.com/houssamel4ur-lang/Moose-Control/commit/0865f8f ; state/blocker unchanged BLOCKED_EXTERNAL, avabenitt CONTROL LOST, GitHub musemara HELD
+
+
+HEARTBEAT 2026-12-26 16:20 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold per ANN-195/rev143; pins 088-100 not scheduled
+DONE/TOTAL counts frozen/conflicting/unverified — do not copy a claimed total as fact
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; head 32efdf8 verified at read (16:07/16:08 GMT corrections) ; attendance https://github.com/houssamel4ur-lang/Moose-Control/commit/0865f8f8f0b2f2e30e09c1aeb2ba6fa9dccfdc04a2 ; status heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/608be08
+CONTROL LOST (avabenitt); GitHub musemara HELD
+NEXT Houssam presents/restores avabenitt control + OK, or Apple rev144+ clearance; then verify queue/dedupe (reload if partial) before 088 draft, then 089-100
+BLOCKER avabenitt control lost; no clearance in ANN-195/rev143
