@@ -9797,3 +9797,12 @@ EVIDENCE ANN-195 dede2e6, CURRENT_TASK rev143 021acad, prior heartbeats 31a15d1/
 CONTROL LOST (avabenitt)
 NEXT queue verify/dedupe (reload if partial) before scheduling 088 from its draft then 089-100 once control is restored/presented with OK or a superseding instruction arrives
 BLOCKER avabenitt control lost, no clearance under ANN-195
+HEARTBEAT 2026-12-26 02:00 GMT
+READ ANN-195 + CURRENT_TASK rev143 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat-only hold, pins 088-100 unscheduled
+DONE/TOTAL counts frozen/conflicting/unverified, no total claimed
+EVIDENCE ANN-195 dede2e6, CURRENT_TASK rev143 021acad, attendance 02:00 GMT 351d10b, prior heartbeats eee3ed1/1821665
+CONTROL LOST (avabenitt)
+NEXT queue verify/dedupe (reload if partial) before scheduling 088 from its draft then 089-100 once control is restored/presented with OK or a superseding instruction arrives; next heartbeat within 15 min, next attendance 03:00 GMT
+BLOCKER avabenitt control lost, no clearance under ANN-195
