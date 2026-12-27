@@ -1,3 +1,20 @@
+## ANN-197 2026-12-27 - Houssam order: Mara is German avabenitt; THE 100 German pins are already in her vault (verified live 100/100); no duplicate upload, no duplicate scheduling
+- Houssam order 2026-12-27: Mara is German, exact Pinterest account avabenitt. These are THE 100 German pins Mara must work with; they are already uploaded - do not re-upload duplicates: vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/week-01/ 001-DE.jpg-021-DE.jpg (21) plus vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 022-DE.jpg-100-DE.jpg (79). Apple verified live 2026-12-27 before this order: 21 + 79 = 100/100. Mara must verify vault 100/100 herself before work.
+- Claimed state to verify, not assume: Bridges claimed 100/100, scheduled claimed 87/100, and 088 draft claimed but NOT QC-verified. Never re-schedule duplicates.
+- Gate: Houssam must restore avabenitt control/tab in his PC and give OK. Only then: never reply in chat; silently check GitHub, ACK in Moose-Control, take/hold avabenitt Pinterest control in Houssam PC 24/24, and report HELD/LOST in Moose-Control.
+- Before scheduling 088-100, verify the existing scheduled queue/drafts exactly for duplicates and verify whether 088 is draft or scheduled. Then schedule only truly missing pins at 3/day 09:00/14:00/19:00 GMT, each pin's own Bridge only in the link field (no direct cozyloops.site URL in the description), German keyword-led title, medium keyword-rich description, exactly 5 hashtags. Read back account/board/image/title/description/destination/date/time before scheduling each pin.
+- Delete nothing. Heartbeat/report only in Moose-Control with exact counts/evidence/next/blocker and HELD/LOST. Pinterest only in Houssam PC, Blogger in own browser, GitHub in Apple cloud only.
+- Mara task: tasks/CURRENT_TASK-mara.md rev144. Everything below is preserved except where ANN-197 supersedes it.
+
+## ANN-196 2026-12-27 - Houssam order: Sara is Spanish (not German), evelinavance0257; THE 100 Spanish pins 101-es-200-es are already in her vault (verified live 100/100 + CSV); supersedes ANN-187
+- Houssam order 2026-12-27: Sara is Spanish, not German. Mara is German avabenitt. Sara's exact account is evelinavance0257.
+- These are THE 100 Spanish pins Sara must work with; they are already uploaded - do not re-upload duplicates: 101-es.jpg-200-es.jpg in vault/MUSE-02-sara-spanish-pins/inbox/lace-up-es/ plus pines-pinterest.csv (vault/MUSE-02-sara-spanish-pins/pines-pinterest.csv). Apple verified live 2026-12-27 before this order: lace-up-es/ lists 101-es.jpg through 200-es.jpg = 100/100, and pines-pinterest.csv is 101 lines (header + 100). Sara must verify vault count 100/100 and the CSV herself before work.
+- This supersedes ANN-187 and reconciles Sara's 2026-12-23 stop for this Spanish scope only when Houssam sends OK in Sara chat. On OK: never reply in chat; silently check GitHub, ACK in Moose-Control, take/hold evelinavance0257 Pinterest control in Houssam PC 24/24, and report HELD/LOST.
+- Verify the exact 4 Spanish crochet boards (never vestidos), verify claimed Bridges 100/100 with readback/QC, and verify the scheduled queue/drafts for duplicates before scheduling. Never re-schedule duplicates.
+- Schedule 100 Spanish pins at 3/day 09:00/14:00/19:00 GMT, each pin's own Bridge only in the link field, no cozyloops.site URL in the description, Spanish title led by keyword, medium keyword-rich description, exactly 5 Spanish hashtags. Read back account/board/image/title/description/destination/date/time before scheduling each pin.
+- Delete nothing. Heartbeat/report only in Moose-Control with exact counts/evidence/next/blocker. Pinterest only in Houssam PC, Blogger in own browser, GitHub in Apple cloud only.
+- Sara task: tasks/CURRENT_TASK-sara.md rev9. Everything below is preserved except where ANN-196 supersedes it.
+
 ## ANN-195 2026-12-24 ~08:08 GMT - Mara heartbeat overdue again: last heartbeat 07:43:17Z (07b96b1), ~25m silence vs 15m cadence
 - Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
 - Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
@@ -1778,6 +1795,7 @@ Stay on HOLD for new pin batches until Apple QC instruction. Do not delete anyth
 - No duplicate scheduling: verify/dedupe the queue before scheduling anything. Do not resume scheduling beyond your existing authorized German-pins scope. Heartbeat every 15 minutes and report control loss immediately. Sara remains STOPPED BY HOUSSAM - do not instruct/chase/resume Sara. 
 
 
+XTESTX
 ## ANN-195 2026-12-24 ~08:08 GMT - Mara heartbeat overdue again: last heartbeat 07:43:17Z (07b96b1), ~25m silence vs 15m cadence
 - Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
 - Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
