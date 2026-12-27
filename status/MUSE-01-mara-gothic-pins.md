@@ -11065,3 +11065,13 @@ STATE EXECUTING restore pins
 BLOCKER none/GitHub
 
 HEARTBEAT 2026-12-27 21:36 GMT / READ ANN-201 + CURRENT_TASK rev147 + understood / STATE EXECUTING / CURRENT STEP restore deleted avabenitt pins owned by claimed main run, this run heartbeat only / DONE/TOTAL deleted scheduled 29 to restore (recount 21:00 GMT scheduled 45/74), restored count UNKNOWN pending claimed run evidence, vault deletion 100/100 commit 306696f then vault revert 39c08a0 reported by claimed run / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/9cda273 https://github.com/houssamel4ur-lang/Moose-Control/commit/39c08a0 / CONTROL musemara HELD, avabenitt HELD owner tab (restore active) / NEXT claimed run completes restore + records IDs, Apple German set+replacement order / BLOCKER none for heartbeat; restore evidence owed by claimed run.
+
+HEARTBEAT 2026-12-27 21:51 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE EXECUTING
+CURRENT STEP restore exactly 29 deleted avabenitt scheduled pins (owned by claimed main run, active restore batch); delete nothing further
+DONE/TOTAL restored UNKNOWN/29 pending claimed run evidence; scheduled 45/74
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md
+CONTROL HELD (GitHub musemara; avabenitt held by claimed restore run, not rechecked here)
+NEXT claimed restore run evidence/readback 45+29=74; next heartbeat ~15 min; attendance 22:00 GMT
+BLOCKER restore evidence owed by claimed main run; TASK_LOCK.md no Mara/MUSE-01 line discrepancy stands for Apple
