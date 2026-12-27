@@ -1,3 +1,11 @@
+# rev147 ANN-201 STOP deletion, restore ALL deleted avabenitt pins; supersedes rev146/ANN-200; history preserved
+## rev147 - 2026-12-27 - ANN-201 Houssam STOPPED deletion and ordered restore ALL deleted avabenitt pins
+- Delete nothing further: no pins/images/boards/articles/account content. ANN-200 deletion permission is superseded immediately.
+- Mara-claimed state, verify not assume: Mara vault restored 100/100; 29 scheduled pins deleted, 45/74 remain scheduled in avabenitt.
+- When avabenitt Pinterest control is available, complete restoration of the 29 deleted scheduled pins: restore/re-schedule exactly those 29, no duplicates, then verify scheduled count, titles and dates/times with readback evidence (target scheduled total reconciles 45+29=74 unless evidence shows otherwise; report any discrepancy, do not delete to force it).
+- If control not available: heartbeat/report HELD/LOST in Moose-Control only, never reply chat, wait for control; do not delete or substitute. Sara unchanged blocked Pinterest control.
+- Everything below preserved as history except rev147/ANN-201 supersedes rev146/ANN-200 deletion.
+
 # rev146 ANN-200 deletion permission supersedes rev145 delete-nothing for old AVA only; history preserved
 ## rev146 - 2026-12-27 - ANN-200 Houssam explicit deletion permission: delete old AVA images/pins to avoid error
 - Delete old AVA pin images from Mara vault: vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 001-100 including week-01/ 001-DE.jpg-021-DE.jpg and 022-DE.jpg-100-DE.jpg. Verify counts before/after and report exact deleted counts/evidence in Moose-Control.
