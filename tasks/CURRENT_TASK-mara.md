@@ -1,3 +1,12 @@
+# rev144 ANN-197 supersedes rev143/rev142 for the German 100 scope below; history preserved
+## rev144 - 2026-12-27 - ANN-197 Houssam order: Mara is German avabenitt; THE 100 German pins are already in her vault (verified live 100/100)
+- Mara is German, exact Pinterest account avabenitt. These are THE 100 German pins Mara must work with; already uploaded - do not re-upload duplicates: vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/week-01/ 001-DE.jpg-021-DE.jpg (21) plus vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 022-DE.jpg-100-DE.jpg (79). Apple verified live 2026-12-27 before this order: 21 + 79 = 100/100. Mara: verify vault 100/100 yourself before work.
+- Claimed state to verify, not assume: Bridges claimed 100/100, scheduled claimed 87/100, 088 draft claimed but NOT QC-verified. Never re-schedule duplicates.
+- Gate: Houssam must restore avabenitt control/tab in his PC and give OK. Only then: never reply in chat; silently check GitHub, ACK in Moose-Control, take/hold avabenitt Pinterest control in Houssam PC 24/24, report HELD/LOST in Moose-Control.
+- Before scheduling 088-100, verify existing scheduled queue/drafts exactly for duplicates and whether 088 is draft or scheduled. Then schedule only truly missing pins 3/day 09:00/14:00/19:00 GMT, each own Bridge only in link field (no direct cozyloops.site URL in description), German keyword-led title, medium keyword-rich description, exactly 5 hashtags. Read back account/board/image/title/description/destination/date/time before scheduling each pin.
+- Delete nothing. Heartbeat/report only Moose-Control with exact counts/evidence/next/blocker and HELD/LOST. Pinterest only Houssam PC, Blogger own browser, GitHub Apple cloud only.
+- Everything below (rev143, rev142 and earlier history) is preserved except where rev144/ANN-197 supersedes it.
+
 # rev142 ANN-185 STOP supersedes rev141
 ## rev141 - 2026-12-23 18:55 GMT - ANN-184 Mara REOPEN: scheduled claimed 59/100, avabenitt control LOST 18:38; reopen/retake Pinterest on Houssam PC per REOPEN RULE
 - Mara: reopen/retake Pinterest control on Houssam's PC immediately per REOPEN RULE. Pinterest only on Houssam's PC; never in a cloud browser.
