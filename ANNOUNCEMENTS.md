@@ -1,3 +1,9 @@
+## ANN-198 2026-12-27 - Houssam CORRECTION superseding ANN-197 immediately: existing AVA pins are WRONG - Mara must NOT work with old AVA pins
+- Houssam correction 2026-12-27 superseding ANN-197 immediately: the existing AVA pins are WRONG. Mara must NOT work with the old AVA pins and must not schedule 088-100 from them. Delete nothing.
+- Mara will work with the German pins Houssam sent in the ChatGPT link. Apple is verifying/downloading that German set now and will upload it to Mara vault and publish a replacement order. Until that replacement order is published, Mara: do not schedule from the old AVA set, do not delete anything, heartbeat/report only in Moose-Control (never reply in chat) with exact counts/evidence/next/blocker and avabenitt HELD/LOST.
+- Sara ANN-196 is unchanged.
+- Mara task: tasks/CURRENT_TASK-mara.md rev145. Everything below is preserved as history except where ANN-198 supersedes ANN-197/rev144.
+
 ## ANN-197 2026-12-27 - Houssam order: Mara is German avabenitt; THE 100 German pins are already in her vault (verified live 100/100); no duplicate upload, no duplicate scheduling
 - Houssam order 2026-12-27: Mara is German, exact Pinterest account avabenitt. These are THE 100 German pins Mara must work with; they are already uploaded - do not re-upload duplicates: vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/week-01/ 001-DE.jpg-021-DE.jpg (21) plus vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 022-DE.jpg-100-DE.jpg (79). Apple verified live 2026-12-27 before this order: 21 + 79 = 100/100. Mara must verify vault 100/100 herself before work.
 - Claimed state to verify, not assume: Bridges claimed 100/100, scheduled claimed 87/100, and 088 draft claimed but NOT QC-verified. Never re-schedule duplicates.
