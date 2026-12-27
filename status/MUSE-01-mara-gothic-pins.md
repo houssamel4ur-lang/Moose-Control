@@ -11051,3 +11051,5 @@ EVIDENCE commit 306696f ANN-200 delete old AVA vault 001-100 (100 files changed)
 CONTROL musemara HELD / avabenitt HELD verified 19:49 GMT owner tab
 NEXT wrong scheduled/draft pin deletion + await German set
 BLOCKER German set pending Apple
+
+UPDATE 2026-12-27 20:54 GMT: avabenitt scheduled-pin deletion is PARTIAL — queue 74 -> 55 last observed at 20:54 GMT (19 deleted), further batch aborted, final count not confirmed, remaining old AVA scheduled/draft deletion still owed after queue recount.
