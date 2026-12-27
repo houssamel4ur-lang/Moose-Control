@@ -10588,3 +10588,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL GitHub musesara verified; no Pinterest opened, no Mara action
 NEXT await Apple/Houssam putting NEW correct Spanish pins in GitHub (different from old lace-up-es 101-200) + new ANN/rev, then verify exact files count before any upload
 BLOCKER correct pins missing/UNKNOWN in GitHub; old 101-200 must not be used
+
+HEARTBEAT 2026-12-27 19:58 GMT
+READ ANN-198 + CURRENT_TASK rev145 + understood; supersedes ANN-197/rev144 and ANN-195/rev143 for this ACK
+STATE BLOCKED_EXTERNAL
+CURRENT STEP heartbeat/report only; DO NOT schedule 088-100 from old AVA English set
+DONE/TOTAL claimed in ANN-198/rev145: Bridges 100/100, scheduled 87/100, 088 draft not QC; not verified by Mara in this run, no total independently claimed
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f5c4913 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL LOST (avabenitt); GitHub musemara HELD
+NEXT Apple verifies/downloads German pin set, uploads Mara vault, issues replacement order; Houssam presents/restores avabenitt control/tab + OK
+BLOCKER German set/vault/replacement order pending and avabenitt control lost
