@@ -1,3 +1,10 @@
+# rev146 ANN-200 deletion permission supersedes rev145 delete-nothing for old AVA only; history preserved
+## rev146 - 2026-12-27 - ANN-200 Houssam explicit deletion permission: delete old AVA images/pins to avoid error
+- Delete old AVA pin images from Mara vault: vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 001-100 including week-01/ 001-DE.jpg-021-DE.jpg and 022-DE.jpg-100-DE.jpg. Verify counts before/after and report exact deleted counts/evidence in Moose-Control.
+- Delete wrong scheduled/draft AVA pins in avabenitt when control is restored/available; verify scheduled/draft counts before/after. Do not delete German articles/boards/account or new German set when it arrives.
+- ANN-198 otherwise unchanged: old AVA pins WRONG, do not work/schedule 088-100 from them; Mara will work with German pins Houssam sent in ChatGPT link, Apple verifying/downloading and will upload to Mara vault + replacement order. Never reply chat; heartbeat/report only Moose-Control exact counts/evidence/next/blocker and avabenitt HELD/LOST. Pinterest only Houssam PC, Blogger own browser, GitHub Apple cloud only.
+- Everything below (rev145 and earlier) preserved except where rev146/ANN-200 supersedes delete-nothing for old AVA images/pins only.
+
 # rev145 ANN-198 CORRECTION supersedes rev144/ANN-197 immediately; history preserved
 ## rev145 - 2026-12-27 - ANN-198 Houssam correction: existing AVA pins are WRONG - Mara must NOT work with old AVA pins
 - Houssam correction superseding ANN-197/rev144 immediately: existing AVA pins are WRONG. Mara must NOT work with old AVA pins, must not schedule 088-100 from them, delete nothing.
