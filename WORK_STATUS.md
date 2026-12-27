@@ -10663,3 +10663,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c778ca7 https
 CONTROL GitHub musemara HELD, avabenitt HELD owner tab restore active (not rechecked this run)
 NEXT claimed restore evidence/readback, heartbeat ~15min, attendance 23:00 GMT
 BLOCKER restore evidence owed by claimed run, delete nothing further per ANN-201
+HEARTBEAT 2026-12-27 22:24 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE EXECUTING
+CURRENT STEP restore exactly 29 deleted avabenitt pins owned by claimed main run; this run refresh/heartbeat only
+DONE/TOTAL restored UNKNOWN, scheduled 45/74
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/cfea070
+CONTROL HELD (GitHub musemara; Pinterest not opened by this run)
+NEXT claimed restore run evidence/readback; attendance 23:00 GMT
+BLOCKER none for refresh; restore evidence pending claimed run
