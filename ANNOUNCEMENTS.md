@@ -1,3 +1,9 @@
+## ANN-201 2026-12-27 - Houssam STOPPED deletion and ordered restore ALL deleted avabenitt pins; delete nothing further
+- Houssam stopped ANN-200 deletion and ordered restoration of ALL deleted avabenitt pins. Supersedes ANN-200 for Mara/avabenitt immediately: delete nothing further (pins/images/boards/articles/account).
+- Mara-claimed, verify not assume: vault restored 100/100; 29 scheduled pins deleted, 45/74 remain scheduled.
+- Mara: when avabenitt control available, restore/re-schedule exactly the 29 deleted scheduled pins, no duplicates, verify scheduled count/titles/dates/times with readback evidence. If no control, heartbeat/report HELD/LOST in Moose-Control, never reply chat, do not delete/substitute.
+- Sara unchanged blocked Pinterest control. Mara task rev147. History below preserved except ANN-201 supersedes ANN-200 for Mara/avabenitt.
+
 ## ANN-200 2026-12-27 - Houssam explicit deletion permission: delete old wrong images of Sara and Mara to avoid error
 - Sara: in each existing Bridge 101-200 delete/remove the old wrong image and replace with correct vault lace-up-es N-es.jpg (vault/MUSE-02-sara-spanish-pins/inbox/lace-up-es/101-es.jpg..200-es.jpg, Houssam ZIPs hashes match). Verify each Bridge live, no duplicate Bridges. Then schedule per ANN-199/rev11 (evelinavance0257, 3/day 09/14/19 GMT, queue/draft duplicate check, own Bridge only, exactly 5 hashtags, full readback).
 - Mara: delete old AVA pin images from her vault (vault/MUSE-01-mara-gothic-pins/inbox/ava-pants-de/ 001-100, including week-01 001-021) and delete wrong scheduled/draft AVA pins in avabenitt when control is restored/available. Verify counts before/after. Do not delete German articles/boards/account or the new German set when it arrives. ANN-198 otherwise unchanged: do not work/schedule from old AVA pins; new German set pending Apple upload + replacement order.
