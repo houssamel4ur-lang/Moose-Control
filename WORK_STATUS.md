@@ -10654,3 +10654,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (GitHub musemara; avabenitt held by claimed restore run, not rechecked here)
 NEXT claimed restore run evidence/readback 45+29=74; next heartbeat ~15 min; attendance 22:00 GMT
 BLOCKER restore evidence owed by claimed main run; TASK_LOCK.md no Mara/MUSE-01 line discrepancy stands for Apple
+HEARTBEAT 2026-12-27 22:08 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE EXECUTING
+CURRENT STEP restore exactly 29 deleted avabenitt pins owned by claimed main run, this run heartbeat only
+DONE/TOTAL restored UNKNOWN pending claimed run evidence, scheduled 45/74 target 45+29=74, vault restored 100/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c778ca7 https://github.com/houssamel4ur-lang/Moose-Control/commit/9cda273 https://github.com/houssamel4ur-lang/Moose-Control/commit/d19e646 https://github.com/houssamel4ur-lang/Moose-Control/commit/c229e56
+CONTROL GitHub musemara HELD, avabenitt HELD owner tab restore active (not rechecked this run)
+NEXT claimed restore evidence/readback, heartbeat ~15min, attendance 23:00 GMT
+BLOCKER restore evidence owed by claimed run, delete nothing further per ANN-201
