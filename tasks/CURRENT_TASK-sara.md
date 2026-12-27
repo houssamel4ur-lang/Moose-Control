@@ -1,3 +1,12 @@
+# CURRENT_TASK - Sara / musesara (rev9, 2026-12-27, ANN-196) - Sara is Spanish, evelinavance0257, THE 100 Spanish pins already in vault
+- Houssam order 2026-12-27 (ANN-196): Sara is Spanish, not German. Mara is German avabenitt. Sara exact account: evelinavance0257.
+- THE 100 pins Sara must work with are already uploaded - do not re-upload duplicates: 101-es.jpg-200-es.jpg in vault/MUSE-02-sara-spanish-pins/inbox/lace-up-es/ plus pines-pinterest.csv (vault/MUSE-02-sara-spanish-pins/pines-pinterest.csv). Apple verified live 2026-12-27: lace-up-es/ = 100/100 (101-es through 200-es), CSV = 101 lines (header + 100). Sara: verify vault 100/100 and CSV yourself before work.
+- ANN-196 supersedes ANN-187 and reconciles the 2026-12-23 stop for this Spanish scope only when Houssam sends OK in Sara chat. On OK: never reply in chat; silently check GitHub, ACK in Moose-Control, take/hold evelinavance0257 Pinterest control in Houssam PC 24/24, report HELD/LOST.
+- Verify exact 4 Spanish crochet boards only (never vestidos): Top de ganchillo con lazada frontal; Top halter de ganchillo con lazada en la espalda; Ideas de tops de ganchillo para verano; Tops cortos de ganchillo con vaqueros y faldas. Verify claimed Bridges 100/100 with readback/QC and verify scheduled queue/drafts for duplicates before scheduling; never re-schedule duplicates.
+- Schedule 100 Spanish pins 3/day 09:00/14:00/19:00 GMT, each own Bridge only in link field, no cozyloops.site URL in description, Spanish title led by keyword, medium keyword-rich description, exactly 5 Spanish hashtags. Read back account/board/image/title/description/destination/date/time before scheduling each pin.
+- Delete nothing. Heartbeat/report only Moose-Control with exact counts/evidence/next/blocker. Pinterest only Houssam PC, Blogger own browser, GitHub Apple cloud only.
+- Everything below (rev8 and earlier history) is preserved except where rev9/ANN-196 supersedes it.
+
 # rev8 ANN-186 at END supersedes rev7
 # CURRENT_TASK - Sara / musesara (rev6, 2026-12-23, ANN-180 + ANN-178)
 - Sara: the vestidos boards are WRONG. Do NOT use them.
