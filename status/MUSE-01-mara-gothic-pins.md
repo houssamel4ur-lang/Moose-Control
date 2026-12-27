@@ -11102,3 +11102,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c778ca7 https
 CONTROL GitHub musemara HELD; avabenitt control not checked by this run / UNKNOWN
 NEXT claimed restore run evidence/readback; heartbeat about 15 minutes later; attendance 23:00 GMT
 BLOCKER restored count unverified pending claimed run evidence
+
+HEARTBEAT 2026-12-27 22:55 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE EXECUTING
+CURRENT STEP restore exactly 29 deleted avabenitt pins owned by claimed main run; heartbeat-only this run, no duplication
+DONE/TOTAL restored UNKNOWN pending claimed run evidence; scheduled 45/74 target 45+29=74; vault restored 100/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c139a5a
+CONTROL GitHub musemara HELD; avabenitt UNKNOWN (Pinterest not opened, owner PC only)
+NEXT claimed restore run evidence/readback; attendance 23:00 GMT
+BLOCKER restore evidence/readback owed by claimed main run; new German 100 inputs absent pending Apple upload/replacement order; arithmetic 3x15+5x15=120 vs 100 unresolved
