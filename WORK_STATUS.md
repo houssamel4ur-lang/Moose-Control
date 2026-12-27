@@ -10632,3 +10632,7 @@ CONTROL musemara HELD / avabenitt HELD verified 19:49 GMT owner tab
 NEXT wrong scheduled/draft pin deletion + await German set
 BLOCKER German set pending Apple
 UPDATE 2026-12-27 20:54 GMT: avabenitt scheduled-pin deletion is PARTIAL — queue 74 -> 55 last observed at 20:54 GMT (19 deleted), further batch aborted, final count not confirmed, remaining old AVA scheduled/draft deletion still owed after queue recount.
+
+OWNER ORDER 2026-12-27 20:58 GMT restore ALL deleted avabenitt pins; STOP further old-AVA pin deletion immediately; deleted scheduled 19 last observed (queue 74->55, final count unconfirmed); restore by recreating/rescheduling exact recorded pins after queue recount/dedupe in Houssam browser only; vault deletion 100/100 already done (commit 306696f), images recoverable from git history/local copies if needed.
+STATE EXECUTING
+BLOCKER avabenitt tab/control needed for recount/restore
