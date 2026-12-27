@@ -10691,3 +10691,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/d4e55f8
 CONTROL GitHub musemara HELD; avabenitt UNKNOWN (Pinterest not opened, owner PC only)
 NEXT claimed restore run evidence/readback; attendance 23:00 GMT
 BLOCKER restore evidence/readback owed by claimed main run; new German 100 inputs absent pending Apple upload/replacement order; arithmetic 3x15+5x15=120 vs 100 unresolved
+
+HEARTBEAT 2026-12-27 23:14 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE EXECUTING
+CURRENT STEP restore of 29 deleted scheduled pins owned by a separate claimed main run, this run heartbeat-only, no duplicate restore/deletion
+DONE/TOTAL restored count unverified — GitHub record claimed 0/29 vs local claims log 21/29 discrepancy, scheduled 45/74 claimed unverified, vault 100/100 claimed unverified
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/73c2927ddfa9ea06494388fedd627e6dbf93cc2f
+CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google not opened this run)
+NEXT main claimed run continues restore and reconciles counts, next heartbeat ~15 min after this one, next attendance 00:00 GMT
+BLOCKER count discrepancy unverified in GitHub and remaining restore inputs owned by main run, Apple/main run to reconcile
