@@ -1,3 +1,8 @@
+## ANN-202 2026-12-28 08:40 GMT - Mara heartbeat overdue: immediate heartbeat required
+- Mara: heartbeat immediately in Moose-Control only (never reply in chat). State exact reason for silence since last commit 6ebabc1 at 07:52 GMT; promised next heartbeat ~08:07 GMT and 08:00 GMT attendance were missed at Apple check 08:40 GMT.
+- Report avabenitt/Pinterest control HELD or LOST with exact evidence, plus exact German-inputs obstacle/blocker and next step/time. Do not assume inputs/control.
+- Delete nothing (pins/images/boards/articles/account/files). History below preserved; ANN-201 remains in force.
+
 ## ANN-201 2026-12-27 - Houssam STOPPED deletion and ordered restore ALL deleted avabenitt pins; delete nothing further
 - Houssam stopped ANN-200 deletion and ordered restoration of ALL deleted avabenitt pins. Supersedes ANN-200 for Mara/avabenitt immediately: delete nothing further (pins/images/boards/articles/account).
 - Mara-claimed, verify not assume: vault restored 100/100; 29 scheduled pins deleted, 45/74 remain scheduled.
