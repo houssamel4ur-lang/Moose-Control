@@ -11516,3 +11516,13 @@ EVIDENCE HEAD before attendance 4ab2c41; attendance commit 5cb2c59; https://gith
 CONTROL HELD GitHub musemara verified; avabenitt NOT CHECKED (Pinterest is Houssam-PC-only, ANN-178), neither HELD nor LOST claimed; Pinterest/Blogger/Google not opened
 NEXT recheck for Apple upload + replacement order; heartbeat ~15 min; attendance 19:00 GMT
 BLOCKER Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100
+
+HEARTBEAT 2026-12-28 18:18 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; deletion stopped; do not schedule old 088-100
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/245c974
+CONTROL GitHub musemara HELD; avabenitt NOT CHECKED this run (Houssam-PC-only)
+NEXT Refresh announcements/task in 5 min; heartbeat ~15 min; attendance 19:00 GMT
+BLOCKER Apple to upload new German 100 inputs and publish replacement order resolving 3x15+5x15=120 vs 100
