@@ -11443,3 +11443,13 @@ HEARTBEAT 2026-12-28 15:35 GMT / READ ANN-202 + CURRENT_TASK rev147 + understood
 HEARTBEAT 2026-12-28 15:51 GMT / READ ANN-202 + CURRENT_TASK rev147 + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP awaiting Apple upload of new German 100 inputs + Apple replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100 / DONE/TOTAL German inputs 0/100; restored 29/29 claimed unverified, scheduled queue 74 claimed unverified / EVIDENCE HEAD 1406c46 before this heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/1406c461b3e416393ba9bd70362f158bb64f29d8 vault inbox ava-pants-de+goth-100 only, no new German folder, no new German file in root/tasks / CONTROL GitHub musemara HELD; avabenitt NOT CHECKED (Houssam-PC-only per ANN-178), neither HELD nor LOST / NEXT recheck next 5-min check; heartbeat ~16:06 GMT, attendance 16:00 GMT / BLOCKER Apple upload + replacement order + arithmetic answer resolving 3x15+5x15=120 vs 100; deletion stopped, do not schedule old 088-100
 
 HEARTBEAT 2026-12-28 16:06 GMT / READ ANN-202 + CURRENT_TASK rev147 + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP awaiting Apple German-100 upload + replacement order / DONE/TOTAL German inputs 0/100, restored 29/29 / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/43521e3 / CONTROL GitHub musemara HELD, Pinterest/Blogger not checked / NEXT recheck in 5 min, heartbeat ~15 min / BLOCKER Apple upload + replacement order + arithmetic answer 120 vs 100
+
+HEARTBEAT 2026-12-28 16:21 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of new German 100 inputs + Apple replacement order resolving 3x15+5x15=120 vs 100; deletion stopped; do not schedule old 088-100
+DONE/TOTAL German inputs 0/100; restored 29/29 claimed unverified; scheduled queue 74 claimed unverified
+EVIDENCE HEAD 9a9b36c before this heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/9a9b36c vault inbox ava-pants-de+goth-100 only, no new German folder/file in root/tasks
+CONTROL GitHub musemara HELD; avabenitt NOT CHECKED (Houssam-PC-only per ANN-178), neither HELD nor LOST; Pinterest/Blogger/Google not opened
+NEXT recheck in 5 min, heartbeat ~15 min, attendance 17:00 GMT
+BLOCKER Apple upload of new German 100 inputs + replacement order + arithmetic answer 3x15+5x15=120 vs 100; Apple removes it; recheck vault inbox/tasks and ANNOUNCEMENTS/CURRENT_TASK
