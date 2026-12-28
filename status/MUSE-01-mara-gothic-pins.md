@@ -11574,3 +11574,12 @@ BLOCKER Apple upload + replacement order resolving 3x15+5x15=120 vs 100
 
 
 
+HEARTBEAT 2026-12-28 19:42 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order; no new ANN/rev this check
+DONE/TOTAL new German inputs 0/100; Bridges/scheduling for new set 0/100; old avabenitt queue not checked this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md and https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md HEAD ffd8736
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google not opened this run (ANN-178), avabenitt neither HELD nor LOST claimed
+NEXT recheck next heartbeat; attendance 20:00 GMT if due and absent; execute only on Apple replacement order with exact inputs
+BLOCKER Apple to upload 100 new German inputs to vault and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
