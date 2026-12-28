@@ -11691,3 +11691,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/eb6f1ec and h
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run, last verified state from records - do not claim LOST without evidence)
 NEXT recheck ANNOUNCEMENTS.md, CURRENT_TASK-mara.md and vault inbox in ~15 min (~23:48 GMT); attendance 00:00 GMT if due then
 BLOCKER Apple/Houssam to upload new German 100 inputs + replacement order resolving 3x15+5x15=120 vs 100; recheck vault inbox and announcements
+
+HEARTBEAT 2026-12-28 23:50 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload+replacement order, no new inputs
+DONE/TOTAL German inputs 0/100, restored 29/29 claimed unverified, queue 74 claimed unverified
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/9672b42 and https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox
+CONTROL GitHub musemara HELD, avabenitt NOT CHECKED (Houssam-PC-only ANN-178), neither HELD nor LOST claimed
+NEXT recheck in 5 min, attendance 00:00 GMT
+BLOCKER Apple to upload 100 German inputs + publish replacement order resolving 120 vs 100; do not schedule old 088-100, delete nothing
