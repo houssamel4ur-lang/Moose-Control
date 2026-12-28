@@ -11245,3 +11245,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/07d6f6a https
 CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google not opened)
 NEXT recheck for new ANN/rev and German inputs; heartbeat ~15 min; attendance 03:00 GMT
 BLOCKER exact German inputs/download location not provided plus 120-vs-100 arithmetic clarification pending; cleared by Apple/Houssam delivering exact inputs/clarification in Moose Control
+HEARTBEAT 2026-12-28 02:52 GMT
+READ ANN-201 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of new German 100 inputs + replacement order, deletion stopped, do not schedule old 088-100
+DONE/TOTAL German inputs 0/100, restored 29/29 claimed, queue 74 claimed
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2c1cb8c https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox
+CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google not opened)
+NEXT recheck in 5 min, attendance 03:00 GMT
+BLOCKER Apple upload/replacement order + owner arithmetic answer 120 vs 100
