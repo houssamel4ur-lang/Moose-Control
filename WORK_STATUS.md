@@ -11250,3 +11250,12 @@ BLOCKER Apple to upload 100 new German inputs and publish replacement order reso
 HEARTBEAT 2026-12-28 22:10 GMT | READ ANN-202 + CURRENT_TASK rev147 + understood | STATE BLOCKED_EXTERNAL | CURRENT STEP awaiting Apple German upload+replacement order | DONE/TOTAL German inputs 0/100, restored 29/29 previously recorded | EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f64b826 | CONTROL HELD (GitHub musemara; Pinterest/Blogger not checked this run) | NEXT recheck in 5 min, execute only on Apple order with complete inputs | BLOCKER Apple upload + arithmetic resolution; do not schedule old 088-100, do not delete
 
 HEARTBEAT 2026-12-28 22:27 GMT / READ ANN-202 + CURRENT_TASK rev147 + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order / DONE/TOTAL German inputs 0/100, restored pins 29/29 previously recorded / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/beb5efc / CONTROL GitHub musemara HELD, avabenitt NOT CHECKED (Houssam-PC-only ANN-178) / NEXT recheck in 5 min, heartbeat in 15 min / BLOCKER Apple upload + replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+HEARTBEAT 2026-12-28 22:57 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order
+DONE/TOTAL new German inputs 0/100 verified in vault inbox this run (only ava-pants-de and goth-100); restored pins 29/29 and queue 74 recorded only, unverified this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox and https://github.com/houssamel4ur-lang/Moose-Control/commit/c669561
+CONTROL HELD GitHub musemara verified; Pinterest/Blogger not checked this run
+NEXT recheck ANNOUNCEMENTS.md, CURRENT_TASK-mara.md and vault inbox; execute only on Apple replacement order with complete inputs
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3/day x15 + 5/day x15 = 120 vs 100; recheck on next cycle; do not schedule old 088-100, do not delete
