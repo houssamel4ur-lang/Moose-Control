@@ -11556,3 +11556,21 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/35ba87c
 CONTROL HELD for GitHub musemara (Pinterest/Blogger/Google not checked this run, neither held nor lost)
 NEXT recheck in 5 minutes / heartbeat in about 15 minutes
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+HEARTBEAT 2026-12-28 19:25 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order; CURRENT_TASK rev147 header/rev143-era tail discrepancy still present
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/13a71c5
+CONTROL GitHub musemara HELD; Pinterest avabenitt NOT CHECKED per ANN-178
+NEXT recheck in 5 min; do not schedule old 088-100, do not delete
+BLOCKER Apple upload + replacement order resolving 3x15+5x15=120 vs 100
+
+
+
+
+
+
+
+
+
