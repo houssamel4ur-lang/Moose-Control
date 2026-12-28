@@ -11583,3 +11583,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google not opened this run (ANN-178), avabenitt neither HELD nor LOST claimed
 NEXT recheck next heartbeat; attendance 20:00 GMT if due and absent; execute only on Apple replacement order with exact inputs
 BLOCKER Apple to upload 100 new German inputs to vault and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+
+
+HEARTBEAT 2026-12-28 19:58 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order; CURRENT_TASK rev147 header/rev143-era tail discrepancy still present; deletion stopped; do not schedule old 088-100
+DONE/TOTAL new German inputs 0/100 (vault inbox top level only ava-pants-de + goth-100; restored pins 29/29, queue 74 claimed/unverified not re-checked this run)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/1c7174e ; https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox
+CONTROL GitHub musemara HELD; avabenitt NOT CHECKED (owner-PC-only) — neither HELD nor LOST
+NEXT recheck announcements/task/vault next run; attendance 20:00 GMT if due and absent
+BLOCKER Apple must upload the new German 100 inputs and publish a replacement order resolving 3/day x15 + 5/day x15 = 120 vs 100; recheck next run
