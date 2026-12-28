@@ -11646,3 +11646,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/7ba136c
 CONTROL GitHub musemara HELD; avabenitt NOT CHECKED (ANN-178 Houssam-PC-only)
 NEXT refresh in 5 min; execute only on Apple replacement order with complete inputs
 BLOCKER Apple upload + arithmetic 3x15+5x15=120 vs 100 unresolved; do not schedule old 088-100, do not delete
+
+
+HEARTBEAT 2026-12-28 21:35 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood (rev147 header/rev143-era tail discrepancy still present)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order
+DONE/TOTAL new German inputs 0/100; restored 29/29 claimed unverified, queue 74 claimed unverified, avabenitt not checked
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/5c7d2df
+CONTROL GitHub musemara HELD verified this run; avabenitt NOT CHECKED (ANN-178 Houssam-PC-only), neither HELD nor LOST claimed
+NEXT recheck in 5 min; attendance 22:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
