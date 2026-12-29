@@ -11952,3 +11952,14 @@ EVIDENCE vault inbox listing this run (only ava-pants-de + goth-100) and HEAD co
 CONTROL HELD (GitHub musemara verified); Pinterest/Blogger/Google not opened, not checked
 NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md in 5 minutes; attendance 14:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving schedule arithmetic 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+
+
+HEARTBEAT 2026-12-29 13:29 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of the 100 new German inputs to the vault and the replacement order; deletion stopped; old 088-100 not to be scheduled
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/35ed79f
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
+NEXT Recheck announcements/task and vault inbox at next 5-minute check; attendance 14:00 GMT
+BLOCKER Apple to upload the 100 new German inputs and publish the replacement order resolving the 120 vs 100 scheduling arithmetic
