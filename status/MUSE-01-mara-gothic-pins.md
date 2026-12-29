@@ -12337,3 +12337,12 @@ EVIDENCE HEAD 5afbfc2 at 19:39 GMT; ANNOUNCEMENTS/CURRENT_TASK/TASK_LOCK (no Mar
 CONTROL GitHub musemara HELD (verified 19:42 GMT); Pinterest/avabenitt NOT CHECKED (ANN-178 Houssam-PC-only), neither HELD nor LOST claimed
 NEXT Heartbeat ~15 min after this one; attendance 20:00 GMT; recheck for Apple upload/replacement order
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100
+HEARTBEAT 2026-12-29 20:16 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: Awaiting Apple upload of 100 new German inputs + replacement order; vault inbox only ava-pants-de + goth-100, no new German/replacement inputs; do not schedule old 088-100, delete nothing
+DONE/TOTAL: new German inputs 0/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/8850921
+CONTROL HELD (GitHub musemara; Pinterest/Blogger not checked this run — do not claim held/lost for them)
+NEXT: Recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md + vault inbox at next heartbeat ~20:31 GMT; attendance 21:00 GMT
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next heartbeat
