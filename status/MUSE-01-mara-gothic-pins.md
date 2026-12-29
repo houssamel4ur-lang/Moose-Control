@@ -12457,3 +12457,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/d7c97d2
 CONTROL GitHub musemara HELD; avabenitt NOT CHECKED (neither HELD nor LOST claimed)
 NEXT recheck in 5 min; attendance 00:00 GMT
 BLOCKER Apple to upload 100 new German inputs to vault + publish replacement order + resolve arithmetic; do not schedule old 088-100, do not delete
+
+HEARTBEAT 2026-12-29 23:45 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs to Mara vault + replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/4ca779c
+CONTROL GitHub musemara HELD; Pinterest avabenitt NOT CHECKED per ANN-178 (neither HELD nor LOST claimed)
+NEXT Refresh ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md in 5 minutes; heartbeat ~15 minutes after this one; attendance 00:00 GMT
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving scheduling arithmetic 3/day x15 + 5/day x15 = 120 vs stated 100
+NOTE rev147 header / rev143-era tail discrepancy still stands
