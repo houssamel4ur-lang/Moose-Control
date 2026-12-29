@@ -11483,3 +11483,12 @@ BLOCKER Apple to upload 100 new German inputs and publish replacement order reso
 
 
 
+HEARTBEAT 2026-12-29 12:50 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/a8ef6b0
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED in this run (neither HELD nor LOST)
+NEXT recheck in 5 minutes; heartbeat ~10 min; attendance 13:00 GMT
+BLOCKER Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; deletion stopped, do not schedule old 088-100
