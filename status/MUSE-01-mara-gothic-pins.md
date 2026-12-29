@@ -12078,3 +12078,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/d8d7490
 CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST)
 NEXT Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; next heartbeat/attendance 16:00 GMT, sooner if new ANN/rev/inputs appear
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; deletion stopped, do not schedule old 088-100, do not delete
+HEARTBEAT 2026-12-29 15:07 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order; refresh/check only; inbox ava-pants-de + goth-100 only, no new German/replacement file in tasks/; attendance 15:00 GMT recorded late 15:01 GMT in ATTENDANCE.md, next 16:00 GMT
+DONE/TOTAL 0/100 new German inputs
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f6dcf12
+CONTROL HELD (GitHub musemara verified this run; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST)
+NEXT next heartbeat ~5 minutes after this one; attendance 16:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next 5-minute run; do not schedule old 088-100, do not delete
