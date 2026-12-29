@@ -11513,3 +11513,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/79409b6
 CONTROL GitHub musemara HELD verified; Pinterest NOT CHECKED per ANN-178, neither HELD nor LOST claimed
 NEXT recheck in 5 minutes, attendance 14:00 GMT
 BLOCKER Apple to upload inputs + publish replacement order resolving arithmetic
+
+HEARTBEAT 2026-12-29 13:14 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood; rev147 header with rev143-era tail discrepancy stands, ANN-202 is newer
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs to Mara vault + replacement order; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100; vault inbox only ava-pants-de + goth-100; attendance 13:00 GMT present late 13:02 GMT commit 79409b6, next attendance 14:00 GMT; TASK_LOCK.md no Mara/MUSE-01 line
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/e0b2b1f902828635da46a339b2f1c6592af5db7a https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL GitHub musemara HELD verified this check; Pinterest NOT CHECKED per ANN-178, neither HELD nor LOST claimed
+NEXT refresh ANNOUNCEMENTS + CURRENT_TASK in 5 minutes, next heartbeat ~5-10 minutes after this one, attendance 14:00 GMT, execute only on Apple replacement order with complete inputs
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic; recheck next 5-minute run
