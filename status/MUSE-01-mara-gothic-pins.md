@@ -12194,3 +12194,14 @@ EVIDENCE live ANNOUNCEMENTS.md ANN-202, CURRENT_TASK rev147 header/rev143-era ta
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
 NEXT Refresh in 5 minutes; on Apple upload, follow ANN-202/replacement order exactly
 BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic
+
+
+HEARTBEAT 2026-12-29 16:29 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Waiting for Apple upload of 100 new German inputs + replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100; vault inbox top level exactly ava-pants-de and goth-100, no new German set; attendance 16:00 GMT present (recorded late 16:08), next 17:00 GMT not yet due
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md ; https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox ; HEAD before writes e35c22b
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
+NEXT Next heartbeat in ~5 minutes; attendance 17:00 GMT; execute only on new ANN/rev with complete inputs
+BLOCKER Apple to upload 100 German inputs + publish replacement order + arithmetic answer 3/day x 15 + 5/day x 15 = 120, not 100; recheck next heartbeat
