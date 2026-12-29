@@ -11564,3 +11564,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/1dc10eb
 CONTROL HELD (GitHub musemara verified; Pinterest not checked in this run)
 NEXT Recheck in 5 minutes; execute replacement order when Apple uploads inputs; attendance 14:00 GMT
 BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100
+
+HEARTBEAT 2026-12-29 13:44 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order resolving scheduling arithmetic 3x15+5x15=120 vs 100; deletion stopped, do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/d5b81d7
+CONTROL HELD (GitHub musemara verified; Pinterest NOT CHECKED per ANN-178)
+NEXT Recheck in 5 minutes; execute replacement order when Apple uploads inputs; attendance 14:00 GMT
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100
