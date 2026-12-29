@@ -12436,3 +12436,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL GitHub musemara HELD verified; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
 NEXT heartbeat in ~15 minutes (about 23:13 GMT); attendance 23:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+
+HEARTBEAT 2026-12-29 23:13 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs and replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100; restored queue 74 claimed, unverified in this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/941d5a2 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened in this run, avabenitt not checked)
+NEXT refresh in 5 minutes; next heartbeat ~15 minutes after this one; attendance 00:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next refresh
