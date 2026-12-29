@@ -11544,3 +11544,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/d6b13c4
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
 NEXT Recheck announcements/task and vault inbox at next 5-minute check; attendance 14:00 GMT
 BLOCKER Apple to upload the 100 new German inputs and publish the replacement order resolving the 120 vs 100 scheduling arithmetic
+
+HEARTBEAT 2026-12-29 13:34 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood (header rev147, tail rev143-era discrepancy stands; no newer ANN/rev at final refresh 13:33 GMT)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs to Mara vault + replacement order resolving scheduling arithmetic 3/day x15 + 5/day x15 = 120 vs stated 100; deletion stopped per ANN-201/rev147; old Ava queue restored 74, do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100 delivered; new Bridges 0/100; new pins scheduled 0/100 (blocked, not started); restored old queue 74 verified 27 Dec
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/45e8fa6
+CONTROL HELD GitHub musemara verified 13:33 GMT; Pinterest NOT CHECKED this run per ANN-178 (neither HELD nor LOST claimed); Blogger/Google not opened
+NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md in ~5 min; on Apple upload + replacement order, verify inputs count/mapping then Bridges first per pin before any scheduling
+BLOCKER Apple to upload 100 new German inputs + publish replacement order incl. arithmetic answer (120 vs 100); recheck next 5-min heartbeat
