@@ -11911,3 +11911,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/32de8e5
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED in this run (neither HELD nor LOST)
 NEXT recheck in 5 minutes; heartbeat ~10 min; attendance 13:00 GMT
 BLOCKER Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; deletion stopped, do not schedule old 088-100
+
+
+HEARTBEAT 2026-12-29 12:56 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs plus replacement order
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox https://github.com/houssamel4ur-lang/Moose-Control/commit/eabea52
+CONTROL GitHub musemara HELD verified; Pinterest NOT CHECKED in this run per ANN-178, neither HELD nor LOST claimed
+NEXT recheck in about 5-10 minutes; attendance 13:00 GMT
+BLOCKER Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
