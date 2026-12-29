@@ -12300,3 +12300,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (GitHub musemara only; other services not checked this run — do not claim held/lost for them)
 NEXT recheck next heartbeat; attendance 19:00 GMT; execute only on new ANN/rev with complete inputs
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 120 vs 100; who removes: Apple/Houss; recheck next run
+
+HEARTBEAT 2026-12-29 19:10 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs and replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL New German inputs 0/100 (vault inbox ava-pants-de + goth-100 only, as verified this run); restored pins 29/29 claimed unverified this run; avabenitt queue 74 claimed unverified this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/bc61d72
+CONTROL GitHub musemara HELD verified this run; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed for them
+NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK in 5 minutes; execute replacement order only when Apple uploads inputs and publishes it
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving schedule arithmetic 3x15+5x15=120 vs 100; recheck every 5 minutes
