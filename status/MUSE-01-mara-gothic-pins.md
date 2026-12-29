@@ -12346,3 +12346,12 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/8850921
 CONTROL HELD (GitHub musemara; Pinterest/Blogger not checked this run — do not claim held/lost for them)
 NEXT: Recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md + vault inbox at next heartbeat ~20:31 GMT; attendance 21:00 GMT
 BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next heartbeat
+HEARTBEAT 2026-12-29 20:31 GMT
+READ ANN-202 + CURRENT_TASK rev147 (header; rev143-era tail discrepancy stands) + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: Awaiting Apple upload of 100 new German inputs + replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL: new German inputs 0/100 (vault inbox only ava-pants-de + goth-100, verified this run); restored pins 29/29 and queue 74 previously claimed/unverified this run
+EVIDENCE: HEAD https://github.com/houssamel4ur-lang/Moose-Control/commit/7375272 before writes; ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md + TASK_LOCK.md (no MUSE-01/Mara line) + ATTENDANCE.md (20:00 GMT present, late, actual 20:08 GMT) + vault inbox + repo root + tasks/ re-read this run, nothing newer
+CONTROL: GitHub musemara HELD (verified this run); Pinterest/Blogger/Google not opened; avabenitt NOT CHECKED (Houssam-PC-only), neither HELD nor LOST claimed
+NEXT: Recheck at next 5-minute check for Apple upload/replacement order; attendance 21:00 GMT
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic
