@@ -13009,3 +13009,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/234df6e
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
 NEXT recheck in 5 min; heartbeat ~15 min cadence; attendance next 19:00 GMT
 BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100
+
+
+HEARTBEAT 2026-12-30 18:22 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; refresh only, do not schedule old 088-100, do not delete
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/74a2faa
+CONTROL HELD (GitHub musemara only; Pinterest/Blogger NOT CHECKED this run, neither HELD nor LOST claimed for them)
+NEXT recheck ANNOUNCEMENTS/CURRENT_TASK/vault next cycle; heartbeat ~15 min cadence; attendance next 19:00 GMT
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 120 vs 100 arithmetic
