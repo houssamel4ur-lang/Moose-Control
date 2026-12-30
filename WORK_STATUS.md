@@ -12757,3 +12757,13 @@ EVIDENCE HEAD 5a1ec42 before this heartbeat; status heartbeat commit 562392d; va
 CONTROL GitHub musemara HELD; Pinterest/Blogger NOT CHECKED this run, neither HELD nor LOST claimed
 NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md in 5 minutes; next heartbeat about 15 minutes after this one; next attendance 2026-12-31 00:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving schedule arithmetic 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+
+HEARTBEAT 2026-12-30 23:22 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Hold awaiting Apple upload of 100 new German inputs and replacement order; no Bridges/scheduling started
+DONE/TOTAL 0/100 new German inputs delivered
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/b28d5b8
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger not checked this run)
+NEXT Recheck in 5 minutes; execute only on Apple replacement order with complete inputs
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
