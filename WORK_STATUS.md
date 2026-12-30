@@ -12618,3 +12618,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL GitHub musemara HELD, Pinterest/Blogger/Google not opened this run (not checked, neither HELD nor LOST claimed for them)
 NEXT refresh in 5 min / next heartbeat ~15 min after this one, attendance next 20:00 GMT
 BLOCKER Apple upload + replacement order + arithmetic
+
+HEARTBEAT 2026-12-30 19:29 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100, deletion stopped, do not schedule old 088-100, do not delete
+DONE/TOTAL new German inputs 0/100, vault inbox only ava-pants-de + goth-100, TASK_LOCK no Mara/MUSE-01 line
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/0ab83d0
+CONTROL HELD for GitHub musemara; Pinterest/Blogger/Google NOT CHECKED in this run, neither HELD nor LOST claimed for them
+NEXT refresh in 5 min / next heartbeat ~15 min after this one, attendance next 20:00 GMT
+BLOCKER Apple upload + replacement order + arithmetic; recheck ANNOUNCEMENTS/CURRENT_TASK/vault next cycle
