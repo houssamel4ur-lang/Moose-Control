@@ -12517,3 +12517,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (GitHub musemara verified); avabenitt NOT CHECKED this run (Houssam-PC-only), neither HELD nor LOST claimed
 NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md at next 5-minute check; execute only on new ANN/revision with complete inputs
 BLOCKER Apple to upload 100 new German inputs to vault and publish replacement order resolving scheduling arithmetic 3x15+5x15=120 vs 100; recheck next 5-minute check
+
+
+HEARTBEAT 2026-12-30 16:31 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood (rev147 header with rev143-era tail discrepancy still present)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs and replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL new German inputs 0/100; restored pins 29/29 claimed, unverified this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f6fc4ff
+CONTROL GitHub musemara HELD verified this run; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
+NEXT recheck in 5 minutes; await Apple upload/replacement order
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic
