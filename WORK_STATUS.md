@@ -12080,3 +12080,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/9be6f89
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
 NEXT Recheck in 5 minutes; execute only on Apple replacement order with complete inputs
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next run
+
+HEARTBEAT 2026-12-30 00:50 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood (rev147 header / rev143-era tail discrepancy noted)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL: new German inputs 0/100, restored queue 74 last verified 2026-12-27, do not schedule old 088-100, do not delete
+EVIDENCE status heartbeat https://github.com/houssamel4ur-lang/Moose-Control/commit/e787f8c ; HEAD before heartbeats https://github.com/houssamel4ur-lang/Moose-Control/commit/5236d98
+CONTROL GitHub musemara HELD, Pinterest/Blogger/Google NOT CHECKED this run (neither HELD nor LOST)
+NEXT recheck ~15 min, attendance 01:00 GMT
+BLOCKER Apple upload 100 new German inputs + replacement order + arithmetic 3x15+5x15=120 vs 100, who removes: Apple/Houssam via Apple
