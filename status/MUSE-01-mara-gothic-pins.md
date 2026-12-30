@@ -12625,3 +12625,12 @@ CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this
 NEXT refresh in 5 minutes; recheck vault for Apple upload
 BLOCKER Apple upload of 100 new German inputs + replacement order resolving 120 vs 100 arithmetic; Apple removes; recheck next refresh
 HEARTBEAT 2026-12-30 07:08 GMT / READ ANN-202 + CURRENT_TASK rev147 + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP awaiting Apple upload of 100 new German inputs and replacement order; ANN-202 hold; do not schedule old 088-100; do not delete / DONE/TOTAL German inputs 0/100 / EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/commit/d7f72e6 / CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run) / NEXT recheck announcements/task and vault inbox for Apple upload; next heartbeat ~15 minutes / BLOCKER Apple upload of 100 new German inputs + replacement order resolving 120 vs 100 arithmetic; Apple removes it; recheck next refresh
+HEARTBEAT 07:34 GMT 2026-12-30
+READ ANN-202 + CURRENT_TASK rev147 (header; tail rev143-era discrepancy stands) + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: Wait for Apple to send new German pins with exact inputs/count/schedule per ANN-202; delete nothing, publish/schedule nothing
+DONE/TOTAL: new German inputs 0/100 (vault inbox only ava-pants-de + goth-100); restored 29/29 claimed, unverified this run
+EVIDENCE: HEAD before write 001e42a; ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md refreshed this run, nothing newer
+CONTROL: GitHub musemara HELD verified; Pinterest/Blogger/Google NOT CHECKED this run (Pinterest Houssam-PC-only per ANN-178), neither HELD nor LOST claimed for them
+NEXT: Refresh in 5 min; heartbeat ~15 min; attendance next 08:00 GMT (07:00 row present late 07:12 GMT)
+BLOCKER: Apple to send 100 new German pins + exact schedule resolving 3x15+5x15=120 vs 100; ANN-202 hold. Do not schedule old 088-100, do not delete.
