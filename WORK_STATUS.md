@@ -12443,3 +12443,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/cd272c8
 CONTROL HELD GitHub musemara; Pinterest/Blogger not opened, control not checked in this run, last verified heartbeat 14:32/14:33 GMT
 NEXT Recheck announcements/task/vault next heartbeat; attendance 15:00 GMT
 BLOCKER Apple to upload 100 German inputs + publish replacement order + arithmetic answer 120 vs 100; who removes: Apple/Houssam; recheck next heartbeat
+
+HEARTBEAT 2026-12-30 15:06 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order
+DONE/TOTAL 0/100 new German inputs
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control
+CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google not checked this run, neither held nor lost claimed)
+NEXT recheck in 5 min; on Apple upload/replacement order, ACK and execute only that
+BLOCKER Apple to upload 100 German inputs and publish replacement order resolving 120 vs 100 arithmetic; recheck next 5-min run
