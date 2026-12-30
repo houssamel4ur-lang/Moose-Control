@@ -12833,3 +12833,12 @@ EVIDENCE: HEAD d8e2e0e before write; https://github.com/houssamel4ur-lang/Moose-
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed for them
 NEXT: refresh in ~15 minutes / next heartbeat ~13:20 GMT; attendance next 14:00 GMT
 BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving arithmetic; recheck next refresh
+HEARTBEAT 2026-12-30 13:21 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP refresh + awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100
+DONE/TOTAL new German inputs 0/100 (restored 29/29 as previously recorded, not re-verified this run)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/215d72b
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
+NEXT refresh in 5 min, heartbeat ~15 min, attendance 14:00 GMT
+BLOCKER Apple upload + replacement order + arithmetic + ANN-202 hold; do not schedule old 088-100, do not delete
