@@ -12060,3 +12060,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/3f3624b
 CONTROL NOT CHECKED — Pinterest/Blogger/Google not opened in this run; last verified source WORK_STATUS.md HEARTBEAT 2026-12-29 23:46 GMT (avabenitt NOT CHECKED); GitHub musemara identity verified separately
 NEXT Refresh ANNOUNCEMENTS.md + tasks/CURRENT_TASK-mara.md in 5 minutes; execute only on Apple replacement order with 100 new German inputs
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck on next 5-minute refresh / new ANN/rev
+
+HEARTBEAT 2026-12-30 00:16 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; do not schedule old Ava 088-100, do not delete anything
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/50204f8
+CONTROL GitHub musemara HELD verified; Pinterest NOT CHECKED — neither HELD nor LOST claimed; Blogger/Google not opened
+NEXT heartbeat ~15 minutes after this one (about 00:31 GMT); attendance 01:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100
+NOTE rev147 header / rev143-era tail discrepancy still stands
