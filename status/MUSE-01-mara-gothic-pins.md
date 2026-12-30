@@ -12915,3 +12915,14 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/5f979c0
 CONTROL: GitHub musemara HELD verified 15:40 GMT; Pinterest/Blogger/Google NOT CHECKED this run
 NEXT: refresh in 5 min; execute only on new ANN/rev with complete inputs
 BLOCKER: Apple to upload 100 new German inputs to vault + publish replacement order resolving 3x15+5x15=120 vs 100
+
+
+HEARTBEAT 2026-12-30 15:58 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: awaiting Apple upload of 100 new German pin inputs to Mara vault + replacement order resolving 3/day x15 + 5/day x15 = 120 vs 100; ANN-202 hold: do not schedule old 088-100, do not delete
+DONE/TOTAL: new German inputs 0/100; restored pins 29/29 claimed, queue 74 claimed unverified this run
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md and https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md and https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox and https://github.com/houssamel4ur-lang/Moose-Control/commit/cf293b9
+CONTROL: GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
+NEXT: recheck next heartbeat; execute Bridges/scheduling only after Apple upload + replacement order with exact inputs
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order; arithmetic answer pending
