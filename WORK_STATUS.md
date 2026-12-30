@@ -12387,3 +12387,13 @@ EVIDENCE HEAD df612ae before edits; status heartbeat commit f5e3a2e; https://git
 CONTROL HELD (GitHub musemara) / Pinterest/Blogger/Google not opened this run
 NEXT recheck ANNOUNCEMENTS/CURRENT_TASK/vault next run; next heartbeat ~12:50 GMT; attendance next 13:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic; ANN-202 hold stands; who removes it: Apple
+
+HEARTBEAT 2026-12-30 12:51 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: awaiting Apple upload of 100 new German inputs + replacement order; deletion stopped, do not schedule old 088-100, do not delete; note CURRENT_TASK header rev147 vs tail rev143 discrepancy
+DONE/TOTAL: new German inputs 0/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/5a66a0c https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL HELD (GitHub musemara; Pinterest/Blogger/Google not checked this run, neither HELD nor LOST claimed for them)
+NEXT: recheck in 5 minutes; attendance 13:00 GMT if required
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic; ANN-202 hold stands
