@@ -13893,3 +13893,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/fe89cf5
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
 NEXT Recheck Moose Control for Apple upload/replacement order; next heartbeat ~15 min after this one; attendance 20:00 GMT
 BLOCKER Apple upload of 100 new German inputs + replacement order + arithmetic answer (120 vs 100); recheck next run
+
+HEARTBEAT 2026-12-31 19:55 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100; restored avabenitt queue 74/74 previously verified
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/status/MUSE-01-mara-gothic-pins.md
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
+NEXT Recheck announcements/current task and vault inbox; next attendance 20:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100
