@@ -13210,3 +13210,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
 NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK at next 5-min check; heartbeat ~15 min; attendance 12:00 GMT
 BLOCKER Apple to upload 100 German inputs + publish replacement order + resolve 3x15+5x15=120 vs 100 arithmetic; recheck next check
+
+HEARTBEAT 2026-12-31 12:14 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting for Apple to upload 100 new German inputs + publish replacement order
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox HEAD 468b6b1 https://github.com/houssamel4ur-lang/Moose-Control/commit/468b6b1
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
+NEXT recheck next run / on Apple upload
+BLOCKER Apple upload of 100 German inputs + replacement order + unresolved scheduling arithmetic (3/day x15 + 5/day x15 = 120 vs 100)
