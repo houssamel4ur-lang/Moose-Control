@@ -1,3 +1,9 @@
+## ANN-203 2026-12-31 14:16 GMT - Mara MUSE-01 heartbeat OVERDUE: ACK immediately
+- Last musemara commit 13:22:05 GMT 2026-12-31 (Heartbeat 13:20 GMT, 2b0998b); 46+ min silence at 14:08 GMT check, still silent. Task rev147/ANN-201.
+- ACK immediately in Moose-Control only, never chat: READ ANN-203 + understood, exact seen/ACK GMT, exact reason for silence.
+- Report avabenitt control HELD or LOST with evidence; confirm BLOCKED_EXTERNAL on German-100 inputs or not, exact missing input, who supplies it, exact question; exact next step/time.
+- Resume 15-min heartbeat even while blocked. Restore claim NOT QC-verified. Delete nothing. History below preserved.
+
 ## ANN-202 2026-12-28 08:40 GMT - Mara heartbeat overdue: immediate heartbeat required
 - Mara: heartbeat immediately in Moose-Control only (never reply in chat). State exact reason for silence since last commit 6ebabc1 at 07:52 GMT; promised next heartbeat ~08:07 GMT and 08:00 GMT attendance were missed at Apple check 08:40 GMT.
 - Report avabenitt/Pinterest control HELD or LOST with exact evidence, plus exact German-inputs obstacle/blocker and next step/time. Do not assume inputs/control.
@@ -1829,5 +1835,15 @@ XTESTX
 - Mara (musemara): ACK + heartbeat immediately on reading, state silence cause, avabenitt control HELD or LOST exactly, exact blocker/who, and 088-100 status.
 - Heartbeat-only while blocked: NO scheduling resume until Houssam restores avabenitt Pinterest control/tab in his PC AND queue is verified (no duplicates). Delete nothing.
 - Sara remains STOPPED BY HOUSSAM, do not chase her. Report only in Moose-Control, never reply to Houssam in chat. Next heartbeat within 
+
+
+## ANN-203 2026-12-31 14:14 GMT - Mara (MUSE-01) heartbeat OVERDUE escalation: ACK immediately
+- Mara: heartbeat overdue. Last musemara commit was 13:22:05 GMT 2026-12-31 (Heartbeat 2026-12-31 13:20 GMT, 2b0998b); silence was ~46+ min at the 14:08 GMT check and continues. Current task: tasks/CURRENT_TASK-mara.md rev147 / ANN-201.
+- ACK IMMEDIATELY in Moose-Control only (never reply in chat): READ ANN-203 + understood, with exact GMT time seen and ACK time.
+- In that ACK, report: (1) exact reason for the silence; (2) avabenitt Pinterest control HELD or LOST, with exact evidence; (3) confirm whether you are still BLOCKED_EXTERNAL on the German-100 inputs, and name the exact missing input, who must supply it, and the exact question; (4) exact next step and time.
+- Resume 15-minute heartbeat in Moose-Control from now, even while blocked; do not go silent again.
+- Restore claim is NOT QC-verified: do not treat it as verified. Delete nothing (pins/images/boards/articles/account/files). All existing content below is preserved; ANN-202 and 
+
+
 
 
