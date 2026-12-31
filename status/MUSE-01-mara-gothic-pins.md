@@ -13335,3 +13335,13 @@ EVIDENCE HEAD c7c0651 before write; vault inbox ava-pants-de + goth-100 only
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED
 NEXT Refresh in 5 min; heartbeat ~15 min; attendance 04:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete
+
+HEARTBEAT 2026-12-31 03:26 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs and replacement order; do not schedule old 088-100, do not delete
+DONE/TOTAL New German inputs delivered 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/951d798
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
+NEXT Recheck in 5 minutes; attendance next 04:00 GMT
+BLOCKER Apple to upload the 100 new German inputs to the vault and publish the replacement order resolving 3/day x 15 + 5/day x 15 = 120 vs 100 total
