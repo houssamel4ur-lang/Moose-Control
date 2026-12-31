@@ -13642,3 +13642,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
 NEXT recheck next run / on Apple upload
 BLOCKER Apple upload of 100 German inputs + replacement order + unresolved scheduling arithmetic (3/day x15 + 5/day x15 = 120 vs 100)
+HEARTBEAT 2026-12-31 12:29 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting for Apple; exact blocker wording: "Apple/Houssam must upload 100 new German pin inputs to vault/MUSE-01-mara-gothic-pins/inbox/ and publish a replacement order resolving the scheduling arithmetic (3/day for 15 days + 5/day for 15 days = 120, not 100)"
+DONE/TOTAL German inputs 0/100; do not schedule old 088-100, delete nothing
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox HEAD edd846f https://github.com/houssamel4ur-lang/Moose-Control/commit/edd846f
+CONTROL GitHub musemara HELD, Pinterest/Blogger/Google not checked this run (neither held nor lost)
+NEXT recheck next heartbeat / attendance 13:00 GMT
+BLOCKER Apple/Houssam must upload 100 new German pin inputs and publish a replacement order resolving the scheduling arithmetic; removed by Apple/Houssam; recheck ANNOUNCEMENTS.md, CURRENT_TASK-mara.md and vault inbox at next heartbeat
