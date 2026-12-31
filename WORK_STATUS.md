@@ -13492,3 +13492,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f98ca2a statu
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run - not checked)
 NEXT Refresh again in 5 minutes; next heartbeat ~15 min after this one (~20:28 GMT); attendance 21:00 GMT
 BLOCKER Apple upload + replacement order + arithmetic answer; removed by Apple/Houssam via Apple; recheck next refresh
+
+HEARTBEAT 2026-12-31 20:27 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Waiting for Apple to upload the 100 new German inputs and publish the replacement order (plus the unresolved 3x15+5x15=120 vs 100 arithmetic); do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/acd27f7 status heartbeat 20:26 GMT; HEAD before writes 7518109; vault inbox only ava-pants-de + goth-100; attendance 20:00 GMT recorded late 20:01 GMT exactly once
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run - neither HELD nor LOST)
+NEXT Refresh announcements/current task and vault inbox; next heartbeat ~15 min after this one (~20:42 GMT); attendance 21:00 GMT
+BLOCKER Apple upload + replacement order + arithmetic answer; removed by Apple/Houssam via Apple; recheck next refresh
