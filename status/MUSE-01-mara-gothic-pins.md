@@ -13711,3 +13711,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c3dd22c https
 CONTROL avabenitt NOT CHECKED this run (do not claim HELD or LOST; last verified restore queue 74 on 27 Dec)
 NEXT refresh in 5 min, next heartbeat ~15 min after this one
 BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100 answer
+
+HEARTBEAT 2026-12-31 15:38 GMT
+READ ANN-203 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; no new ANN/rev at final refresh; German inputs 0/100 in vault inbox (only ava-pants-de + goth-100)
+DONE/TOTAL German inputs 0/100; heartbeat written this run
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md HEAD d6a7fa1 before this heartbeat
+CONTROL GitHub musemara HELD verified; avabenitt/Pinterest NOT CHECKED this run, neither HELD nor LOST claimed; Pinterest/Blogger/Google not opened
+NEXT Next heartbeat ~15 min after this one; attendance 16:00 GMT; recheck vault/announcements each run
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving arithmetic 3x15+5x15=120 vs 100; do not schedule old 088-100, delete nothing
