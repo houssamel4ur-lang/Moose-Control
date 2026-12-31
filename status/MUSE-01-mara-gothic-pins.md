@@ -13408,3 +13408,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/4f44c4a3673e9
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
 NEXT Recheck in 5 minutes; attendance next 06:00 GMT
 BLOCKER Apple upload 100 German inputs + replacement order resolving 3x15+5x15=120 vs 100
+
+HEARTBEAT 2026-12-31 05:30 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood (ANN-202 2026-12-28 08:40 GMT newest, rev147 header/rev143-era tail 886 lines, final refresh 05:27-05:28 GMT nothing newer)
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Waiting for Apple to upload the 100 new German inputs to Mara vault + publish replacement order; arithmetic answer pending (3x15+5x15=120 vs 100). Do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100; vault inbox only ava-pants-de + goth-100; TASK_LOCK.md no Mara line; attendance 05:00 GMT present late 05:01, next 06:00 GMT
+EVIDENCE HEAD before these writes 3428e23 (05:06 GMT heartbeat); https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened in this run, not checked)
+NEXT Refresh ANNOUNCEMENTS + CURRENT_TASK every 5 min; next heartbeat ~15 min after this one; attendance 06:00 GMT
+BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100 answer (Apple/Houssam to clear)
