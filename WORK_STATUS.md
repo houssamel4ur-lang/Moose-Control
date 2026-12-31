@@ -13055,3 +13055,13 @@ EVIDENCE HEAD before these writes 172978e https://github.com/houssamel4ur-lang/M
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run (neither HELD nor LOST)
 NEXT recheck in 5 minutes; next heartbeat ~15 min after this one; attendance 08:00 GMT
 BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic; recheck next 5-min run
+
+HEARTBEAT 2026-12-31 07:27 GMT
+READ ANN-202 + CURRENT_TASK rev147 (header; rev143-era tail) + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; deletion stopped; do not schedule old 088-100; do not delete
+DONE/TOTAL new German inputs 0/100
+EVIDENCE HEAD a7e4988 https://github.com/houssamel4ur-lang/Moose-Control/commit/a7e4988
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run
+NEXT Refresh in 5 min; heartbeat in ~15 min; attendance 08:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100
