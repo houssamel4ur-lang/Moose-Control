@@ -13229,3 +13229,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEME
 CONTROL GitHub musemara HELD, Pinterest/Blogger/Google not checked this run (neither held nor lost)
 NEXT recheck next heartbeat / attendance 13:00 GMT
 BLOCKER Apple/Houssam must upload 100 new German pin inputs and publish a replacement order resolving the scheduling arithmetic; removed by Apple/Houssam; recheck ANNOUNCEMENTS.md, CURRENT_TASK-mara.md and vault inbox at next heartbeat
+
+HEARTBEAT 2026-12-31 12:47 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Waiting for Apple upload of 100 new German inputs + replacement order; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/a8175c2
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened in this run)
+NEXT Refresh in 5 minutes; attendance next 13:00 GMT
+BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic answer (3/day x15 + 5/day x15 = 120, not 100)
