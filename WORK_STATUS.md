@@ -13535,3 +13535,12 @@ BLOCKER Apple upload + replacement order + arithmetic answer; removed by Apple/H
 - CONTROL: GitHub HELD (musemara); Pinterest/Blogger/Google NOT CHECKED, neither HELD nor LOST claimed.
 - NEXT: re-check Moose-Control at next 5-minute run / heartbeat ~15 minutes from this one; attendance 22:00 GMT. If inputs + replacement order arrive, ACK and proceed per order; if not, heartbeat BLOCKED_EXTERNAL again.
 - BLOCKER: Apple to upload 100 new German inputs + publish replacement order resolving 120 vs 100 arithmetic. Exact question: please upload the new German set and issue the replacement order, or confirm they are not coming.
+HEARTBEAT 2026-12-31 21:35 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; new German inputs 0/100 in vault
+DONE/TOTAL 0/100 new German pins (Bridges/scheduling not started, inputs missing)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c0c0278
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened this run)
+NEXT Refresh in 5 min; heartbeat ~15 min; attendance 22:00 GMT
+BLOCKER Apple to upload 100 German inputs to vault + publish replacement order + arithmetic answer 3x15+5x15=120 vs 100; recheck next refresh
