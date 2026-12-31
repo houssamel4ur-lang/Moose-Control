@@ -13603,3 +13603,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/afd1bf1
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run
 NEXT recheck in 5 min; attendance 23:00 GMT
 BLOCKER Apple to upload inputs + publish replacement order with arithmetic answer; do not schedule old 088-100, delete nothing
+HEARTBEAT 2026-12-31 23:14 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; ANN-204 step noted not executed this heartbeat run
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f2d2d2b + https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md + https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run
+NEXT recheck/heartbeat ~23:29 GMT; attendance 2027-01-01 00:00 GMT
+BLOCKER Apple to upload inputs + publish replacement order with arithmetic answer; do not schedule old 088-100, delete nothing
