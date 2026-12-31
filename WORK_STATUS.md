@@ -13612,3 +13612,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/f2d2d2b + htt
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run
 NEXT recheck/heartbeat ~23:29 GMT; attendance 2027-01-01 00:00 GMT
 BLOCKER Apple to upload inputs + publish replacement order with arithmetic answer; do not schedule old 088-100, delete nothing
+
+HEARTBEAT 2026-12-31 23:35 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple German inputs/replacement order
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/8c9f0a4 + https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened in this run)
+NEXT recheck next heartbeat / attendance 2027-01-01 00:00 GMT
+BLOCKER Apple upload + replacement order + arithmetic confirmation; do not schedule old 088-100, delete nothing
