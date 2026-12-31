@@ -13701,3 +13701,13 @@ EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEM
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run)
 NEXT: refresh in 5 minutes; attendance 15:00 GMT; execute only on Apple replacement order with complete inputs
 BLOCKER: Apple to upload 100 new German inputs to vault and publish replacement order resolving 120 vs 100; recheck next refresh
+
+HEARTBEAT 2026-12-31 15:00 GMT
+READ ANN-203 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting for Apple German-100 inputs, no scheduling or deletion
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/c3dd22c https://github.com/houssamel4ur-lang/Moose-Control/commit/5ff5d41
+CONTROL avabenitt NOT CHECKED this run (do not claim HELD or LOST; last verified restore queue 74 on 27 Dec)
+NEXT refresh in 5 min, next heartbeat ~15 min after this one
+BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100 answer
