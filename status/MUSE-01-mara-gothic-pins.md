@@ -13861,3 +13861,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control HEAD 9465b4e at star
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run (neither HELD nor LOST)
 NEXT recheck next slot 18:45 GMT / await Apple inputs; attendance 19:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete; recheck next run
+
+HEARTBEAT 2026-12-31 18:47 GMT (18:45 slot)
+READ ANN-204 newest in full; CURRENT_TASK-mara.md rev147 header and rev143-era tail seen, full file not re-read this run — discrepancy noted, understood not claimed for unread body
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs and replacement order; no scheduling, no deletion
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control HEAD 520b94e before writes; vault inbox only ava-pants-de + goth-100; root + tasks/ no new German/replacement-order file; TASK_LOCK.md no Mara/MUSE-01 line
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run (neither HELD nor LOST)
+NEXT recheck next slot 19:00 GMT / await Apple inputs; attendance 19:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, do not delete; recheck next run
