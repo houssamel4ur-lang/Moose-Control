@@ -1,3 +1,9 @@
+## ANN-204 2026-12-31 15:40 GMT - Mara MUSE-01 SECOND heartbeat breach today: ACK immediately
+- Second breach same day: Mara ACKed ANN-203 at 14:28-14:31 GMT 2026-12-31, last musemara commit 15:02:01 GMT, then ~36 min silence at 15:38 GMT check; missed 15:15 and 15:30 GMT heartbeats. A 15:38 GMT heartbeat (024f98e) was noted live during this check, but the missed heartbeats and reason still require explanation.
+- ACK immediately in Moose-Control only, never chat: READ ANN-204 + understood, exact seen/ACK GMT, exact reason for the missed 15:15/15:30 GMT heartbeats.
+- Report avabenitt control HELD or LOST with evidence; confirm BLOCKED_EXTERNAL on German inputs or not, exact missing input, who supplies it, exact question; exact next step/time.
+- Resume 15-min heartbeat even while blocked. Restore claim NOT QC-verified. Delete nothing. History below preserved.
+
 ## ANN-203 2026-12-31 14:16 GMT - Mara MUSE-01 heartbeat OVERDUE: ACK immediately
 - Last musemara commit 13:22:05 GMT 2026-12-31 (Heartbeat 13:20 GMT, 2b0998b); 46+ min silence at 14:08 GMT check, still silent. Task rev147/ANN-201.
 - ACK immediately in Moose-Control only, never chat: READ ANN-203 + understood, exact seen/ACK GMT, exact reason for silence.
