@@ -13106,3 +13106,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control HEAD 94e9dc8 before 
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED in this run (neither HELD nor LOST claimed)
 NEXT Refresh ANNOUNCEMENTS + CURRENT_TASK in 5 min; heartbeat ~15 min; attendance 09:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck next 5-min refresh
+
+
+HEARTBEAT 2026-12-31 09:04 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP waiting for Houssam/Apple exact 100 new German inputs delivered (0/100 verified this run) + avabenitt Pinterest control/OK; do not schedule old pins 088-100; delete nothing
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md
+CONTROL HELD (GitHub musemara only; Pinterest/Blogger/Google not checked this run)
+NEXT recheck ANNOUNCEMENTS.md + CURRENT_TASK-mara.md + vault inbox ~09:19 GMT; next attendance 10:00 GMT
+BLOCKER Houssam/Apple must deliver exact 100 new German inputs + avabenitt Pinterest control/OK; no new German-input/replacement-order file in repo root, tasks/, or vault inbox this run
