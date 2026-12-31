@@ -12847,3 +12847,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/4e0a7a0
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
 NEXT Refresh in 5 min; attendance 02:00 GMT; execute only on new Apple order with complete inputs
 BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100; recheck every 5 min
+HEARTBEAT 2026-12-31 01:49 GMT
+READ ANN-202 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs + replacement order; deletion stopped, do not schedule old 088-100, do not delete
+DONE/TOTAL German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/b94160f https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/tree/main/vault/MUSE-01-mara-gothic-pins/inbox
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run)
+NEXT Refresh in 5 min; attendance 02:00 GMT; execute only on new Apple order with complete inputs
+BLOCKER Apple to upload 100 new German inputs + publish replacement order resolving 3x15+5x15=120 vs 100; recheck every 5 min
