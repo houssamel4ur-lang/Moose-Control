@@ -13943,3 +13943,16 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/5947e1b HEAD 
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run - neither HELD nor LOST)
 NEXT Refresh announcements/current task and vault inbox; next heartbeat ~15 min after this one (~21:12 GMT); attendance 21:00 GMT
 BLOCKER Apple upload + replacement order + arithmetic answer; removed by Apple/Houssam via Apple; recheck next refresh
+
+## 2026-12-31 21:18 GMT heartbeat - MUSE-01 Mara (musemara)
+- HEARTBEAT 2026-12-31 21:18 GMT
+- READ ANN-204 + CURRENT_TASK rev147 + understood. ACK GMT: 2026-12-31 21:18 GMT.
+- STATE BLOCKED_EXTERNAL
+- CURRENT STEP: awaiting Apple upload of the 100 new German pin inputs to Mara vault + replacement order resolving schedule arithmetic (3/day x 15 days + 5/day x 15 days = 120, not 100); no new inputs in vault inbox (only ava-pants-de + goth-100), no replacement-order file in repo root or tasks/.
+- DONE/TOTAL: new German inputs 0/100; Bridges for new set 0/100; pins scheduled for new set 0/100. Restore claim NOT QC-verified. Delete nothing; do not schedule old 088-100.
+- Exact reason for missed 15:15/15:30 GMT heartbeats: as recorded in the 20:57 GMT heartbeat - Mara routine runs did not execute in that window and no Mara write reached Moose-Control; no other cause evidenced in repo.
+- avabenitt control: NOT CHECKED this run, control NOT claimed as HELD; Pinterest not opened (Pinterest only on Houssam PC per standing rule), Blogger/Google not opened. GitHub identity musemara verified live this run.
+- EVIDENCE: ANNOUNCEMENTS.md ANN-204 (2026-12-31 15:40 GMT) newest; tasks/CURRENT_TASK-mara.md rev147 header / rev143-era tail, 886 lines; ATTENDANCE.md 2026-12-31 21:00 GMT PRESENT exactly once, no 22:00 row; TASK_LOCK.md no Mara/MUSE-01 line; vault inbox only ava-pants-de + goth-100; HEAD before this heartbeat 98c7e38.
+- CONTROL: GitHub HELD (musemara); Pinterest/Blogger/Google NOT CHECKED, neither HELD nor LOST claimed.
+- NEXT: re-check Moose-Control at next 5-minute run / heartbeat ~15 minutes from this one; attendance 22:00 GMT. If inputs + replacement order arrive, ACK and proceed per order; if not, heartbeat BLOCKED_EXTERNAL again.
+- BLOCKER: Apple to upload 100 new German inputs + publish replacement order resolving 120 vs 100 arithmetic. Exact question: please upload the new German set and issue the replacement order, or confirm they are not coming.
