@@ -14680,3 +14680,14 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/364f3de
 CONTROL HELD (GitHub musemara only; other services NOT CHECKED neither HELD nor LOST)
 NEXT recheck next 5-min slot / await Apple inputs
 BLOCKER Apple upload + replacement order + arithmetic answer
+
+
+HEARTBEAT 2027-01-01 20:22 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting new German inputs/replacement order; no scheduling/deletion
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md https://github.com/houssamel4ur-lang/Moose-Control/commit/ff84ee0
+CONTROL HELD (GitHub musemara verified; other services NOT CHECKED this run, neither HELD nor LOST)
+NEXT recheck/heartbeat ~20:37 GMT; attendance 21:00 GMT; unblocks on Apple/Houssam upload + replacement order
+BLOCKER Apple/Houssam upload of 100 new German inputs plus replacement order resolving 120 vs 100 scheduling arithmetic
