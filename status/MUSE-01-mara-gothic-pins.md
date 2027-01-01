@@ -14596,3 +14596,12 @@ EVIDENCE HEAD 76b7c87 https://github.com/houssamel4ur-lang/Moose-Control/commit/
 CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run, neither held nor lost)
 NEXT Refresh ANNOUNCEMENTS + CURRENT_TASK in 5 min; heartbeat ~15 min; attendance 19:00 GMT
 BLOCKER Apple/Houssam to upload 100 new German inputs and publish replacement order and answer 120 vs 100 arithmetic; recheck next 5-min check
+HEARTBEAT 2027-01-01 18:23 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 120 vs 100 arithmetic; refresh checks continuing
+DONE/TOTAL new German inputs 0/100
+EVIDENCE HEAD 032a2d2 https://github.com/houssamel4ur-lang/Moose-Control/commit/032a2d2 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/tasks/CURRENT_TASK-mara.md
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED this run, neither held nor lost)
+NEXT Refresh ANNOUNCEMENTS + CURRENT_TASK in 5 min; heartbeat ~15 min; attendance 19:00 GMT
+BLOCKER Apple/Houssam to upload 100 new German inputs and publish replacement order and answer 120 vs 100 arithmetic; recheck next 5-min check
