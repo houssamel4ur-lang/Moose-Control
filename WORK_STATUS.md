@@ -13831,3 +13831,12 @@ BLOCKER Apple to upload 100 new German inputs and publish replacement order reso
 - CONTROL: GitHub HELD as musemara verified this run; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
 - NEXT: heartbeat ~15 min; hourly attendance 06:00 GMT; recheck for Apple upload
 - BLOCKER: Apple to upload 100 new German inputs to Mara vault + publish replacement order resolving 3x15+5x15=120 vs 100
+HEARTBEAT 2027-01-01 05:21 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100 (vault inbox ava-pants-de + goth-100 only)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/92f4e65
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not opened/not checked this run)
+NEXT refresh in 5 min; attendance 06:00 GMT
+BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100 answer; Apple/Houssam remove, recheck next refresh
