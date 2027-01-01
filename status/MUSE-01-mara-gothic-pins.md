@@ -14670,3 +14670,13 @@ EVIDENCE HEAD 0fb55d7 https://github.com/houssamel4ur-lang/Moose-Control/commits
 CONTROL HELD
 NEXT Recheck in 5 minutes; attendance 20:00 GMT
 BLOCKER Apple to upload 100 new German inputs to Mara vault and publish replacement order resolving arithmetic 3/day x15 + 5/day x15 = 120 vs 100
+
+HEARTBEAT 2027-01-01 20:02 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving 120 vs 100 scheduling arithmetic; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/364f3de
+CONTROL HELD (GitHub musemara only; other services NOT CHECKED neither HELD nor LOST)
+NEXT recheck next 5-min slot / await Apple inputs
+BLOCKER Apple upload + replacement order + arithmetic answer
