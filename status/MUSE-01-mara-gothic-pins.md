@@ -14428,3 +14428,13 @@ EVIDENCE vault/MUSE-01-mara-gothic-pins/inbox listing ava-pants-de + goth-100 on
 CONTROL HELD (GitHub musemara only; Pinterest/Blogger/Google NOT CHECKED, neither HELD nor LOST)
 NEXT Recheck in 5 minutes / await Apple; attendance 10:00 GMT
 BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100; recheck next run
+
+HEARTBEAT 2027-01-01 10:11 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/87523b2
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google not checked this run)
+NEXT recheck next heartbeat; attendance next 11:00 GMT
+BLOCKER Apple to upload 100 German inputs and publish replacement order resolving 120 vs 100; do not schedule old 088-100, delete nothing
