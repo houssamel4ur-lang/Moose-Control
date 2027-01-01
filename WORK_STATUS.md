@@ -14018,3 +14018,13 @@ EVIDENCE: ANNOUNCEMENTS.md; tasks/CURRENT_TASK-mara.md; TASK_LOCK.md; vault/MUSE
 CONTROL: GitHub musemara HELD verified this run; Pinterest/Blogger/Google NOT CHECKED in this run, neither HELD nor LOST
 NEXT: refresh in 5 minutes; attendance 11:00 GMT; heartbeat ~15 minutes after this one
 BLOCKER: Apple upload of 100 German inputs + replacement order resolving 120 vs 100 scheduling arithmetic; Apple removes it; recheck next refresh
+
+HEARTBEAT 2027-01-01 10:43 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100
+DONE/TOTAL: new German inputs 0/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/fa5dff7
+CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED in this run, neither HELD nor LOST)
+NEXT: refresh in 5 min; attendance 11:00 GMT; heartbeat ~15 min after this one
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving arithmetic; recheck next refresh
