@@ -14045,3 +14045,12 @@ HEARTBEAT 2027-01-01 11:50 GMT | READ ANN-204 + CURRENT_TASK rev147 + understood
 HEARTBEAT 2027-01-01 12:05 GMT | READ ANN-204 + CURRENT_TASK rev147 + understood | STATE BLOCKED_EXTERNAL | CURRENT STEP: awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100 | DONE/TOTAL: new German inputs 0/100 | EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/59780ff | CONTROL HELD (GitHub musemara verified; Pinterest/Blogger NOT CHECKED in this run, neither HELD nor LOST) | NEXT: recheck in 5 minutes; next attendance 13:00 GMT | BLOCKER: Apple upload + replacement order resolving 120 vs 100
 HEARTBEAT 2027-01-01 12:21 GMT | READ ANN-204 + CURRENT_TASK rev147 + understood | STATE BLOCKED_EXTERNAL | CURRENT STEP: awaiting Apple upload of 100 new German inputs + replacement order resolving 3x15+5x15=120 vs 100 | DONE/TOTAL: new German inputs 0/100 | EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/9c380f2 | CONTROL HELD (GitHub musemara verified; Pinterest/Blogger/Google NOT CHECKED in this run, neither HELD nor LOST) | NEXT: recheck in 5 minutes; next attendance 13:00 GMT | BLOCKER: Apple upload + replacement order resolving 120 vs 100
 HEARTBEAT 2027-01-01 12:37 GMT / READ ANN-204 + CURRENT_TASK rev147 + understood / STATE BLOCKED_EXTERNAL / CURRENT STEP waiting Apple upload 100 German inputs + replacement order resolving 120 vs 100; do not schedule old 088-100, delete nothing / DONE/TOTAL German inputs 0/100 / EVIDENCE HEAD 7949094 prior, vault inbox ava-pants-de+goth-100 only / CONTROL GitHub musemara HELD, Pinterest/Blogger/Google NOT CHECKED this run neither HELD nor LOST / NEXT refresh 5min, heartbeat ~15min, attendance 13:00 GMT / BLOCKER Apple upload 100 German inputs + replacement order + arithmetic answer
+HEARTBEAT 2027-01-01 12:55 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: awaiting Apple upload of 100 new German inputs + replacement order (German replacement PAUSED, delete nothing, do not schedule old 088-100)
+DONE/TOTAL: new German inputs 0/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md HEAD 903a4ed; vault inbox ava-pants-de + goth-100 only
+CONTROL HELD
+NEXT: recheck at next 5-minute slot; attendance 13:00 GMT
+BLOCKER: Apple to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100 arithmetic
