@@ -14223,3 +14223,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/status/MUS
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST claimed
 NEXT recheck in 5 min; attendance next 05:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving schedule arithmetic
+
+HEARTBEAT 2027-01-01 04:31 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP German replacement paused awaiting inputs, per ANN-204; awaiting Apple upload of 100 new German inputs + replacement order resolving 3/day x15 + 5/day x15 = 120 vs 100; do not schedule old 088-100, do not delete anything
+DONE/TOTAL new German inputs 0/100 (vault inbox only ava-pants-de + goth-100)
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md + HEAD https://github.com/houssamel4ur-lang/Moose-Control/commit/8829346
+CONTROL HELD
+NEXT recheck in 5 minutes; attendance 05:00 GMT; execute only on Apple upload/replacement order
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving scheduling arithmetic 3/day x15 + 5/day x15 = 120 vs 100; Apple removes this blocker
