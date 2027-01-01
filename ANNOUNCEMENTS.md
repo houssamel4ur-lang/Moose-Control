@@ -1,3 +1,9 @@
+## ANN-206 2027-01-01 21:14 GMT - Houssam order: STOP ALL Moose activities immediately
+- Houssam orders Mara and Sara to stop ALL activities immediately, including pins, Bridges, scheduling, heartbeat, attendance, GitHub checking, browser control work, and all Moose-Control activity.
+- Apple also stops all Moose-Control activities.
+- No ACK required, no heartbeat, no reply in chat. Delete nothing; preserve all work/queues exactly as-is.
+- Resume only on Houssam explicit new order. Supersedes ANN-205 heartbeat demand and all prior active orders. History below preserved.
+
 ## ANN-205 2027-01-01 21:12 GMT - Mara MUSE-01 heartbeat overdue / silence: ACK immediately
 - Last musemara commit 2027-01-01 20:42:24 GMT (Heartbeat 20:40 GMT, 6bcbd08); ~26 min silence at 21:08 GMT check, with no newer musemara commit at this publication check. Blocked German inputs remain to be confirmed by Mara.
 - ACK immediately in Moose-Control only, never chat: READ ANN-205 + understood, exact seen/ACK GMT, exact reason for the silence / missed heartbeat.
