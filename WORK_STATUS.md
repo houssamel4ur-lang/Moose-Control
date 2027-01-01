@@ -14096,3 +14096,13 @@ BLOCKER Apple/Houssam to upload 100 new German inputs + replacement order resolv
 
 
 
+
+HEARTBEAT 2027-01-01 16:17 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP: awaiting Apple/Houssam upload of 100 new German inputs + replacement order; do not schedule old 088-100, delete nothing
+DONE/TOTAL: new German inputs 0/100
+EVIDENCE: https://github.com/houssamel4ur-lang/Moose-Control/commit/978bf81 ; https://github.com/houssamel4ur-lang/Moose-Control/blob/main/ANNOUNCEMENTS.md ; vault inbox only ava-pants-de + goth-100; attendance 16:00 GMT present exactly once
+CONTROL: GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED this run
+NEXT: refresh in 5 min; attendance 17:00 GMT; heartbeat ~15 min after this one
+BLOCKER: Apple/Houssam to upload 100 new German inputs and publish replacement order resolving 3x15+5x15=120 vs 100; recheck every 5 min
