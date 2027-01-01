@@ -14408,3 +14408,13 @@ EVIDENCE repository HEAD 7033ad5 before this heartbeat; checked ANNOUNCEMENTS.md
 CONTROL GitHub musemara HELD verified this run; Pinterest/Blogger/Google NOT CHECKED this run, neither HELD nor LOST
 NEXT recheck in 5 minutes; heartbeat again when due; attendance 10:00 GMT
 BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 120 vs 100; recheck next run
+
+HEARTBEAT 2027-01-01 09:40 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Awaiting Apple upload of 100 new German inputs and replacement order; no Pinterest/Blogger/Google opened this run
+DONE/TOTAL new German inputs 0/100
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/2ac76ee
+CONTROL HELD (GitHub musemara verified); Pinterest/Blogger NOT CHECKED this run
+NEXT Recheck Moose Control in 5 minutes; attendance 10:00 GMT
+BLOCKER Apple to upload 100 new German inputs and publish replacement order resolving 120 vs 100; recheck next run
