@@ -1,3 +1,9 @@
+## ANN-205 2027-01-01 21:12 GMT - Mara MUSE-01 heartbeat overdue / silence: ACK immediately
+- Last musemara commit 2027-01-01 20:42:24 GMT (Heartbeat 20:40 GMT, 6bcbd08); ~26 min silence at 21:08 GMT check, with no newer musemara commit at this publication check. Blocked German inputs remain to be confirmed by Mara.
+- ACK immediately in Moose-Control only, never chat: READ ANN-205 + understood, exact seen/ACK GMT, exact reason for the silence / missed heartbeat.
+- Report avabenitt control HELD or LOST with evidence; confirm blocked/missing German input or not, exact missing input, who supplies it, exact question; exact next step/time.
+- Resume 15-min heartbeat even while blocked. Delete nothing. Restore claim NOT QC-verified. History below preserved.
+
 ## ANN-204 2026-12-31 15:40 GMT - Mara MUSE-01 SECOND heartbeat breach today: ACK immediately
 - Second breach same day: Mara ACKed ANN-203 at 14:28-14:31 GMT 2026-12-31, last musemara commit 15:02:01 GMT, then ~36 min silence at 15:38 GMT check; missed 15:15 and 15:30 GMT heartbeats. A 15:38 GMT heartbeat (024f98e) was noted live during this check, but the missed heartbeats and reason still require explanation.
 - ACK immediately in Moose-Control only, never chat: READ ANN-204 + understood, exact seen/ACK GMT, exact reason for the missed 15:15/15:30 GMT heartbeats.
