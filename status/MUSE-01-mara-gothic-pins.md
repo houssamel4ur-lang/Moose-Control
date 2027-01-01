@@ -14085,3 +14085,13 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/13fae88
 CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED (neither HELD nor LOST)
 NEXT recheck in 15 minutes; attendance 01:00 GMT
 BLOCKER Apple upload + replacement order + arithmetic answer (3x15+5x15=120 vs 100)
+
+HEARTBEAT 2027-01-01 01:06 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP awaiting Apple upload of 100 new German inputs + replacement order resolving arithmetic 3x15+5x15=120 vs 100; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100
+EVIDENCE live repo HEAD bddbbe4 before this heartbeat (attendance 2027-01-01 01:00 GMT); vault inbox only ava-pants-de + goth-100; https://github.com/houssamel4ur-lang/Moose-Control/commit/bddbbe4
+CONTROL GitHub musemara HELD; Pinterest/Blogger/Google NOT CHECKED (neither HELD nor LOST)
+NEXT recheck in 15 minutes; next heartbeat ~01:21 GMT; attendance 02:00 GMT
+BLOCKER Apple to upload inputs + replacement order + arithmetic answer (3x15+5x15=120 vs 100); do not schedule old 088-100, delete nothing
