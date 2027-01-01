@@ -14381,3 +14381,12 @@ EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/10d986b
 CONTROL HELD
 NEXT Recheck announcements/task/vault; attendance 09:00 GMT
 BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic 120 vs 100 answer
+HEARTBEAT 2027-01-01 08:50 GMT
+READ ANN-204 + CURRENT_TASK rev147 + understood
+STATE BLOCKED_EXTERNAL
+CURRENT STEP Waiting Apple upload of 100 new German inputs + replacement order; restore of 29 deleted avabenitt pins already done and verified queue 74; do not schedule old 088-100, delete nothing
+DONE/TOTAL new German inputs 0/100; restored pins 29/29
+EVIDENCE https://github.com/houssamel4ur-lang/Moose-Control/commit/67aa7b8 (HEAD before this heartbeat) ; vault inbox ava-pants-de + goth-100 only, no new German file in root/tasks; TASK_LOCK.md no Mara line
+CONTROL HELD (GitHub musemara verified this run; Pinterest/Blogger/Google not opened this run)
+NEXT Refresh ANNOUNCEMENTS.md + CURRENT_TASK-mara.md in 5 minutes; attendance 09:00 GMT row when due
+BLOCKER Apple upload of 100 German inputs + replacement order + arithmetic answer (3/day x15 + 5/day x15 = 120 vs 100); Apple/Houssam to clear, recheck next refresh
